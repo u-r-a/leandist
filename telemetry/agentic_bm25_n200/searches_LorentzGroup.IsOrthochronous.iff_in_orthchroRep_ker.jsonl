@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"LorentzGroup.IsOrthochronous orthchroRep ker","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:14:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"orthchroRep_apply IsOrthochronous","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:14:53Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LorentzGroup.orthchroRep kernel IsOrthochronous iff","tool":"lean_search","top1":"LorentzGroup.isOrthochronous_mul_iff","ts":"2026-07-02T13:15:00Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"orthchroRep apply orthchroMap","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:15:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"orthchroRep_eq orthchroMap","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:15:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MonoidHom.mem_ker","tool":"lean_search","top1":"HermitianMat.mem_ker_iff_mulVec_zero","ts":"2026-07-02T13:15:40Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"orthchroRep ker","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:15:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MonoidHom.ker membership iff f x = 1","tool":"lean_search","top1":"HermitianMat.ker_reindex_le_iff","ts":"2026-07-02T13:16:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MonoidHom.mem_ker iff","tool":"lean_search","top1":"LinearPMap.mem_pointSpectrum_iff","ts":"2026-07-02T13:16:31Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"orthchroMapReal orthchroMap definition ZMod 2 LorentzGroup","tool":"lean_search","top1":"LorentzGroup.orthchroMap","ts":"2026-07-02T13:16:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Additive.toMul injective ofMul toMul","tool":"lean_search","top1":"LorentzGroup.orthchroMap_not_IsOrthochronous","ts":"2026-07-02T13:17:01Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"IsOrthochronous Λ ↔ Λ ∈ LorentzGroup.orthchroRep.ker","tool":"lean_search","top1":"LorentzGroup.orthchroRep_inv_eq_self","ts":"2026-07-02T13:17:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"orthchroMap one LorentzGroup","tool":"lean_search","top1":"LorentzGroup.isOrthochronous_iff_of_orthchroMap_eq","ts":"2026-07-02T13:18:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Additive.toMul_eq_one ZMod","tool":"lean_search","top1":"LorentzGroup.detContinuous_eq_one","ts":"2026-07-02T13:18:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Additive.toMul.injective Multiplicative injective","tool":"lean_search","top1":"LorentzGroup.orthchroMap_not_IsOrthochronous","ts":"2026-07-02T13:19:50Z"}

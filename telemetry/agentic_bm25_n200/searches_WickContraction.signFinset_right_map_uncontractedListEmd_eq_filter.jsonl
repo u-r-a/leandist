@@ -1,0 +1,20 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Finset.map WickContraction.uncontractedListEmd signFinset join uncontracted","tool":"lean_search","top1":"WickContraction.mem_join_uncontracted_of_mem_right_uncontracted","ts":"2026-07-02T14:54:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickContraction.signFinset join uncontractedListEmd","tool":"lean_search","top1":"WickContraction.join_singleton_signFinset_eq_filter","ts":"2026-07-02T14:54:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Finset.map uncontractedListEmd (signFinset i j) = {c ∈","tool":"lean_search","top1":"WickContraction.uncontractedListEmd_finset_not_mem","ts":"2026-07-02T14:54:22Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"signFinset uncontracted filter uncontracted join","tool":"lean_search","top1":"WickContraction.join_singleton_signFinset_eq_filter","ts":"2026-07-02T14:54:30Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"WickContraction.signFinset getDual mem isSome","tool":"lean_search","top1":"WickContraction.getDual?_isSome_of_mem","ts":"2026-07-02T14:54:35Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Finset.map WickContraction.uncontractedListEmd φsucΛ.signFinset = filter signFinset uncontracted","tool":"lean_search","top1":"WickContraction.stat_signFinset_right","ts":"2026-07-02T14:54:42Z"}
+{"k":20,"method":"bm25","n_results":14,"query":"signFinset i j = {k | i < k ∧ k < j","tool":"lean_search","top1":"WickContraction.mem_signFinset","ts":"2026-07-02T14:54:49Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"{c ∈ (φsΛ.join φsucΛ).signFinset (WickContraction.uncontractedListEmd i) (WickContraction.uncontractedListEmd j) | c ∈ φsΛ.uncontracted}","tool":"lean_search","top1":"WickContraction.mem_join_uncontracted_of_mem_right_uncontracted","ts":"2026-07-02T14:54:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"uncontractedListEmd_strictMono signFinset uncontractedListEmd_mem_uncontracted","tool":"lean_search","top1":"WickContraction.uncontractedListEmd_surjective_mem_uncontracted","ts":"2026-07-02T14:55:04Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"WickContraction signFinset_right map filter","tool":"lean_search","top1":"WickContraction.stat_signFinset_right","ts":"2026-07-02T14:55:13Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"join signFinset right eq filter uncontracted","tool":"lean_search","top1":"WickContraction.join_singleton_signFinset_eq_filter","ts":"2026-07-02T14:55:28Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Finset.mem_map Finset.mem_filter ext simp signFinset uncontractedListEmd_strictMono","tool":"lean_search","top1":"WickContraction.uncontractedListEmd_finset_not_mem","ts":"2026-07-02T14:55:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickContraction.signFinset definition getDual? <","tool":"lean_search","top1":"WickContraction.join_singleton_signFinset_eq_filter","ts":"2026-07-02T14:56:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"uncontractedListEmd_signFinset","tool":"lean_search","top1":"WickContraction.stat_signFinset_right","ts":"2026-07-02T14:56:29Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"WickContraction.signFinset._eq_1","tool":"lean_search","top1":"WickContraction.mem_signFinset","ts":"2026-07-02T14:56:43Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"WickContraction.signFinset_right","tool":"lean_search","top1":"WickContraction.mem_signFinset","ts":"2026-07-02T14:57:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"StrictMono lt_iff_lt injective linear order","tool":"lean_search","top1":"Physlib.MultiIndex.order_add","ts":"2026-07-02T14:57:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"StrictMono.lt_iff_lt","tool":"lean_search","top1":"Fin.succSuccAbove_strictMono","ts":"2026-07-02T14:58:35Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"signFinset mem iff getDual?","tool":"lean_search","top1":"WickContraction.getDual?_eq_some_iff_mem","ts":"2026-07-02T14:58:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"join_signFinset","tool":"lean_search","top1":"WickContraction.join_singleton_signFinset_eq_filter","ts":"2026-07-02T14:59:10Z"}

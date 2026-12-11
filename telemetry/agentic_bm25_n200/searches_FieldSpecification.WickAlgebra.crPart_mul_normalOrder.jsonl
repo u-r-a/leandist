@@ -1,0 +1,7 @@
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrder crPart multiplication WickAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_crPart_mul_crPart","ts":"2026-07-02T13:59:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrder (crPart φ * a) = crPart φ * normalOrder a","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_crPart_mul_crPart","ts":"2026-07-02T13:59:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrder ι crPartF mul","tool":"lean_search","top1":"FieldSpecification.FieldOpFreeAlgebra.normalOrderF_crPartF_mul_crPartF","ts":"2026-07-02T13:59:59Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"WickAlgebra normalOrder ι normalOrderF quotient","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_eq_ι_normalOrderF","ts":"2026-07-02T14:00:08Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"WickAlgebra induction quotient ι FieldOpFreeAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.ι_normalOrderF_eq_of_equiv","ts":"2026-07-02T14:00:15Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"normalOrder_crPart_mul : ∀ {𝓕 : FieldSpecification} (φ : 𝓕.FieldOp) (a : 𝓕.WickAlgebra)","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_crPart_mul_crPart","ts":"2026-07-02T14:00:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Quotient.inductionOn WickAlgebra normalOrder_eq_ι_normalOrderF proof","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_eq_ι_normalOrderF","ts":"2026-07-02T14:00:42Z"}

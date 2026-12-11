@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMνACCs.quadBiLin SMRHN.PlusU1.BL accYY accSU2 accSU3","tool":"lean_search","top1":"SMRHN.PlusU1.chargeToLinear","ts":"2026-07-02T14:46:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"BL.on_quadBiLin accYY 3 / 2 accSU2 - 2 accSU3","tool":"lean_search","top1":"MSSMACC_linearACCs","ts":"2026-07-02T14:46:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"quadBiLin definition accQuad bilinear Charges","tool":"lean_search","top1":"SMRHN.familyUniversal_accQuad","ts":"2026-07-02T14:46:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.BL val Q U D L E charges","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_cubeTriLin","ts":"2026-07-02T14:46:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνACCs.accYY accSU2 accSU3 decomp","tool":"lean_search","top1":"SMRHN.PlusU1_linearACCs","ts":"2026-07-02T14:46:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.BL_apply SMνCharges.Q","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_cubeTriLin_AFL","ts":"2026-07-02T14:46:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.BL₁ values BL₁.val","tool":"lean_search","top1":"SMRHN.PlusU1.BL₁_val","ts":"2026-07-02T14:46:30Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1.BL.on_quadBiLin : ∀ {n : ℕ} (S : (SMRHN.PlusU1 n).Charges), (SMνACCs.quadBiLin (SMRHN.PlusU1.BL n).val) S =","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_quadBiLin_AFL","ts":"2026-07-02T14:46:38Z"}

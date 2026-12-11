@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"adjFDeriv smul DifferentiableAt fun x => g x • f x","tool":"lean_search","top1":"divergence_smul","ts":"2026-07-02T13:01:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"starRingEnd g x adjFDeriv f Inner.inner dy f x adjFDeriv g","tool":"lean_search","top1":"adjFDeriv_sub","ts":"2026-07-02T13:01:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasAdjFDerivAt adjFDeriv DifferentiableAt","tool":"lean_search","top1":"DifferentiableAt.hasAdjFDerivAt","ts":"2026-07-02T13:01:28Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"HasAdjFDerivAt.smul HasAdjFDerivAt 𝕜 (fun x => g x • f x) (fun dy =>","tool":"lean_search","top1":"HasAdjFDerivAt.smul","ts":"2026-07-02T13:01:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"HasAdjFDerivAt.smul\" \"starRingEnd\" \"Inner.inner\"","tool":"lean_search","top1":"HasAdjFDerivAt.smul","ts":"2026-07-02T13:02:04Z"}

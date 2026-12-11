@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Ensemble.mix MState.pure MEnsemble distr states iff","tool":"lean_search","top1":"Ensemble.mix_pEnsemble_pure_iff_pure","ts":"2026-07-02T14:21:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MEnsemble pure iff nonzero states mix pure","tool":"lean_search","top1":"Ensemble.mix_of","ts":"2026-07-02T14:21:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∀ (i : α), e.distr i ≠ 0 → e.states i = MState.pure ψ","tool":"lean_search","top1":"Ensemble.mix_pEnsemble_pure_iff_pure","ts":"2026-07-02T14:21:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"mix_mEnsemble_pure_iff_pure","tool":"lean_search","top1":"Ensemble.mix_mEnsemble_pure_average","ts":"2026-07-02T14:21:22Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MState.exp_val pure eq one iff average ensemble distr nonzero","tool":"lean_search","top1":"Ensemble.MState.exp_val_pure_eq_one_iff","ts":"2026-07-02T14:21:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Ensemble.average MEnsemble sum distr f","tool":"lean_search","top1":"Ensemble.trivial_mEnsemble_average","ts":"2026-07-02T14:21:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MState ext equality m","tool":"lean_search","top1":"MState.ext","ts":"2026-07-02T14:21:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Mixable instance Real MState exp_val average simp","tool":"lean_search","top1":"MState.exp_val_add","ts":"2026-07-02T14:21:58Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ProbDistribution sum prob nonneg distr","tool":"lean_search","top1":"ProbDistribution.RandVar.distr","ts":"2026-07-02T14:22:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ProbDistribution.expect_val sum distr smul","tool":"lean_search","top1":"ProbDistribution.zero_le_expect_val","ts":"2026-07-02T14:22:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Prob zero one nonnegative coercion Real property","tool":"lean_search","top1":"Prob.negLog_pos_Real","ts":"2026-07-02T14:23:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState pure ≤ 1 HermitianMat","tool":"lean_search","top1":"MState.no_cloning","ts":"2026-07-02T14:23:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Mixable mix function real definition","tool":"lean_search","top1":"Mixable.mix","ts":"2026-07-02T14:23:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ProbDistribution property sum 1","tool":"lean_search","top1":"MassUnit.property","ts":"2026-07-02T14:24:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState le one coercion HermitianMat state ≤ 1","tool":"lean_search","top1":"MState.exp_val_le_one","ts":"2026-07-02T14:24:25Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Ensemble.average_of MEnsemble exp_val sum","tool":"lean_search","top1":"Ensemble.trivial_mEnsemble_average","ts":"2026-07-02T14:26:06Z"}

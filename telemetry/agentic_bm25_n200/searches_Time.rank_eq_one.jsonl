@@ -1,0 +1,17 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Module.rank ℝ Time = 1","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:22Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.rank equals finrank finite dimensional rank_eq_finrank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.rank_eq_finrank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time rank_eq_one Module.rank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:33Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Module.rank finite dimensional finrank Nat cast Cardinal mk_finrank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:38Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Module.rank_eq_card_basis Basis mk_eq_rank finrank_eq_card_basis","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rank_eq_card_basis Module.rank = Cardinal.mk","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:03:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Cardinal.natCast_finrank_eq_rank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:04:03Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"finrank_eq_rank Module.finrank Module.rank Cardinal","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:04:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time.basis Module.Basis Fin 1 ℝ Time","tool":"lean_search","top1":"Time.basis_apply_eq_one","ts":"2026-07-02T13:04:34Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"rank_eq_card_basis","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:04:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"Module.rank_eq_card_basis\"","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:04:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Module.finrank_eq_rank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:05:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Basis.mk_eq_rank Module.Basis.mk_eq_rank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:05:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mk_eq_rank OrthonormalBasis toBasis Module.rank","tool":"lean_search","top1":"LinearMap.SchurTriangulationAux.mk","ts":"2026-07-02T13:05:47Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"rank_eq_nat finrank Module.rank Module.finrank","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:06:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(Module.finrank R M : Cardinal) = Module.rank R M","tool":"lean_search","top1":"Space.rank_eq_dim","ts":"2026-07-02T13:06:21Z"}

@@ -1,0 +1,9 @@
+{"k":10,"method":"bm25","n_results":10,"query":"MSSMACCs.accQuad lineY₃B₃Charges","tool":"lean_search","top1":"MSSMACC.lineY₃B₃Charges_cubic","ts":"2026-07-02T14:52:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"lineY₃B₃Charges quad","tool":"lean_search","top1":"MSSMACC.lineY₃B₃Charges_cubic","ts":"2026-07-02T14:52:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.Y₃ accQuad","tool":"lean_search","top1":"MSSMACC.doublePoint_Y₃_Y₃","ts":"2026-07-02T14:53:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.lineY₃B₃ ∀ a b accQuad","tool":"lean_search","top1":"MSSMACC.lineY₃B₃_doublePoint","ts":"2026-07-02T14:53:07Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MSSMACC.B₃ accQuad quadBiLin Y₃ B₃","tool":"lean_search","top1":"MSSMACC.planeY₃B₃_quad","ts":"2026-07-02T14:53:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HomogeneousQuadratic accQuad map_add smul quadBiLin","tool":"lean_search","top1":"HomogeneousQuadratic.map_smul","ts":"2026-07-02T14:53:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.Sols accQuad val","tool":"lean_search","top1":"MSSMACC.AnomalyFreeMk'","ts":"2026-07-02T14:53:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.Sols toQuadSols QuadSols val","tool":"lean_search","top1":"ACCSystem.Sols.mk","ts":"2026-07-02T14:53:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ACCSystem.Sols val toQuadSols","tool":"lean_search","top1":"ACCSystem.Sols.mk","ts":"2026-07-02T14:53:46Z"}

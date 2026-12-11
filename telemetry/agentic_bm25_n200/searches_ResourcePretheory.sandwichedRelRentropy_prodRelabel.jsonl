@@ -1,0 +1,9 @@
+{"k":10,"method":"bm25","n_results":10,"query":"D̃_α prodRelabel = D̃_α + D̃_α ResourcePretheory.prodRelabel","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_assoc","ts":"2026-07-02T14:02:01Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"D̃_α tensor product additivity MState","tool":"lean_search","top1":"SuperSymmetry.SU5.ChargeSpectrum.ofPotentialTerm'_W2_finset","ts":"2026-07-02T14:02:05Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sandwichedRenyiEntropy product tensor add D̃_α(ρ₁ ⊗ᴹ ρ₂","tool":"lean_search","top1":"MState.ext_m","ts":"2026-07-02T14:02:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ResourcePretheory sandwichedRelRentropy prodRelabel D̃_α","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_assoc","ts":"2026-07-02T14:02:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"prodRelabel relabel tensor ResourcePretheory.prodEquiv","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_relabel_cast_prod","ts":"2026-07-02T14:02:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState relabel tensor prodEquiv D̃ sandwichedRelRentropy_congr","tool":"lean_search","top1":"sandwichedRelRentropy_relabel","ts":"2026-07-02T14:02:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"sandwichedRelRentropy_prodRelabel","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_assoc","ts":"2026-07-02T14:02:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"prodRelabel definition equals relabel tensor MState","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_relabel_cast_prod","ts":"2026-07-02T14:02:41Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ResourcePretheory.prodRelabel definition relabel prodEquiv tensor notation ⊗ᴹ","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_relabel_cast_prod","ts":"2026-07-02T14:03:02Z"}

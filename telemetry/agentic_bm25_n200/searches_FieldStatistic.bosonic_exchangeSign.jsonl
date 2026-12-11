@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FieldStatistic.exchangeSign FieldStatistic.bosonic a = 1","tool":"lean_search","top1":"FieldStatistic.exchangeSign_bosonic","ts":"2026-07-02T12:43:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic.exchangeSign FieldStatistic.bosonic","tool":"lean_search","top1":"FieldStatistic.exchangeSign_bosonic","ts":"2026-07-02T12:43:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(FieldStatistic.exchangeSign FieldStatistic.bosonic) a = 1","tool":"lean_search","top1":"FieldStatistic.exchangeSign_bosonic","ts":"2026-07-02T12:43:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"bosonic exchangeSign = 1 FieldStatistic","tool":"lean_search","top1":"FieldStatistic.exchangeSign_bosonic","ts":"2026-07-02T12:43:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic.bosonic = FieldStatistic.fermionic false","tool":"lean_search","top1":"FieldStatistic.bonsic_eq_fermionic_false","ts":"2026-07-02T12:43:52Z"}

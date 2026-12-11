@@ -1,0 +1,17 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.distGrad distTranslate","tool":"lean_search","top1":"Space.distDiv_distTranslate","ts":"2026-07-02T14:15:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"distDeriv distTranslate","tool":"lean_search","top1":"Space.distDiv_distTranslate","ts":"2026-07-02T14:15:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"distDeriv translateSchwartz","tool":"lean_search","top1":"Space.distDeriv_commute","ts":"2026-07-02T14:15:23Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"fderivD continuous linear map comp derivative distribution","tool":"lean_search","top1":"Physlib.Distribution.fderivD_const","ts":"2026-07-02T14:15:30Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"distDeriv ((Space.distTranslate a) T) =","tool":"lean_search","top1":"Space.distDiv_distTranslate","ts":"2026-07-02T14:15:37Z"}
+{"k":30,"method":"bm25","n_results":17,"query":"translateSchwartz fderivCLM evalCLM","tool":"lean_search","top1":"Space.schwartMap_fderiv_comm","ts":"2026-07-02T14:15:44Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"SchwartzMap.fderivCLM translateSchwartz","tool":"lean_search","top1":"Space.schwartMap_fderiv_comm","ts":"2026-07-02T14:15:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Distribution ext SchwartzMap ext continuous linear map ext","tool":"lean_search","top1":"EuclideanGroup.ext","ts":"2026-07-02T14:16:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"distGrad_distTranslate distTranslate distGrad original theorem","tool":"lean_search","top1":"Space.distDiv_distTranslate","ts":"2026-07-02T14:16:37Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"gradient translation distribution","tool":"lean_search","top1":"EuclideanGroup.mul_translation","ts":"2026-07-02T14:16:49Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"SchwartzMap.fderivCLM_apply evalCLM_apply","tool":"lean_search","top1":"Space.schwartMap_fderiv_comm","ts":"2026-07-02T14:17:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"SchwartzMap fderivCLM compCLM ContinuousLinearEquiv","tool":"lean_search","top1":"Space.schwartMap_fderiv_comm","ts":"2026-07-02T14:17:26Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"translate derivative SchwartzMap Space.deriv","tool":"lean_search","top1":"QuantumMechanics.momentumCLM_apply","ts":"2026-07-02T14:17:46Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ContinuousLinearMap ext apply congr_fun ext Distribution","tool":"lean_search","top1":"Physlib.Distribution.powOneMul_apply","ts":"2026-07-02T14:18:11Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Distribution fderivD compCLMOfContinuousLinearEquiv translation","tool":"lean_search","top1":"Physlib.Distribution.fderivD_const","ts":"2026-07-02T14:18:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"translateSchwartz deriv","tool":"lean_search","top1":"Space.translateSchwartz_apply","ts":"2026-07-02T14:18:48Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"distTranslate distDeriv Space.distDeriv","tool":"lean_search","top1":"Space.distDiv_distTranslate","ts":"2026-07-02T14:19:09Z"}

@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.deriv fun x => x.val μ if ν = μ then 1 else 0","tool":"lean_search","top1":"Space.deriv_component_sq","ts":"2026-07-02T15:07:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∀ {d : ℕ} (μ ν : Fin d) (x : Space d), Space.deriv ν (fun x => x.val μ) x = if ν = μ then 1 else 0","tool":"lean_search","top1":"Space.deriv_component_sq","ts":"2026-07-02T15:07:58Z"}

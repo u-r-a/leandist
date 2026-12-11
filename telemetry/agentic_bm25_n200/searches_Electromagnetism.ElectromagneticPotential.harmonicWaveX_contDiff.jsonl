@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"harmonicWaveX ContDiff ElectromagneticPotential","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.harmonicWaveX_isExtrema","ts":"2026-07-02T13:58:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ContDiff harmonicWaveX","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.harmonicWaveX_differentiable","ts":"2026-07-02T13:58:16Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ElectromagneticPotential ContDiff val","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.contDiff_action","ts":"2026-07-02T13:58:20Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"harmonicWaveX contDiff ofPotentials Real.cos","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.contDiff_ofPotentials","ts":"2026-07-02T13:58:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime Time Space contDiff equivalence curry uncurry","tool":"lean_search","top1":"SpaceTime.timeSlice_symm_contDiff","ts":"2026-07-02T13:58:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"EuclideanSpace contDiff_pi fun i","tool":"lean_search","top1":"Space.IsDistBounded.pi_comp","ts":"2026-07-02T13:58:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ContDiff Real.sin Real.cos contDiff_const contDiff_id","tool":"lean_search","top1":"Vs_zero_iff_cos_sin_zero","ts":"2026-07-02T13:58:33Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"harmonicWaveX_contDiff","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.harmonicWaveX_differentiable","ts":"2026-07-02T13:58:38Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"harmonicWaveX ofPotentials vectorPotential definition sin k t x","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.ofPotentials_vectorPotential","ts":"2026-07-02T13:58:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"smooth harmonic wave electromagnetic potential","tool":"lean_search","top1":"StandardModel.HiggsField.Potential.toFun_smooth","ts":"2026-07-02T13:59:15Z"}
+{"k":40,"method":"bm25","n_results":40,"query":"ElectromagneticPotential val scalarPotential vectorPotential inr inl","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.scalarPotential_differentiable","ts":"2026-07-02T13:59:33Z"}

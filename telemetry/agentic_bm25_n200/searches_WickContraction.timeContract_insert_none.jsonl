@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"WickContraction.insertAndContract timeContract Option.none","tool":"lean_search","top1":"WickContraction.insertAndContract_uncontractedList_none_zero","ts":"2026-07-02T12:37:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickContraction.timeContract definition prod contractions","tool":"lean_search","top1":"WickContraction.insertAndContract_none_prod_contractions","ts":"2026-07-02T12:37:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"insertLift fstFieldOfContract sndFieldOfContract insertAndContract none","tool":"lean_search","top1":"WickContraction.fstFieldOfContract_le_sndFieldOfContract","ts":"2026-07-02T12:37:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"timeContract congrLift insertLift","tool":"lean_search","top1":"WickContraction.congrLift_rfl","ts":"2026-07-02T12:37:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"insertAndContract_none timeContract","tool":"lean_search","top1":"WickContraction.timeContract_insertAndContract_some","ts":"2026-07-02T12:37:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickContraction.timeContract = ∏ fstFieldOfContract sndFieldOfContract","tool":"lean_search","top1":"WickContraction.fstFieldOfContract_le_sndFieldOfContract","ts":"2026-07-02T12:37:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"List.get insertIdx succAbove","tool":"lean_search","top1":"Physlib.List.get_eq_insertIdx_succAbove","ts":"2026-07-02T12:38:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"getElem insertIdx succAbove Fin","tool":"lean_search","top1":"Physlib.List.insertIdx_getElem_fin","ts":"2026-07-02T12:38:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"insertIdx get succAbove","tool":"lean_search","top1":"Physlib.List.get_eq_insertIdx_succAbove","ts":"2026-07-02T12:38:13Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"WickContraction.timeContract_insertAndContract_none","tool":"lean_search","top1":"WickContraction.insertAndContract_uncontractedList_none_zero","ts":"2026-07-02T12:38:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"timeContract_insertAndContract_none proof simp only insertAndContract_none_prod_contractions","tool":"lean_search","top1":"WickContraction.insertAndContract_none_prod_contractions","ts":"2026-07-02T12:38:46Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"insertAndContract_fstFieldOfContract simp timeContract insertIdx_getElem_fin","tool":"lean_search","top1":"Physlib.List.insertIdx_getElem_fin","ts":"2026-07-02T12:39:25Z"}

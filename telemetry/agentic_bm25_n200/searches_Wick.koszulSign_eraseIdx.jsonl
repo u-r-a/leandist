@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Wick.koszulSign eraseIdx insertionSortEquiv exchangeSign ofList take","tool":"lean_search","top1":"Wick.koszulSign_insertIdx","ts":"2026-07-02T14:39:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"koszulSign_eraseIdx = Wick.koszulSign q le φs * exchangeSign","tool":"lean_search","top1":"Wick.koszulSign_eraseIdx_insertionSortMinPos","ts":"2026-07-02T14:39:14Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Wick.koszulSign_insertIdx signature insertionSortEquiv insertIdx","tool":"lean_search","top1":"Wick.koszulSign_insertIdx","ts":"2026-07-02T14:39:26Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"List.insertionSortEquiv le (φs.insertIdx n φ)\"","tool":"lean_search","top1":"Wick.koszulSign_insertIdx","ts":"2026-07-02T14:39:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"List eraseIdx insertIdx get Fin length","tool":"lean_search","top1":"Wick.insertIdx_eraseIdx","ts":"2026-07-02T14:39:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"eraseIdx insertIdx same get","tool":"lean_search","top1":"Wick.insertIdx_eraseIdx","ts":"2026-07-02T14:39:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"insertIdx eraseIdx get_eq","tool":"lean_search","top1":"Wick.insertIdx_eraseIdx","ts":"2026-07-02T14:39:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic.exchangeSign mul_self","tool":"lean_search","top1":"FieldStatistic.exchangeSign_mul_self","ts":"2026-07-02T14:39:58Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Nat le_sub_one_of_lt","tool":"lean_search","top1":"HermitianMat.eigenvalues_le_one_of_le_one","ts":"2026-07-02T14:41:24Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Nat.le_pred_of_lt n <","tool":"lean_search","top1":"WithDim.instLT","ts":"2026-07-02T14:42:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Wick.koszulSign_eraseIdx","tool":"lean_search","top1":"Wick.koszulSign_erase_boson","ts":"2026-07-02T14:44:26Z"}

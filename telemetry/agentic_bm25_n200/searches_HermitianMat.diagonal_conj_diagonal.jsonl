@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.conj diagonal diagonal f g squared","tool":"lean_search","top1":"HermitianMat.eq_conj_diagonal","ts":"2026-07-02T14:09:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj diagonal","tool":"lean_search","top1":"HermitianMat.eq_conj_diagonal","ts":"2026-07-02T14:09:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj apply Matrix.conjTranspose mul","tool":"lean_search","top1":"conjTranspose_half_mul_eq_conj","ts":"2026-07-02T14:09:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat ext matrix coercion ext","tool":"lean_search","top1":"HermitianMat.ext","ts":"2026-07-02T14:09:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix diagonal mul diagonal","tool":"lean_search","top1":"compoundMatrix_diagonal","ts":"2026-07-02T14:09:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.diagonal_apply if_pos if_neg","tool":"lean_search","top1":"compoundMatrix_diagonal","ts":"2026-07-02T14:09:45Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Matrix.diagonal_mul_diagonal diagonal_mul","tool":"lean_search","top1":"compoundMatrix_diagonal","ts":"2026-07-02T14:10:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RCLike star ofReal coe real star","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eq_any_unitary","ts":"2026-07-02T14:10:11Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"conj diagonal diagonal fun i => f i * g i ^ 2","tool":"lean_search","top1":"HermitianMat.eq_conj_diagonal","ts":"2026-07-02T14:10:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.conjTranspose_diagonal","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eq_any_isometry","ts":"2026-07-02T14:10:55Z"}

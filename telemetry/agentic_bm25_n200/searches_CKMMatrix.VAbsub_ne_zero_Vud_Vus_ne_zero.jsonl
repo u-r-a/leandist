@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"VAbs 0 2 V ≠ 1 VudAbs V ^ 2 + VusAbs V ^ 2 ≠ 0 CKMMatrixSetoid","tool":"lean_search","top1":"CKMMatrix.Vabs_sq_add_ne_zero","ts":"2026-07-02T14:01:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VAbs 0 2 V VubAbs","tool":"lean_search","top1":"VAbs'_equiv","ts":"2026-07-02T14:01:28Z"}
+{"k":20,"method":"bm25","n_results":17,"query":"VudAbs V ^ 2 + VusAbs V ^ 2 ≠ 0","tool":"lean_search","top1":"CKMMatrix.cd_of_fstRowThdColRealCond","ts":"2026-07-02T14:01:40Z"}

@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Inner.inner ℝ (Space.basis i) p = p.val i","tool":"lean_search","top1":"Space.inner_basis","ts":"2026-07-02T12:37:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner_comm inner_symm real inner product symmetric","tool":"lean_search","top1":"real_inner_comm'","ts":"2026-07-02T12:37:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.basis val Fin d basis i val j","tool":"lean_search","top1":"Space.basis_self","ts":"2026-07-02T12:37:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.basis_apply Space.basis i val","tool":"lean_search","top1":"Space.basis_apply","ts":"2026-07-02T12:37:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"EuclideanSpace.single apply same Fin sum single_eq_same","tool":"lean_search","top1":"Space.euclid_gradient_eq_sum","ts":"2026-07-02T12:37:57Z"}

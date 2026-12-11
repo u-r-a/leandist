@@ -1,0 +1,6 @@
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.Odd.parameterizationAsLinear val accCubeTriLinSymm VectorLikeOddPlane","tool":"lean_search","top1":"PureU1.Odd.lineInCubic_expand","ts":"2026-07-02T14:09:16Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Odd.parameterizationAsLinear_val","tool":"lean_search","top1":"PureU1.Odd.parameterizationCharge_cube","ts":"2026-07-02T14:09:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"parameterizationAsLinear val = a • Odd","tool":"lean_search","top1":"PureU1.Odd.parameterizationCharge_cube","ts":"2026-07-02T14:09:32Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PureU1.Odd.parameterization definition accCubeTriLinSymm P! P","tool":"lean_search","top1":"PureU1.Odd.generic_case","ts":"2026-07-02T14:09:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinSols val mk PureU1.Odd.parameterizationAsLinear","tool":"lean_search","top1":"PureU1.Odd.parameterizationAsLinear","ts":"2026-07-02T14:09:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.Even.parameterizationAsLinear_val proof rfl parameterizationAsLinear","tool":"lean_search","top1":"PureU1.Even.parameterizationCharge_cube","ts":"2026-07-02T14:10:00Z"}

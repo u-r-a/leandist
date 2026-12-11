@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential toFieldStrength Tensor.evalT minkowskiMatrix SpaceTime.deriv","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.toFieldStrength_eval_apply_eq_single","ts":"2026-07-02T14:10:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fieldStrengthMatrix ElectromagneticPotential SpaceTime.deriv sum minkowskiMatrix","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.kineticTerm_eq_sum_fieldStrengthMatrix","ts":"2026-07-02T14:10:35Z"}

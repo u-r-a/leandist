@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.grad gradient basis.repr","tool":"lean_search","top1":"Space.gradient_eq_grad","ts":"2026-07-02T13:55:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.grad = basis.repr gradient","tool":"lean_search","top1":"Space.gradient_eq_grad","ts":"2026-07-02T13:55:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.grad definition deriv sum basis","tool":"lean_search","top1":"Space.grad_eq_sum","ts":"2026-07-02T13:55:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.grad f = repr ∘ gradient","tool":"lean_search","top1":"Space.gradient_eq_grad","ts":"2026-07-02T13:55:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.basis.repr Space.basis i EuclideanSpace.single","tool":"lean_search","top1":"Space.basis_eq_mfderiv_modelDiffeo_single","ts":"2026-07-02T13:56:21Z"}

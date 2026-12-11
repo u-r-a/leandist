@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.P' val P","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!'_val","ts":"2026-07-02T14:13:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane.P'_val","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!'_val","ts":"2026-07-02T14:13:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P' basis val","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_val","ts":"2026-07-02T14:13:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P' :","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T14:13:53Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PureU1.VectorLikeEvenPlane.P_evenFst P_evenSnd evenFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T14:13:59Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PureU1.VectorLikeEvenPlane.P' evenFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T14:14:07Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"P'_\" \"PureU1.VectorLikeEvenPlane\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T14:14:16Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"VectorLikeEvenPlane.P'\" \"basis\" \"sum\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_val","ts":"2026-07-02T14:14:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"PureU1.VectorLikeEvenPlane.P :\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T14:14:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"P'\" \"accGrav\" \"VectorLikeEvenPlane\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_linearACC","ts":"2026-07-02T14:14:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"P_accCube\" \"VectorLikeEvenPlane\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_accCube","ts":"2026-07-02T14:15:00Z"}

@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.conj projLT projLE sum equals A","tool":"lean_search","top1":"HermitianMat.one_sub_projLT","ts":"2026-07-02T13:21:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj add projLE projLT","tool":"lean_search","top1":"HermitianMat.proj_le_add_lt","ts":"2026-07-02T13:21:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj definition add mul one","tool":"lean_search","top1":"HermitianMat.lieb_thirring_le_one","ts":"2026-07-02T13:21:39Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"projLT 0 projLE 0 HermitianMat.conj equals A","tool":"lean_search","top1":"HermitianMat.one_sub_projLT","ts":"2026-07-02T13:21:45Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat cfc conj projection add identity","tool":"lean_search","top1":"HermitianMat.cfc_conj","ts":"2026-07-02T13:21:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat cfc id equals A","tool":"lean_search","top1":"HermitianMat.cfc_id","ts":"2026-07-02T13:22:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat cfc congr function equal","tool":"lean_search","top1":"HermitianMat.cfc_congr","ts":"2026-07-02T13:22:30Z"}

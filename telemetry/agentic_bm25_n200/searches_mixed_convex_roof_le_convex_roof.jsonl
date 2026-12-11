@@ -1,0 +1,13 @@
+{"k":10,"method":"bm25","n_results":10,"query":"mixed_convex_roof f ≤ convex_roof_of_MState_fun f","tool":"lean_search","top1":"mixed_convex_roof_ne_top","ts":"2026-07-02T12:44:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"convex_roof_of_MState_fun mixed_convex_roof","tool":"lean_search","top1":"mixed_convex_roof_ne_top","ts":"2026-07-02T12:44:52Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"convex_roof_of_MState_fun definition pure_average_NNReal","tool":"lean_search","top1":"convex_roof_le","ts":"2026-07-02T12:44:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"convex_roof_of_MState_fun = convex_roof","tool":"lean_search","top1":"mixed_convex_roof_ne_top","ts":"2026-07-02T12:45:06Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"average_NNReal pure_average_NNReal pure ensemble equal","tool":"lean_search","top1":"Ensemble.pure_average_NNReal","ts":"2026-07-02T12:45:29Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"KetUpToPhase MState.pure function descends f pure","tool":"lean_search","top1":"convex_roof_of_pure","ts":"2026-07-02T12:45:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"pureQ KetUpToPhase mk MState.pure","tool":"lean_search","top1":"MState.pureQ_mk","ts":"2026-07-02T12:45:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"convex_roof_of_MState_fun pureQ","tool":"lean_search","top1":"mixed_convex_roof_ne_top","ts":"2026-07-02T12:46:06Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"mixed convex roof le convex roof of MState fun theorem","tool":"lean_search","top1":"mixed_convex_roof_le","ts":"2026-07-02T12:46:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Ensemble.average_NNReal definition average_NNReal eq pure_average_NNReal","tool":"lean_search","top1":"Ensemble.pure_average_NNReal","ts":"2026-07-02T12:46:40Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"NNReal Mixable average_NNReal average","tool":"lean_search","top1":"Ensemble.pure_average_NNReal","ts":"2026-07-02T12:47:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"average_NNReal = average","tool":"lean_search","top1":"Ensemble.pure_average_NNReal","ts":"2026-07-02T12:47:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"mixed_convex_roof_le_convex_roof_of_MState_fun","tool":"lean_search","top1":"mixed_convex_roof_le","ts":"2026-07-02T12:47:43Z"}

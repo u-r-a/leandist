@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential.kineticTerm constant addition Lorentz.Vector","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.kineticTerm_const","ts":"2026-07-02T13:59:22Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential fieldStrength constant addition","tool":"lean_search","top1":"ProbDistribution.constant_eq","ts":"2026-07-02T13:59:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential toFieldStrength add const","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.toFieldStrength_add","ts":"2026-07-02T13:59:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential fieldStrengthMatrix add const","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.fieldStrengthMatrix_add","ts":"2026-07-02T13:59:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.deriv add constant","tool":"lean_search","top1":"SpaceTime.deriv_commute","ts":"2026-07-02T13:59:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.deriv_add","tool":"lean_search","top1":"SpaceTime.deriv_commute","ts":"2026-07-02T13:59:55Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"kineticTerm_add_const ElectromagneticPotential","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.kineticTerm_const","ts":"2026-07-02T13:59:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv_const_add fderiv add_const","tool":"lean_search","top1":"Space.grad_fun_add_const","ts":"2026-07-02T14:00:08Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv_const_add theorem (fun y => c + f y)","tool":"lean_search","top1":"Space.grad_fun_add_const","ts":"2026-07-02T14:00:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential.lagrangian kineticTerm freeCurrentPotential","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.freeCurrentPotential_add_const","ts":"2026-07-02T14:00:26Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv_add_const","tool":"lean_search","top1":"Space.grad_fun_add_const","ts":"2026-07-02T14:00:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential.kineticTerm definition toFieldStrength minkowskiProduct","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.kineticTerm_eq_sum","ts":"2026-07-02T14:00:58Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv_add_const Mathlib theorem fderiv (fun y => f y + c)","tool":"lean_search","top1":"Space.grad_fun_add_const","ts":"2026-07-02T14:01:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential.kineticTerm_add_const","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.kineticTerm_const","ts":"2026-07-02T14:02:15Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LorentzCurrentDensity zero Electromagnetism.LorentzCurrentDensity","tool":"lean_search","top1":"Electromagnetism.LorentzCurrentDensity.chargeDensity_zero","ts":"2026-07-02T14:02:27Z"}

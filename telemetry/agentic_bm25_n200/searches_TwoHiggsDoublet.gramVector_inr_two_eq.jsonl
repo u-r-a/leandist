@@ -1,0 +1,1 @@
+{"k":10,"method":"bm25","n_results":10,"query":"TwoHiggsDoublet gramVector Sum.inr 2 norm Phi1 Phi2","tool":"lean_search","top1":"TwoHiggsDoublet.gramMatrix_eq_component_gramVector","ts":"2026-07-02T13:37:16Z"}

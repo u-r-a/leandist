@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMνACCs.accGrav S.val = 0 LinSols","tool":"lean_search","top1":"SMRHN.PlusU1.gravSol","ts":"2026-07-02T13:50:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.SM.LinSols accGrav","tool":"lean_search","top1":"SMRHN.SM.chargeToLinear","ts":"2026-07-02T13:50:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.SM.gravSol","tool":"lean_search","top1":"SMRHN.PlusU1.gravSol","ts":"2026-07-02T13:50:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ACCSystem LinSols val linearACCs","tool":"lean_search","top1":"ACCSystemLinear.LinSols.mk","ts":"2026-07-02T13:50:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"simpa [SMRHN.SM_linearACCs] using S.linearSol","tool":"lean_search","top1":"SMRHN.SM_linearACCs","ts":"2026-07-02T13:50:45Z"}

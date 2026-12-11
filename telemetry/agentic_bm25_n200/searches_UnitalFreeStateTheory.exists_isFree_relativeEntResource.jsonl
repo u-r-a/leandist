@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"UnitalFreeStateTheory RelativeEntResource exists sigma IsFree 𝐃","tool":"lean_search","top1":"UnitalFreeStateTheory.relativeEntResource_ne_top","ts":"2026-07-02T13:02:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∃ σ ∈ FreeStateTheory.IsFree, 𝐃(ρ‖σ) = ↑(UnitalFreeStateTheory.RelativeEntResource ρ)","tool":"lean_search","top1":"UnitalFreeStateTheory.relativeEntResource_ne_top","ts":"2026-07-02T13:02:48Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"RelativeEntResource definition infimum iInf 𝐃 NNReal","tool":"lean_search","top1":"UnitalFreeStateTheory.RelativeEntResource","ts":"2026-07-02T13:02:51Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"relativeEntResource_ne_top proof compact continuous exists minimum relative entropy free","tool":"lean_search","top1":"UnitalFreeStateTheory.relativeEntResource_ne_top","ts":"2026-07-02T13:02:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RelativeEntResource = ENNReal.toNNReal iInf FreeStateTheory.IsFree","tool":"lean_search","top1":"UnitalFreeStateTheory.relativeEntResource_ne_top","ts":"2026-07-02T13:02:59Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"exists relativeEntResource FreeStateTheory.IsCompact_IsFree qRelativeEnt continuousOn","tool":"lean_search","top1":"FreeStateTheory.IsCompact_IsFree","ts":"2026-07-02T13:03:09Z"}
+{"k":50,"method":"bm25","n_results":13,"query":"qRelativeEnt lowerSemicontinuous lower semicontinuous 𝐃","tool":"lean_search","top1":"qRelativeEnt.lowerSemicontinuous","ts":"2026-07-02T13:03:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RelativeEntResource.exists min IsFree","tool":"lean_search","top1":"UnitalFreeStateTheory.relativeEntResource_ne_top","ts":"2026-07-02T13:03:22Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"IsMinOn iInf ENNReal equality exists minimum iInf","tool":"lean_search","top1":"IsCompact.exists_isMinOn_lowerSemicontinuousOn","ts":"2026-07-02T13:03:30Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"UnitalFreeStateTheory.RelativeEntResource ρ = ENNReal.toNNReal","tool":"lean_search","top1":"UnitalFreeStateTheory.RelativeEntResource.Subadditive","ts":"2026-07-02T13:03:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"relativeEntResource exists_isMinOn LowerSemicontinuousOn","tool":"lean_search","top1":"IsCompact.exists_isMinOn_lowerSemicontinuousOn","ts":"2026-07-02T13:03:45Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ENNReal coe_toNNReal toNNReal_eq_toNNReal neq top","tool":"lean_search","top1":"Prob.ofNNReal_toNNReal","ts":"2026-07-02T13:04:06Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"iInf₂_le Lean theorem name iInf le of le","tool":"lean_search","top1":"Lean.Name.toGitHubLink","ts":"2026-07-02T13:04:29Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LowerSemicontinuous lowerSemicontinuousOn theorem name","tool":"lean_search","top1":"LowerSemicontinuousOn.max","ts":"2026-07-02T13:05:10Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ENNReal.coe_toNNReal","tool":"lean_search","top1":"Prob.ofNNReal_toNNReal","ts":"2026-07-02T13:05:33Z"}

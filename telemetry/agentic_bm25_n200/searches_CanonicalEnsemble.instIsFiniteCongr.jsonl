@@ -1,0 +1,21 @@
+{"k":10,"method":"bm25","n_results":10,"query":"CanonicalEnsemble IsFinite congr measurable equivalence","tool":"lean_search","top1":"CanonicalEnsemble.energy_measurable'","ts":"2026-07-02T14:26:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.congr definition μ dof phaseSpaceunit","tool":"lean_search","top1":"CanonicalEnsemble.ext","ts":"2026-07-02T14:26:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.congr μ measure count map comap","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:26:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"CanonicalEnsemble μ_congr congr μ =","tool":"lean_search","top1":"CanonicalEnsemble.μ_neZero_congr","ts":"2026-07-02T14:26:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"map count measurable equiv count MeasureTheory","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:26:31Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map_count Equiv count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:26:38Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Measure.map_apply measurable count preimage finite set count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:26:56Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map count count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:27:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.congr_apply μ = Measure.map symm","tool":"lean_search","top1":"CanonicalEnsemble.μBolt_congr","ts":"2026-07-02T14:27:32Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"map count Function.Injective Measure.count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:27:44Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map_apply count preimage Set.ncard count_apply","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:27:57Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"(𝓒.congr e).IsFinite","tool":"lean_search","top1":"CanonicalEnsemble.instIsFiniteForallFinNsmul","ts":"2026-07-02T14:28:18Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasurableEquiv measure map count simp","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:28:59Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"map_count Mathlib MeasureTheory Measure count map_count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:29:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map_equiv count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:29:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Measure.map f Measure.count = Measure.count","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:30:32Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map_dirac dirac count sum finite measure ext","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:30:54Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasurableEquiv Measure.map count_apply encard_preimage_eq","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:31:22Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasurableEquiv.symm map count count simp theorem MeasureTheory.Measure.map","tool":"lean_search","top1":"CanonicalEnsemble.IsFinite.μ_eq_count","ts":"2026-07-02T14:31:44Z"}
+{"k":20,"method":"bm25","n_results":7,"query":"MeasurableEquiv.measurePreserving count","tool":"lean_search","top1":"Time.val_measurePreserving","ts":"2026-07-02T14:32:00Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Set.encard_preimage_eq encard preimage bijective","tool":"lean_search","top1":"lowerSemicontinuousOn_iff_isClosed_preimage","ts":"2026-07-02T14:32:31Z"}

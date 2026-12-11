@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Wick.koszulSignInsert cons normalOrderRel create annihilate exchangeSign","tool":"lean_search","top1":"FieldSpecification.koszulSignInsert_append_annihilate","ts":"2026-07-02T15:09:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"koszulSignCons normalOrderRel exchangeSign create annihilate","tool":"lean_search","top1":"CreateAnnihilate.eq_create_or_annihilate","ts":"2026-07-02T15:09:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrderRel create annihilate false","tool":"lean_search","top1":"CreateAnnihilate.not_normalOrder_annihilate_iff_false","ts":"2026-07-02T15:09:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic.exchangeSign symmetric comm","tool":"lean_search","top1":"FieldStatistic.exchangeSign_cocycle","ts":"2026-07-02T15:09:39Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"koszulSignInsert φa (φc :: φs) exchangeSign","tool":"lean_search","top1":"FieldSpecification.koszulSignInsert_swap","ts":"2026-07-02T15:09:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldSpecification.normalOrderRel crAnFieldOpToCreateAnnihilate CreateAnnihilate.normalOrder","tool":"lean_search","top1":"FieldSpecification.orderedInsert_append_annihilate","ts":"2026-07-02T15:09:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrderRel annihilate create not","tool":"lean_search","top1":"CreateAnnihilate.eq_create_or_annihilate","ts":"2026-07-02T15:10:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CreateAnnihilate.normalOrder create annihilate","tool":"lean_search","top1":"CreateAnnihilate.eq_create_or_annihilate","ts":"2026-07-02T15:10:25Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"FieldSpecification.normalOrderRel definition normalOrder","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_normalOrder","ts":"2026-07-02T15:10:47Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"normalOrder create annihilate decide normalOrderRel","tool":"lean_search","top1":"CreateAnnihilate.eq_create_or_annihilate","ts":"2026-07-02T15:11:08Z"}

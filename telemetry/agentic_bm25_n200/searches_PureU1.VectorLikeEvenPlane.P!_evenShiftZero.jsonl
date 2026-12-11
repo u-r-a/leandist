@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.P! evenShiftZero = 0","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero","ts":"2026-07-02T13:37:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane.P! basis!AsCharges","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T13:37:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! f =","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T13:37:58Z"}
+{"k":10,"method":"bm25","n_results":5,"query":"P!_evenShiftZero","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero","ts":"2026-07-02T13:38:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! evenFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T13:38:07Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Pi.evalLinearMap","tool":"lean_search","top1":"CKMMatrix.shift_cd_phase_pi","ts":"2026-07-02T13:38:20Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VectorLikeEvenPlane.P!_apply sum basis!AsCharges","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T13:38:28Z"}

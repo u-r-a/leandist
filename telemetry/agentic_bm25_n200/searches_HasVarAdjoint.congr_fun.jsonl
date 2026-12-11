@@ -1,0 +1,13 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint G F' -> (forall phi IsTestFunction phi -> F phi = G phi) -> HasVarAdjoint F F'","tool":"lean_search","top1":"HasVarAdjoint.mk","ts":"2026-07-02T13:10:36Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"HasVarAdjoint.of_eq signature","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T13:10:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint.of_eq ∀ {X","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T13:10:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint.mk adjoint test_fun_preserving signature","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T13:10:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint.adjoint ∫ inner","tool":"lean_search","top1":"HasVarAdjoint.adjoint","ts":"2026-07-02T13:10:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"structure HasVarAdjoint adjoint test_fun_preserving","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T13:10:56Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint unique_on_test_functions F F' G G'","tool":"lean_search","top1":"HasVarAdjoint.unique_on_test_functions","ts":"2026-07-02T13:11:03Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint.adjoint HasVarAdjoint F F' ∀ φ ψ IsTestFunction","tool":"lean_search","top1":"HasVarAdjoint.adjoint","ts":"2026-07-02T13:11:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"HasVarAdjoint.adjoint\" \"IsTestFunction\"","tool":"lean_search","top1":"HasVarAdjoint.adjoint","ts":"2026-07-02T13:11:36Z"}
+{"k":50,"method":"bm25","n_results":36,"query":"\"class HasVarAdjoint\"","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T13:11:44Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"HasVarAdjoint.mk\" \"test_fun_preserving'\" \"adjoint\"","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T13:12:07Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"HasVarAdjoint.adjoint\" \"inner ℝ\" \"F'\" \"F\"","tool":"lean_search","top1":"HasVarAdjoint.adjoint","ts":"2026-07-02T13:12:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint.mk IsTestFunction adjoint integral","tool":"lean_search","top1":"HasVarAdjoint.mk","ts":"2026-07-02T13:14:18Z"}

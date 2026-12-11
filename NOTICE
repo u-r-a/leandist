@@ -1,0 +1,12 @@
+LeanDist-200
+
+The artifact code is available under the MIT License in LICENSE.
+
+The data in benchmark/ and the theorem statements quoted in telemetry/ and
+verification/ are derived from PhysLib
+(https://github.com/leanprover-community/physlib, commit
+a5e62dc456783aac994678f3bea9cfd81ae42c2a), which is licensed under the
+Apache License, Version 2.0. LICENSE-PhysLib reproduces the license text from
+that commit.
+These derived statements, signatures, and dependency records remain under the
+Apache License, Version 2.0.

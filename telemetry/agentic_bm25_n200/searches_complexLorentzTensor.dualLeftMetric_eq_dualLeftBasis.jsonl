@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"complexLorentzTensor.dualLeftMetric fromPairT Fermion.dualLeftBasis 0 1","tool":"lean_search","top1":"complexLorentzTensor.dualLeftMetric_eq_fromPairT","ts":"2026-07-02T12:57:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"dualLeftMetric dualLeftBasis 0 dualLeftBasis 1 theorem","tool":"lean_search","top1":"complexLorentzTensor.actionT_dualLeftMetric","ts":"2026-07-02T12:57:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.fromPairT sub tmul map_sub","tool":"lean_search","top1":"complexLorentzTensor.contrMetric_eq_complexContrBasisFin4","ts":"2026-07-02T12:57:51Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.fromPairT :","tool":"lean_search","top1":"complexLorentzTensor.contrMetric_eq_complexContrBasisFin4","ts":"2026-07-02T12:58:02Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fromPairT map_sub sub","tool":"lean_search","top1":"complexLorentzTensor.dualLeftLeftUnit_eq_fromPairT","ts":"2026-07-02T12:58:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"def fromPairT TensorSpecies.Tensor fromPairT tmul","tool":"lean_search","top1":"complexLorentzTensor.contrMetric_eq_complexContrBasisFin4","ts":"2026-07-02T12:58:32Z"}

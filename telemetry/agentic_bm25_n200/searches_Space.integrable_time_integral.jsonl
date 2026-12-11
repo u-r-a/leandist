@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SchwartzMap integrable fun t => η (t, x) Time Space","tool":"lean_search","top1":"Space.integrable_fderiv_space","ts":"2026-07-02T13:28:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∀ {d : ℕ} (η : SchwartzMap (Time × Space d) ℝ) (x : Space d), MeasureTheory.Integrable (fun t => η (t, x))","tool":"lean_search","top1":"Space.integrable_fderiv_space","ts":"2026-07-02T13:28:16Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"iteratedFDeriv_zero η SchwartzMap","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_apply","ts":"2026-07-02T13:28:51Z"}

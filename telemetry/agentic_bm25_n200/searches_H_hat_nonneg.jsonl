@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"H_hat nonnegative MState","tool":"lean_search","top1":"H_hat","ts":"2026-07-02T15:01:59Z"}
+{"k":20,"method":"bm25","n_results":5,"query":"0 ≤ H_hat α ρ σ","tool":"lean_search","top1":"inner_rho_H_hat","ts":"2026-07-02T15:02:03Z"}
+{"k":20,"method":"bm25","n_results":6,"query":"H_hat positive semidefinite","tool":"lean_search","top1":"inner_rho_H_hat","ts":"2026-07-02T15:02:06Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"def H_hat","tool":"lean_search","top1":"inner_rho_H_hat","ts":"2026-07-02T15:02:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj positive 0 ≤","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T15:02:16Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"H_hat nonneg","tool":"lean_search","top1":"inner_rho_H_hat","ts":"2026-07-02T15:02:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat rpow nonneg 0 ≤ A ^ r","tool":"lean_search","top1":"HermitianMat.rpow_nonneg","ts":"2026-07-02T15:02:26Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"H_hat_conj_sigma proof H_hat definition γ","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:02:32Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"H_hat unfold simp HermitianMat.conj_nonneg rpow_nonneg","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:02:54Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"H_hat_nonneg","tool":"lean_search","top1":"inner_rho_H_hat","ts":"2026-07-02T15:03:02Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"H_hat exact HermitianMat.conj_nonneg MState.nonneg","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:03:43Z"}
+{"k":20,"method":"bm25","n_results":2,"query":"optimizer 0 ≤ H","tool":"lean_search","top1":"f_alpha_at_optimizer","ts":"2026-07-02T15:03:54Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"f_alpha H_hat definition alpha optimizer sandwiched trace γ (1 - α) / (2 * α)","tool":"lean_search","top1":"f_alpha_at_optimizer","ts":"2026-07-02T15:04:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"H_hat definition equals HermitianMat.conj ↑(↑σ ^ ((1 - α) / (2 * α)))","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:05:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HermitianMat conj_nonneg H_hat unfold H_hat α ρ σ 0 ≤","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:05:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"H_hat HermitianMat.conj ↑(↑σ ^ ((1 - α) / α)) ↑ρ ^ (α - 1)","tool":"lean_search","top1":"H_hat_conj_sigma","ts":"2026-07-02T15:05:45Z"}

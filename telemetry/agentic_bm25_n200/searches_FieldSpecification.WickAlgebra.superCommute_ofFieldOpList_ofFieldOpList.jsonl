@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FieldSpecification.WickAlgebra.superCommute ofFieldOpList exchangeSign","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.ofFieldOpList_mul_ofFieldOpList_eq_superCommute","ts":"2026-07-02T13:17:35Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"ofFieldOpList_mul_ofFieldOpList_eq_superCommute full","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.ofFieldOpList_mul_ofFieldOpList_eq_superCommute","ts":"2026-07-02T13:17:41Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"superCommute_ofFieldOpList_ofFieldOpList","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.ofFieldOpList_mul_ofFieldOpList_eq_superCommute","ts":"2026-07-02T13:17:46Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"exchangeSign smul_mul WickAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.anPart_mul_anPart_swap","ts":"2026-07-02T13:18:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"def superCommute WickAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_superCommute_eq_zero","ts":"2026-07-02T13:18:39Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"ofFieldOpList_mul_ofFieldOpList_eq_superCommute signature superCommute","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.ofFieldOpList_mul_ofFieldOpList_eq_superCommute","ts":"2026-07-02T13:19:00Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ofFieldOpList cons nil WickAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.timeOrder_ofFieldOpList_nil","ts":"2026-07-02T13:19:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"superCommute_apply WickAlgebra ofCrAnOp","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_ofCrAnOp_ofCrAnOp_commute","ts":"2026-07-02T13:19:53Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"eq_sub_iff_add_eq","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.equiv_iff_sub_mem_ideal","ts":"2026-07-02T13:20:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"eq_sub_iff_add_eq a = b - c iff a + c = b","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.equiv_iff_sub_mem_ideal","ts":"2026-07-02T13:20:13Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"add_sub_cancel_left theorem additive comm group","tool":"lean_search","top1":"LinearPMap.add_sub_le_cancel_left","ts":"2026-07-02T13:20:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"eq_sub_of_add_eq AddCommGroup","tool":"lean_search","top1":"LinearPMap.add_sub_sub_le_cancel","ts":"2026-07-02T13:20:48Z"}

@@ -1,0 +1,13 @@
+{"k":10,"method":"bm25","n_results":10,"query":"complexLorentzTensor.leftDualLeftUnit sum basis upL downL","tool":"lean_search","top1":"complexLorentzTensor.leftDualLeftUnit","ts":"2026-07-02T13:28:59Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"leftDualLeftUnit_eq_basis","tool":"lean_search","top1":"complexLorentzTensor.leftDualLeftUnit_eq_fromConstPair","ts":"2026-07-02T13:29:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Tensor.fromPairT basis tensor product basis","tool":"lean_search","top1":"complexLorentzTensor.contrMetric_eq_complexContrBasisFin4","ts":"2026-07-02T13:29:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"leftDualLeftUnit = ∑ i TensorSpecies.Tensor.basis ![complexLorentzTensor.Color.upL, complexLorentzTensor.Color.downL]","tool":"lean_search","top1":"complexLorentzTensor.leftDualLeftUnit","ts":"2026-07-02T13:29:12Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Tensor.permT basis","tool":"lean_search","top1":"realLorentzTensor.permT_basis_real","ts":"2026-07-02T13:29:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"leftDualLeftUnit_symm dualLeftLeftUnit_eq_basis proof permT_basis","tool":"lean_search","top1":"complexLorentzTensor.dualLeftLeftUnit_symm","ts":"2026-07-02T13:29:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.basis sum permT map_sum Fin 2","tool":"lean_search","top1":"realLorentzTensor.permT_basis_real","ts":"2026-07-02T13:29:51Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"leftDualLeftUnit_eq_basis complexLorentzTensor original name","tool":"lean_search","top1":"complexLorentzTensor.leftDualLeftUnit_eq_fromConstPair","ts":"2026-07-02T13:30:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rightDualRightUnit_eq_basis proof leftDualLeftUnit_eq_ofRat basis_eq_ofRat","tool":"lean_search","top1":"complexLorentzTensor.rightDualRightUnit_eq_ofRat","ts":"2026-07-02T13:30:29Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"complexLorentzTensor.ofRat sum basis_eq_ofRat ext","tool":"lean_search","top1":"complexLorentzTensor.dualRightMetric_eq_ofRat","ts":"2026-07-02T13:30:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.Basis.ext repr apply tensor equality basis.repr","tool":"lean_search","top1":"realLorentzTensor.contrT_basis_repr_apply_eq_fin","ts":"2026-07-02T13:30:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Module.Basis.ext ∀ repr equality","tool":"lean_search","top1":"Basis.conj_repr_apply","ts":"2026-07-02T13:31:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ofRat map_add map_sum RatComplexNum.toComplexNum","tool":"lean_search","top1":"Physlib.RatComplexNum.ofNat_mul_toComplexNum","ts":"2026-07-02T13:31:24Z"}

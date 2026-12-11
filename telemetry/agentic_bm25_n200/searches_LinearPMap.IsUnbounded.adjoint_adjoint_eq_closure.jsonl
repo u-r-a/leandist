@@ -1,0 +1,17 @@
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMap.IsUnbounded adjoint adjoint closure","tool":"lean_search","top1":"LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint","ts":"2026-07-02T14:20:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"IsClosed closure LinearPMap closure IsClosed eq","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:20:18Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"adjoint adjoint closure eq closure LinearPMap","tool":"lean_search","top1":"LinearPMap.IsUnbounded.adjoint_closure_eq_adjoint","ts":"2026-07-02T14:20:22Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"LinearPMap closure IsClosed closure isClosed","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:20:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LinearPMap closure IsClosed closure operator is closed","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:20:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearPMap.closure.IsClosed","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:20:44Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"closure.IsClosed\" \"LinearPMap\"","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:20:56Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LinearPMap closure isClosed graph topologicalClosure","tool":"lean_search","top1":"LinearPMap.IsClosed.isClosed_toFun_graph","ts":"2026-07-02T14:21:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"IsClosed\" \"U.closure\" \"LinearPMap\"","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:21:16Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LinearPMap IsClosable IsClosed closure","tool":"lean_search","top1":"LinearPMap.IsClosable.isClosed_iff","ts":"2026-07-02T14:21:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"isClosed_closure IsClosable LinearPMap","tool":"lean_search","top1":"LinearPMap.IsClosable.isClosed_iff","ts":"2026-07-02T14:21:33Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"isClosed_closure\"","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T14:21:51Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"adjoint IsClosed LinearPMap","tool":"lean_search","top1":"LinearPMap.IsUnbounded.isClosed_iff","ts":"2026-07-02T14:22:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearPMap closure_closure","tool":"lean_search","top1":"LinearPMap.closure_smul","ts":"2026-07-02T14:23:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"IsClosed\" \"topologicalClosure\" \"LinearPMap\"","tool":"lean_search","top1":"LinearPMap.IsClosed.sub_range_isClosed","ts":"2026-07-02T14:23:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"LinearPMap.IsClosed\" \"def\"","tool":"lean_search","top1":"LinearPMap.IsClosed.sub_range_isClosed","ts":"2026-07-02T14:23:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"IsClosed ↔\" \"toFun.graph\" \"LinearPMap\"","tool":"lean_search","top1":"LinearPMap.IsClosed.isClosed_toFun_graph","ts":"2026-07-02T14:24:38Z"}

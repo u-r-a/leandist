@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"IsSymmetric realNumericalRange regularityDomain IsConnected BddAbove","tool":"lean_search","top1":"LinearPMap.IsSymmetric.regularityDomain_isConnected_of_bddBelow","ts":"2026-07-02T13:00:51Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"BddAbove upperBounds Nonempty definition Set upperBounds","tool":"lean_search","top1":"le_ciSup_inf_ciSup","ts":"2026-07-02T13:01:12Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"lt_add_one real m lemma","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T13:01:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"BddAbove upperBounds Set.Nonempty","tool":"lean_search","top1":"le_ciSup_inf_ciSup","ts":"2026-07-02T13:01:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"self_lt_add_right one real m m + 1","tool":"lean_search","top1":"SM.SMNoGrav.One.linearParametersQENeqZero.hvw","ts":"2026-07-02T13:02:02Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"regularityDomain_isConnected_of_bddAbove","tool":"lean_search","top1":"LinearPMap.IsSymmetric.regularityDomain_isConnected_iff","ts":"2026-07-02T13:02:07Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"lt_add_of_pos_right zero_lt_one","tool":"lean_search","top1":"OptimalHypothesisRate.pos_of_lt_one","ts":"2026-07-02T13:02:25Z"}

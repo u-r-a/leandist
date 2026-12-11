@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"StandardModel.HiggsField.Potential IsMaxOn toFun normSq μ2 𝓵","tool":"lean_search","top1":"StandardModel.HiggsField.Potential.as_quad","ts":"2026-07-02T13:01:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Potential isMaxOn 𝓵 neg μ2 normSq","tool":"lean_search","top1":"StandardModel.HiggsField.Potential.μ2_neg","ts":"2026-07-02T13:01:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Potential neg μ2 𝓵 toFun neg","tool":"lean_search","top1":"StandardModel.HiggsField.Potential.neg_𝓵_toFun_neg","ts":"2026-07-02T13:01:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HiggsField normSq zero iff field zero","tool":"lean_search","top1":"StandardModel.HiggsField.normSq_zero","ts":"2026-07-02T13:01:19Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"(-a) / (2 * -b) = a / (2 * b) real","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T13:01:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"neg_div_neg Real (-a) / (-b) = a / b","tool":"lean_search","top1":"Cosmology.SpatialGeometry.mul_sinh_as_div","ts":"2026-07-02T13:02:09Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"isMaxOn_iff_field_of_𝓵_neg Potential theorem","tool":"lean_search","top1":"StandardModel.HiggsField.Potential.isMaxOn_iff_isMinOn_neg","ts":"2026-07-02T13:02:50Z"}

@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential gaugeTransform zero","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.gaugeTransform_gaugeTransform","ts":"2026-07-02T14:07:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential ext val equality","tool":"lean_search","top1":"Time.ext","ts":"2026-07-02T14:07:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential ofGradient zero","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.ofGradient_zero","ts":"2026-07-02T14:07:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"gaugeTransform_zero ElectromagneticPotential","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.gaugeTransform_gaugeTransform","ts":"2026-07-02T14:07:45Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"ElectromagneticPotential eq_of_val_eq gaugeTransform_apply ofGradient_zero proof","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.gaugeTransform_apply","ts":"2026-07-02T14:08:11Z"}

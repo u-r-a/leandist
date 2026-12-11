@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.conj Matrix multiplication associativity","tool":"lean_search","top1":"HermitianMat.compoundHermitian_conj","ts":"2026-07-02T13:22:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj (C * B) A","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T13:22:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"def HermitianMat.conj","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T13:22:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat ext coe matrix","tool":"lean_search","top1":"HermitianMat.instCoeMatrix","ts":"2026-07-02T13:22:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conj_apply","tool":"lean_search","top1":"HermitianMat.conj_apply","ts":"2026-07-02T13:22:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.conjTranspose Matrix.mul_assoc","tool":"lean_search","top1":"Matrix.PosSemidef.mul_mul_conjTranspose_mono","ts":"2026-07-02T13:22:58Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Matrix.conjTranspose_mul","tool":"lean_search","top1":"Matrix.PosSemidef.mul_mul_conjTranspose_mono","ts":"2026-07-02T13:23:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(A * B).conjTranspose = B.conjTranspose * A.conjTranspose","tool":"lean_search","top1":"conjTranspose_isometry_mul_isometry_le_one","ts":"2026-07-02T13:23:11Z"}

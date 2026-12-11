@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.preContrMetricVal sum minkowskiMatrix contrBasis tensor","tool":"lean_search","top1":"Lorentz.preContrMetricVal_expand_tmul","ts":"2026-07-02T13:38:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"minkowskiMatrix diagonal Sum.inl Sum.inr","tool":"lean_search","top1":"minkowskiMatrix.as_diagonal","ts":"2026-07-02T13:38:56Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"sum_sum_type Finset Sum.inl Sum.inr","tool":"lean_search","top1":"TwoHiggsDoublet.PotentialParameters.stabilityCounterExample_η","ts":"2026-07-02T13:39:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.preContrMetricVal = ∑ i, minkowskiMatrix i i","tool":"lean_search","top1":"Lorentz.preContrMetricVal","ts":"2026-07-02T13:39:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorProduct smul_tmul smul tensor product","tool":"lean_search","top1":"SuperSymmetry.SU5.ChargeSpectrum.ofPotentialTerm'_W2_finset","ts":"2026-07-02T13:39:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fintype.sum_sum_type ∑ x : α ⊕ β","tool":"lean_search","top1":"KroneckerDelta.sum_sum_smul_eq_zero","ts":"2026-07-02T13:40:06Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Fintype.sum_sum_type Sum.elim theorem ∑ x : α ⊕ β","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.Pa'_elim_eq_iff","ts":"2026-07-02T13:40:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fin.sum_univ_one theorem name ∑ i : Fin 1","tool":"lean_search","top1":"SMνCharges.sum_one","ts":"2026-07-02T13:40:42Z"}

@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat RCLike.im diagonal imaginary zero A x x","tool":"lean_search","top1":"HermitianMat.diagonal_zero","ts":"2026-07-02T12:44:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat IsHermitian coe matrix ext apply conjTranspose","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eq_any_isometry","ts":"2026-07-02T12:44:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RCLike.im_eq_zero star self conjugate","tool":"lean_search","top1":"HermitianMat.complex_im_eq_zero","ts":"2026-07-02T12:44:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RCLike.conj_eq_iff im zero","tool":"lean_search","top1":"HermitianMat.complex_im_eq_zero","ts":"2026-07-02T12:44:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.IsHermitian apply diagonal star A i i","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eq_any_unitary","ts":"2026-07-02T12:44:46Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat ext val property IsHermitian","tool":"lean_search","top1":"MassUnit.property","ts":"2026-07-02T12:44:56Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat isHermitian field coe IsHermitian","tool":"lean_search","top1":"HermitianMat.eq_IsHermitian","ts":"2026-07-02T12:44:56Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Matrix.IsHermitian iff conjTranspose apply","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eq_any_isometry","ts":"2026-07-02T12:44:56Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Matrix.IsHermitian apply star x y equals","tool":"lean_search","top1":"Matrix.IsHermitian.iInf_eigenvalues_le_dotProduct_mulVec","ts":"2026-07-02T12:45:02Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"IsHermitian iff A i j = star A j i","tool":"lean_search","top1":"Matrix.IsHermitian.iInf_eigenvalues_le_dotProduct_mulVec","ts":"2026-07-02T12:45:02Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"conjTranspose_apply Matrix star","tool":"lean_search","top1":"Fermion.metricRaw_comm_star","ts":"2026-07-02T12:45:02Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"RCLike.im_eq_zero_of_eq_conj","tool":"lean_search","top1":"HermitianMat.complex_im_eq_zero","ts":"2026-07-02T12:45:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"RCLike im_eq_zero ofReal re_add_im","tool":"lean_search","top1":"Lorentz.SL2C.toLorentzGroup_fst_col","ts":"2026-07-02T12:45:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"IsSelfAdjoint RCLike.im zero","tool":"lean_search","top1":"Matrix.IsHermitian.smul_im_zero","ts":"2026-07-02T12:45:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RCLike.im_conj star im neg","tool":"lean_search","top1":"Matrix.IsHermitian.smul_im_zero","ts":"2026-07-02T12:45:32Z"}

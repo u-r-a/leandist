@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1 ConstAbsSorted LinSols odd equal zero","tool":"lean_search","top1":"PureU1.ConstAbsSorted.AFL_odd_zero","ts":"2026-07-02T12:59:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LinSols ext val equals zero PureU1","tool":"lean_search","top1":"pureU1_anomalyFree_ext","ts":"2026-07-02T12:59:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ConstAbsSorted A = 0","tool":"lean_search","top1":"PureU1.ConstAbsSorted.boundary_castSucc","ts":"2026-07-02T12:59:28Z"}

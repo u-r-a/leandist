@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Matrix.toLin' reindex LinearEquiv.of_relabel","tool":"lean_search","top1":"Matrix.reindex_toLin'","ts":"2026-07-02T13:08:20Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Matrix.reindex_left_toLin'","tool":"lean_search","top1":"Matrix.reindex_right_toLin'","ts":"2026-07-02T13:08:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LinearMap.coe_comp function composition simp","tool":"lean_search","top1":"Lorentz.Vector.isLorentz_iff_comp_adjoint_eq_id","ts":"2026-07-02T13:08:46Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"LinearEquiv.of_relabel_refl statement Semiring","tool":"lean_search","top1":"LinearEquiv.of_relabel_refl","ts":"2026-07-02T13:09:07Z"}

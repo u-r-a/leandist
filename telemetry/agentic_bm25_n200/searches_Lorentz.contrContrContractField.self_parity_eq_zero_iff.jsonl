@@ -1,0 +1,20 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.contrContrContractField tensor parity equals zero iff","tool":"lean_search","top1":"Lorentz.contrContrContractField.right_parity","ts":"2026-07-02T13:26:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"sum squares zero real forall fin y.val i y = 0 Lorentz ContrMod","tool":"lean_search","top1":"Lorentz.contrContrContractField.matrix_eq_iff_eq_forall'","ts":"2026-07-02T13:26:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.ContrMod ext val zero","tool":"lean_search","top1":"Lorentz.ContrMod.ext","ts":"2026-07-02T13:26:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Finset sum_sq_eq_zero real","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T13:26:18Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sum sq_eq_zero iff Finset ℝ","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T13:26:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Finset.sum_eq_zero_iff_of_nonneg real squares","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T13:26:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sum_eq_zero_iff_of_nonneg","tool":"lean_search","top1":"Lorentz.Vector.sum_basis_eq_zero_iff","ts":"2026-07-02T13:26:24Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Finset.sum_eq_zero_iff_of_nonneg","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T13:26:36Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"sum_nonneg one_le_sum real finset","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T13:26:36Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"sq_eq_zero_iff real","tool":"lean_search","top1":"Vs_zero_iff_cos_sin_zero","ts":"2026-07-02T13:26:36Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Finset.single_le_sum signature","tool":"lean_search","top1":"PauliMatrix.ofCliffordAlgebra_ι_single","ts":"2026-07-02T13:26:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PiLp norm_sq_eq_sum real finite function","tool":"lean_search","top1":"Lorentz.Velocity.norm_spatialPart_sq_eq","ts":"2026-07-02T13:27:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Lorentz.contrContrContractField parity zero iff y = 0","tool":"lean_search","top1":"Lorentz.contrContrContractField.right_parity","ts":"2026-07-02T13:27:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"dotProduct self eq zero real iff","tool":"lean_search","top1":"Matrix.PosSemidef.zero_dotProduct_zero_iff","ts":"2026-07-02T13:27:20Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"EuclideanSpace inner_self_eq_zero","tool":"lean_search","top1":"ClassicalMechanics.HarmonicOscillator.gradient_inner_self","ts":"2026-07-02T13:27:20Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PiLp norm_eq_zero function zero iff","tool":"lean_search","top1":"Time.eq_zero_iff","ts":"2026-07-02T13:27:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mul_self_eq_zero real theorem","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HarmonicOscillator.eigenfunction_mul_self","ts":"2026-07-02T13:27:41Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"inner pi real sum apply mul apply","tool":"lean_search","top1":"CKMMatrix.ubOnePhaseCond_shift_solution","ts":"2026-07-02T13:27:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.ContrMod.val_zero zero","tool":"lean_search","top1":"Lorentz.ContrMod.val_smul","ts":"2026-07-02T13:28:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"inner_self_eq_sum Fin real function","tool":"lean_search","top1":"Space.deriv_eq_inner_self","ts":"2026-07-02T13:28:36Z"}

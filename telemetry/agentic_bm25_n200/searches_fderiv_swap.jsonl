@@ -1,0 +1,30 @@
+{"k":20,"method":"bm25","n_results":20,"query":"ContDiff 2 fderiv fderiv mixed partial derivatives","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:19:13Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"fderiv_uncurry commute fderiv IsRCLikeNormedField","tool":"lean_search","top1":"fderiv_uncurry_comp_fst","ts":"2026-07-02T14:19:18Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiff 𝕜 2 fderiv fun x' fderiv fun y' equality","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:19:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv_curry_commute","tool":"lean_search","top1":"fderiv_curry_snd","ts":"2026-07-02T14:19:33Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"iteratedFDeriv symmetric second derivative ContDiff","tool":"lean_search","top1":"Physlib.derivative_physHermite","ts":"2026-07-02T14:19:39Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"(fderiv 𝕜 (fun x' => (fderiv 𝕜 (fun y' => f x' y') y) dy) x) dx = (fderiv 𝕜 (fun y' => (fderiv 𝕜 (fun x' => f x' y') x) dx) y) dy","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:19:48Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDeriv_eq_comp_right fderiv fderiv ContDiffAt two","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T14:19:56Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"second derivative symmetric ContDiffAt fderiv fderiv","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T14:20:02Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt fderiv iteratedFDeriv","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T14:20:09Z"}
+{"k":50,"method":"bm25","n_results":22,"query":"iteratedFDeriv symmetric","tool":"lean_search","top1":"RigidBody.inertiaTensor_symmetric","ts":"2026-07-02T14:20:14Z"}
+{"k":50,"method":"bm25","n_results":0,"query":"IsSymmSndFDerivAt","tool":"lean_search","top1":null,"ts":"2026-07-02T14:20:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"IsRCLikeNormedField ContDiff 2 fderiv","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:20:30Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiff iteratedFDeriv fderiv","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:20:48Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv fderiv_comm","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:21:05Z"}
+{"k":50,"method":"bm25","n_results":22,"query":"iteratedFDeriv_symmetric","tool":"lean_search","top1":"RigidBody.inertiaTensor_symmetric","ts":"2026-07-02T14:21:15Z"}
+{"k":50,"method":"bm25","n_results":20,"query":"ContDiffAt second derivative symmetric IsRCLikeNormedField","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T14:21:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDerivWithin symm ContinuousMultilinearMap","tool":"lean_search","top1":"MSSMCharges.toSplitSMPlusH_symm_apply","ts":"2026-07-02T14:21:37Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"apply_perm iteratedFDeriv","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_apply","ts":"2026-07-02T14:22:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt iteratedFDerivWithin_eq","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T14:22:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(fderiv 𝕜 (fun x => (fderiv 𝕜 f x) v) x) w = (fderiv 𝕜 (fun x => (fderiv 𝕜 f x) w) x) v","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T14:22:56Z"}
+{"k":50,"method":"bm25","n_results":0,"query":"SymmSndFDeriv","tool":"lean_search","top1":null,"ts":"2026-07-02T14:23:27Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDeriv permute arguments symmetric theorem ContDiff","tool":"lean_search","top1":"RigidBody.inertiaTensor_symmetric","ts":"2026-07-02T14:23:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"iteratedFDerivWithin_apply_perm","tool":"lean_search","top1":"WickContraction.Perm.trans","ts":"2026-07-02T14:24:06Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv_fderiv_apply_comm","tool":"lean_search","top1":"Space.fderiv_eval_apply","ts":"2026-07-02T14:24:25Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDeriv swap","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_apply","ts":"2026-07-02T14:24:40Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiff fderiv fderiv_eq_iteratedFDeriv","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_eq","ts":"2026-07-02T14:24:58Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Schwarz theorem second derivative commute","tool":"lean_search","top1":"Physlib.derivative_physHermite","ts":"2026-07-02T14:25:20Z"}
+{"k":50,"method":"bm25","n_results":2,"query":"secondFDeriv symmetric","tool":"lean_search","top1":"RigidBody.inertiaTensor_symmetric","ts":"2026-07-02T14:26:02Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDerivWithin_succ","tool":"lean_search","top1":"Physlib.Fin.finExtractOnPermHom","ts":"2026-07-02T14:26:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"iteratedFDeriv_eq_iteratedFDerivWithin_univ","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_eq","ts":"2026-07-02T14:26:26Z"}

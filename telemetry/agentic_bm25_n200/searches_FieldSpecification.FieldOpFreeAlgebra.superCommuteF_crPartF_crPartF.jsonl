@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"superCommuteF crPartF FieldOpFreeAlgebra","tool":"lean_search","top1":"FieldSpecification.FieldOpFreeAlgebra.crPartF_mul_crPartF_eq_superCommuteF","ts":"2026-07-02T12:42:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"eq_sub_of_add_eq","tool":"lean_search","top1":"FieldStatistic.add_eq_mul","ts":"2026-07-02T12:42:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"_ = _ - _ iff _ + _ = _ eq_sub_iff_add_eq","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.equiv_iff_sub_mem_ideal","ts":"2026-07-02T12:42:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"superCommuteF definition FieldOpFreeAlgebra","tool":"lean_search","top1":"FieldSpecification.FieldOpFreeAlgebra.superCommuteF_bonsonic_symm","ts":"2026-07-02T12:42:55Z"}

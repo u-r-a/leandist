@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat reindex addition A.reindex e + B.reindex e = (A + B).reindex e","tool":"lean_search","top1":"HermitianMat.reindex_sub","ts":"2026-07-02T14:04:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat ext extensionality mat coe equality","tool":"lean_search","top1":"HermitianMat.continuous_mat","ts":"2026-07-02T14:04:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.reindex add (A + B)","tool":"lean_search","top1":"Matrix.reindex_eq_conj","ts":"2026-07-02T14:04:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.reindex_apply","tool":"lean_search","top1":"Matrix.reindex_eq_conj","ts":"2026-07-02T14:04:21Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat extensionality theorem ext i j","tool":"lean_search","top1":"HermitianMat.ext","ts":"2026-07-02T14:04:27Z"}

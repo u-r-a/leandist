@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential.ofGradient add Differentiable","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.differentiable_ofGradient","ts":"2026-07-02T12:50:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.deriv add Differentiable","tool":"lean_search","top1":"SpaceTime.differentiable_deriv","ts":"2026-07-02T12:50:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential ext val","tool":"lean_search","top1":"Time.ext","ts":"2026-07-02T12:50:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.deriv_add","tool":"lean_search","top1":"SpaceTime.deriv_commute","ts":"2026-07-02T12:50:26Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"DifferentiableAt fderiv_add","tool":"lean_search","top1":"fderiv_inner_apply'","ts":"2026-07-02T12:50:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ofGradient_add","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.ofGradient_equivariant","ts":"2026-07-02T12:50:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv_add : DifferentiableAt f DifferentiableAt g fderiv (fun y => f y + g y)","tool":"lean_search","top1":"fderiv_inner_apply'","ts":"2026-07-02T12:51:15Z"}

@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"CanonicalEnsemble mathematicalPartitionFunction add","tool":"lean_search","top1":"CanonicalEnsemble.mathematicalPartitionFunction_nsmul","ts":"2026-07-02T14:40:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble add μ energy Prod integral exp","tool":"lean_search","top1":"CanonicalEnsemble.integral_energy_bolt","ts":"2026-07-02T14:40:39Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"mathematicalPartitionFunction_add","tool":"lean_search","top1":"CanonicalEnsemble.mathematicalPartitionFunction_nsmul","ts":"2026-07-02T14:40:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∫ x, f x ∂μ * ∫ y, g y ∂ν = ∫ z, f z.1 * g z.2 ∂Measure.prod","tool":"lean_search","top1":"Space.IsDistBounded.instHasTemperateGrowthProdProdOfOpensMeasurableSpace","ts":"2026-07-02T14:40:50Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"integral_prod_mul Measure.prod integral_mul_integral","tool":"lean_search","top1":"Space.integral_volume_eq_spherical","ts":"2026-07-02T14:40:53Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"CanonicalEnsemble μBolt add prod mathematical partition function measure univ","tool":"lean_search","top1":"CanonicalEnsemble.μBolt_add","ts":"2026-07-02T14:40:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mathematicalPartitionFunction μBolt univ","tool":"lean_search","top1":"CanonicalEnsemble.mathematicalPartitionFunction_pos","ts":"2026-07-02T14:41:03Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Measure.real prod univ","tool":"lean_search","top1":"Hₛ_uniform","ts":"2026-07-02T14:41:11Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasureTheory Measure.real prod Set.univ multiplication","tool":"lean_search","top1":"Space.lintegral_radialMeasure_eq_spherical_mul","ts":"2026-07-02T14:41:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Temperature ofβ β","tool":"lean_search","top1":"Temperature.ofβ_β","ts":"2026-07-02T14:41:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"Measure.real\" \"prod\"","tool":"lean_search","top1":"Space.IsDistBounded.instHasTemperateGrowthProdProdOfOpensMeasurableSpace","ts":"2026-07-02T14:41:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ENNReal.toReal_mul","tool":"lean_search","top1":"ENNReal.tendsto_toReal_iff_of_eventually_ne_top","ts":"2026-07-02T14:41:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"μBolt withDensity exp energy","tool":"lean_search","top1":"CanonicalEnsemble.integral_energy_bolt","ts":"2026-07-02T14:42:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Measure.prod_apply univ real toReal Measure.prod Set.univ","tool":"lean_search","top1":"CanonicalEnsemble.mathematicalPartitionFunction_comp_ofβ_apply","ts":"2026-07-02T14:42:36Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"integral_prod integral_prod_mul","tool":"lean_search","top1":"CanonicalEnsemble.integral_bolt_eq_integral_mul_exp","ts":"2026-07-02T14:42:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasureTheory.Measure.prod_apply measurableSet_prod Set.univ","tool":"lean_search","top1":"Space.lintegral_radialMeasure_eq_spherical_mul","ts":"2026-07-02T14:42:59Z"}

@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"V.termOfMassDim h m φ = c * ‖φ‖ ^ m HasMaxMassDimLE IsInvariant HiggsVec","tool":"lean_search","top1":"StandardModel.HiggsField.EffectivePotential.termOfMassDim_zero_of_odd","ts":"2026-07-02T13:09:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HiggsField.EffectivePotential ∃ c termOfMassDim norm pow IsInvariant","tool":"lean_search","top1":"StandardModel.HiggsField.EffectivePotential.termOfMassDim_isInvariant","ts":"2026-07-02T13:10:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"termOfMassDim_eq_norm_pow","tool":"lean_search","top1":"StandardModel.HiggsField.EffectivePotential.apply_eq_sum_norm_pow","ts":"2026-07-02T13:10:05Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HiggsVec norm smul unit exists norm","tool":"lean_search","top1":"StandardModel.HiggsVec.gaugeGroupI_smul_norm","ts":"2026-07-02T13:10:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Real norm pow eq zero norm_eq_zero pow_eq_zero","tool":"lean_search","top1":"tanh_const_mul_iteratedDeriv_norm_eq_iteratedFDeriv_norm","ts":"2026-07-02T13:10:39Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"pow_eq_zero iff Nat.succ real","tool":"lean_search","top1":"Space.IsDistBounded.nat_pow","ts":"2026-07-02T13:11:00Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"div_mul_cancel₀ a / b * b = a","tool":"lean_search","top1":"TemperatureUnit.div_mul_div_coe","ts":"2026-07-02T13:12:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"div_mul_cancel₀","tool":"lean_search","top1":"TemperatureUnit.div_mul_div_coe","ts":"2026-07-02T13:13:14Z"}

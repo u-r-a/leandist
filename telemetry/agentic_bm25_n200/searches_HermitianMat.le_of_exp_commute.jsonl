@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat exp_le_exp A.exp ≤ B.exp A ≤ B","tool":"lean_search","top1":"MState.exp_val_le_exp_val","ts":"2026-07-02T14:50:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.exp monotone iff exp_le_exp_iff","tool":"lean_search","top1":"MState.exp_val_le_exp_val","ts":"2026-07-02T14:50:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat.log exp log_exp exp_log","tool":"lean_search","top1":"HermitianMat.scalarLogApprox_eq","ts":"2026-07-02T14:50:43Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HermitianMat log exp identity exp.log =","tool":"lean_search","top1":"HermitianMat.scalarLogApprox_eq","ts":"2026-07-02T14:50:46Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HermitianMat log exp A.log A.exp.log exp_log log_exp cfc Real.exp Real.log","tool":"lean_search","top1":"Matrix.IsHermitian.log_smul_of_ne_zero","ts":"2026-07-02T14:50:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"A.exp.log = A HermitianMat.exp log cfc Real.log Real.exp","tool":"lean_search","top1":"Matrix.IsHermitian.log_smul_of_ne_zero","ts":"2026-07-02T14:50:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.exp_eq cfc Real.exp exp = cfc","tool":"lean_search","top1":"HermitianMat.cfc_eq","ts":"2026-07-02T14:51:05Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat.exp PosDef positive definite","tool":"lean_search","top1":"HermitianMat.posDef_of_posDef_le","ts":"2026-07-02T14:51:12Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"cfc Real.log Real.exp = identity cfc_comp log_exp HermitianMat","tool":"lean_search","top1":"Matrix.IsHermitian.log_smul_of_ne_zero","ts":"2026-07-02T14:51:33Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"A.exp ≤ B.exp → A ≤ B HermitianMat","tool":"lean_search","top1":"HermitianMat.exp_nonneg","ts":"2026-07-02T14:51:42Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat.cfc id = A cfc_id","tool":"lean_search","top1":"HermitianMat.cfc_id","ts":"2026-07-02T14:51:59Z"}

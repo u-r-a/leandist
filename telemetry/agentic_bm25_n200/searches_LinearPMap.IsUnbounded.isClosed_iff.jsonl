@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"IsUnbounded IsClosed adjoint.adjoint =","tool":"lean_search","top1":"LinearPMap.IsUnbounded.adjoint","ts":"2026-07-02T12:52:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearPMap IsClosed closure =","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T12:52:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsUnbounded IsClosable","tool":"lean_search","top1":"LinearPMap.IsUnbounded.isClosable","ts":"2026-07-02T12:53:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"adjoint_adjoint_eq_closure isClosed_iff","tool":"lean_search","top1":"LinearPMap.IsClosed.closure_eq","ts":"2026-07-02T12:53:05Z"}

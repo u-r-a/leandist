@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential toFieldStrength minkowskiMatrix SpaceTime.deriv Lorentz.Vector.basis","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.toFieldStrength_eq_sum_basis_single","ts":"2026-07-02T14:32:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Basis.tensorProduct repr sum basis tensorProduct smul","tool":"lean_search","top1":"Electromagnetism.DistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_fieldStrength","ts":"2026-07-02T14:32:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Basis.sum_repr basis tensorProduct","tool":"lean_search","top1":"Electromagnetism.DistElectromagneticPotential.magneticFieldMatrix_basis_repr_eq_fieldStrength","ts":"2026-07-02T14:32:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.Basis sum repr self finset","tool":"lean_search","top1":"divergence_eq_sum_fderiv","ts":"2026-07-02T14:32:34Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Module.Basis.sum_repr","tool":"lean_search","top1":"Basis.conj_repr_apply","ts":"2026-07-02T14:32:41Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"toFieldStrength_eq_sum_basis original name sum κ minkowskiMatrix μ κ","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.toFieldStrength_eq_sum_basis_single","ts":"2026-07-02T14:33:03Z"}

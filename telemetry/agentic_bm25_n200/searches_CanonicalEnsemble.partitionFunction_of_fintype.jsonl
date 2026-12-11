@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"CanonicalEnsemble partitionFunction sum Real.exp energy Temperature beta","tool":"lean_search","top1":"CanonicalEnsemble.meanEnergy_eq_neg_deriv_log_Z_of_beta","ts":"2026-07-02T13:09:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"partitionFunction Fintype IsFinite sum μBolt real singleton","tool":"lean_search","top1":"CanonicalEnsemble.μBolt_of_fintype","ts":"2026-07-02T13:09:39Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"CanonicalEnsemble.partitionFunction mathematicalPartitionFunction phaseSpaceunit dof","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_def","ts":"2026-07-02T13:09:44Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"partitionFunction_of_fintype CanonicalEnsemble","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_nsmul","ts":"2026-07-02T13:09:50Z"}

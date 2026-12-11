@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"QuantumMechanics.SpaceDHilbertSpace.MemHS ae_eq measurable square integrable","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.MemHS.add","ts":"2026-07-02T12:54:14Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable ae_eq iff congr","tool":"lean_search","top1":"WickContraction.mem_congr_iff","ts":"2026-07-02T12:54:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Integrable congr ae_eq norm square","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HarmonicOscillator.eigenfunction_square_integrable","ts":"2026-07-02T12:54:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Integrable.congr ae_eq","tool":"lean_search","top1":"CanonicalEnsemble.integrable_energy_congr","ts":"2026-07-02T12:54:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable.congr","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T12:54:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"aestronglyMeasurable congr ae_eq","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T12:54:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Integrable.congr","tool":"lean_search","top1":"CanonicalEnsemble.integrable_energy_congr","ts":"2026-07-02T12:54:34Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MeasureTheory.AEStronglyMeasurable congr ae_eq","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T12:54:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable.ae_eq_mk","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.coe_mk_ae","ts":"2026-07-02T12:54:50Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable of ae_eq","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T12:54:50Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"StronglyMeasurable.aestronglyMeasurable","tool":"lean_search","top1":"QuantumMechanics.radiusPowLM_apply_stronglyMeasurable","ts":"2026-07-02T12:54:50Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ae strongly measurable ae_eq AEStronglyMeasurable","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T12:54:56Z"}

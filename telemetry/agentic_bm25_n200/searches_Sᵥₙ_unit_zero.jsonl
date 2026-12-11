@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Sᵥₙ MState Unique entropy zero","tool":"lean_search","top1":"Sᵥₙ_of_pure_zero","ts":"2026-07-02T13:53:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState Unique ext pure default","tool":"lean_search","top1":"MState.M_default","ts":"2026-07-02T13:53:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Ket default Unique pure MState","tool":"lean_search","top1":"MState.M_default","ts":"2026-07-02T13:53:54Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Sᵥₙ_of_unique","tool":"lean_search","top1":"Sᵥₙ_continuous","ts":"2026-07-02T13:53:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Ket.mk norm one","tool":"lean_search","top1":"KetUpToPhase.lift_mk","ts":"2026-07-02T13:54:03Z"}

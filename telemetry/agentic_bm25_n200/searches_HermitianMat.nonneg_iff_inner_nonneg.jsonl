@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat 0 ≤ A ↔ ∀ B 0 ≤ B → 0 ≤ Inner.inner ℝ A B","tool":"lean_search","top1":"HermitianMat.inner_mono","ts":"2026-07-02T13:29:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat positive iff inner nonnegative all positive","tool":"lean_search","top1":"HermitianMat.inner_negPart_neg_iff","ts":"2026-07-02T13:29:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat negPart nonnegative A⁻ 0 ≤","tool":"lean_search","top1":"HermitianMat.negPart_eq_negPart_toMat","ts":"2026-07-02T13:29:31Z"}

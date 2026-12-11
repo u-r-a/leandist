@@ -1,0 +1,17 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.P! evenShiftFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_on_evenShiftFst_self","ts":"2026-07-02T14:11:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! f basis!AsCharges sum","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T14:11:10Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"VectorLikeEvenPlane.P! evenShiftFst = f j","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_on_evenShiftFst_self","ts":"2026-07-02T14:11:20Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.P! :","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T14:11:25Z"}
+{"k":20,"method":"bm25","n_results":14,"query":"P!_evenShiftFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_on_evenShiftFst_self","ts":"2026-07-02T14:11:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"P!_evenShiftZero P!_evenShiftLast P!_evenShiftSnd","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.sum_evenShift","ts":"2026-07-02T14:11:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"basis!AsCharges finsupp total P! definition sum","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.smul_basis!AsCharges_in_span","ts":"2026-07-02T14:11:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"def P!\" \"VectorLikeEvenPlane\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P!_P!_accCube","ts":"2026-07-02T14:11:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! Pa zero","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa_zero!","ts":"2026-07-02T14:12:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.Pa P P! =","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T14:12:07Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PureU1.VectorLikeEvenPlane.P! basis!AsCharges linear combination apply single_eq_same sum","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T14:12:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! evenShiftSnd evenShiftFst negative","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T14:12:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P!_evenSnd_evenFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T14:12:46Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PureU1.VectorLikeEvenPlane.Pa P_P!","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T14:12:53Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.P!_zero proof f = 0 coefficients basis","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_val","ts":"2026-07-02T14:13:15Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"Pa g f = PureU1.VectorLikeEvenPlane.P g + PureU1.VectorLikeEvenPlane.P! f\"","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T14:14:37Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Finset.sum_eq_single signature","tool":"lean_search","top1":"Space.euclid_gradient_eq_sum","ts":"2026-07-02T14:15:01Z"}

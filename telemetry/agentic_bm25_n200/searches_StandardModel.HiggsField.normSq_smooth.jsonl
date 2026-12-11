@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"StandardModel.HiggsField normSq ContMDiff","tool":"lean_search","top1":"StandardModel.HiggsField.normSq_zero","ts":"2026-07-02T13:54:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HiggsField normSq smooth ContMDiff inner_self","tool":"lean_search","top1":"StandardModel.HiggsField.inner_self_eq_normSq","ts":"2026-07-02T13:54:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ContMDiff Complex reCLM comp","tool":"lean_search","top1":"StandardModel.HiggsField.apply_re_smooth","ts":"2026-07-02T13:54:57Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ContMDiff continuous linear map comp","tool":"lean_search","top1":"EuclideanGroup.mul_linear","ts":"2026-07-02T13:55:02Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ContMDiff.comp ContMDiff.continuousLinearMap","tool":"lean_search","top1":"QuantumMechanics.momentum_comp_position_eq","ts":"2026-07-02T13:55:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ContinuousLinearMap.contMDiff","tool":"lean_search","top1":"ClassicalMechanics.HarmonicOscillator.Trajectory.contMDiff_iff_contDiff_coord","ts":"2026-07-02T13:55:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContMDiff re Complex.reCLM","tool":"lean_search","top1":"StandardModel.HiggsField.apply_re_smooth","ts":"2026-07-02T13:55:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContinuousLinearMap ContMDiff map smooth","tool":"lean_search","top1":"StandardModel.HiggsField.toVec_smooth","ts":"2026-07-02T13:55:30Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ContMDiff.re","tool":"lean_search","top1":"StandardModel.HiggsField.apply_re_smooth","ts":"2026-07-02T13:55:44Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ContinuousLinearMap.contMDiff ContMDiff.comp","tool":"lean_search","top1":"QuantumMechanics.momentum_comp_position_eq","ts":"2026-07-02T13:56:03Z"}

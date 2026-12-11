@@ -1,0 +1,9 @@
+{"k":20,"method":"bm25","n_results":20,"query":"TwoHiggsDoublet gramMatrix det re gramVector 1 / 4","tool":"lean_search","top1":"TwoHiggsDoublet.gramMatrix_det_nonneg","ts":"2026-07-02T13:33:06Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"det.re = 1 / 4 gramVector Sum.inl Sum.inr","tool":"lean_search","top1":"TwoHiggsDoublet.gramMatrix_eq_component_gramVector","ts":"2026-07-02T13:33:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fin 3 sum univ three ∑ i : Fin 3","tool":"lean_search","top1":"FTheory.SU5.FluxesFive.chiralIndicesOfL_sum_eq_three_of_noExotics","ts":"2026-07-02T13:33:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"gramMatrix_det_eq_gramVector","tool":"lean_search","top1":"TwoHiggsDoublet.gramVector_inl_zero_eq_gramMatrix","ts":"2026-07-02T13:33:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fin.sum_univ_three ∑ x : Fin 3 f x = f 0 + f 1 + f 2","tool":"lean_search","top1":"FTheory.SU5.FluxesFive.chiralIndicesOfL_sum_eq_three_of_noExotics","ts":"2026-07-02T13:33:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fin.sum_univ_succ","tool":"lean_search","top1":"Physlib.Fin.finExtractTwo_apply_fst","ts":"2026-07-02T13:34:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"sum_univ_three : ∑ i : Fin 3","tool":"lean_search","top1":"FTheory.SU5.FluxesFive.chiralIndicesOfL_sum_eq_three_of_noExotics","ts":"2026-07-02T13:34:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Fin.sum_univ_two Fin.sum_univ_three Mathlib","tool":"lean_search","top1":"Lorentz.complexCoBasisFin4_apply_two","ts":"2026-07-02T13:34:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normSq_Φ1_eq_gramVector normSq_Φ2_eq_gramVector inner norm gramVector","tool":"lean_search","top1":"TwoHiggsDoublet.Φ1_inner_Φ2_normSq_eq_gramVector","ts":"2026-07-02T13:35:24Z"}

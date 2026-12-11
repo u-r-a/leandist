@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1.QuadSol.α₁ toQuadInv α₂ iff","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSol.toQuadInv_special","ts":"2026-07-02T12:53:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"QuadSol toQuadInv_fst α₂_AFQ α₁ α₂ zero","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSol.α₂_AFQ","ts":"2026-07-02T12:53:34Z"}

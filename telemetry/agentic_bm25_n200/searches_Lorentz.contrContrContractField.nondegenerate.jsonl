@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.contrContrContractField x tensor y = 0 iff y = 0","tool":"lean_search","top1":"Lorentz.contrContrContractField.matrix_eq_id_iff","ts":"2026-07-02T12:48:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.contrContrContractField nondegenerate forall x = 0 y = 0","tool":"lean_search","top1":"Lorentz.contrContrContractField.matrix_eq_iff_eq_forall","ts":"2026-07-02T12:48:47Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LinearMap tensor zero tmul simp TensorProduct zero Lorentz.contrContrContractField","tool":"lean_search","top1":"Lorentz.contrContrContractField.action_tmul","ts":"2026-07-02T12:49:09Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.ContrMod.rep LorentzGroup.parity y syntax self_parity_eq_zero_iff proof","tool":"lean_search","top1":"Lorentz.contrContrContractField.self_parity_eq_zero_iff","ts":"2026-07-02T12:49:31Z"}

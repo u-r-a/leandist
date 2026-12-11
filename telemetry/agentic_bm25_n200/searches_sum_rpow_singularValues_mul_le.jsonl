@@ -1,0 +1,6 @@
+{"k":20,"method":"bm25","n_results":20,"query":"singularValuesSorted (A * B) ^ r sum ≤ singularValuesSorted A singularValuesSorted B","tool":"lean_search","top1":"Matrix.traceNorm_eq_sum_singularValuesSorted","ts":"2026-07-02T13:03:38Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"weak log majorization sum powers product singularValuesSorted A B","tool":"lean_search","top1":"horn_weak_log_majorization","ts":"2026-07-02T13:03:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Antitone fun i => f i * g i nonnegative antitone Fin","tool":"lean_search","top1":"antitone_mul_of_antitone_nonneg","ts":"2026-07-02T13:03:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Real.mul_rpow nonnegative","tool":"lean_search","top1":"rpow_mul_neg_rpow_eq_supportProj","ts":"2026-07-02T13:04:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(x * y) ^ r = x ^ r * y ^ r Real","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T13:04:12Z"}
+{"k":50,"method":"bm25","n_results":18,"query":"∑ i, singularValuesSorted (A * B) i ^ r ≤","tool":"lean_search","top1":"holder_step_for_singularValues","ts":"2026-07-02T13:04:16Z"}

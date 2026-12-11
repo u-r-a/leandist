@@ -1,0 +1,3 @@
+{"k":20,"method":"bm25","n_results":20,"query":"WickContraction join uncontracted exists uncontractedListEmd","tool":"lean_search","top1":"WickContraction.mem_join_uncontracted_of_mem_right_uncontracted","ts":"2026-07-02T13:46:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∀ i ∈ (φsΛ.join φsucΛ).uncontracted ∃ a WickContraction.uncontractedListEmd a = i","tool":"lean_search","top1":"WickContraction.mem_join_uncontracted_of_mem_right_uncontracted","ts":"2026-07-02T13:46:13Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"WickContraction uncontracted getDual none mem uncontracted iff","tool":"lean_search","top1":"WickContraction.getDual?_eq_none_iff_mem_uncontracted","ts":"2026-07-02T13:46:25Z"}

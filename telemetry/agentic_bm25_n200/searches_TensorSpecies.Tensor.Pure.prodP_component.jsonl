@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure prodP component ComponentIdx.prod","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:06:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"prodP component = component * component TensorSpecies.Tensor.Pure","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:06:21Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.Pure.prodP : Pure S c -> Pure S c1 -> Pure S (Fin.append c c1)","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.prodP_swap","ts":"2026-07-02T14:06:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"(p.prodP p1).component φ = p.component","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.prodP_update_add_toTensor_left","ts":"2026-07-02T14:06:30Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.Pure.prodP_apply_castAdd","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_castAdd","ts":"2026-07-02T14:06:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure.component_eq signature","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:06:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"prodP_component TensorSpecies","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:06:42Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"ComponentIdx.prod symm component prodP","tool":"lean_search","top1":"realLorentzTensor.complexify_prod","ts":"2026-07-02T14:06:51Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure.prodP_apply_natAdd","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.prodP_dropPair","ts":"2026-07-02T14:06:57Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Pure.prodP_component","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.prodP_assoc","ts":"2026-07-02T14:07:03Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"(p.prodP p1).component\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.prodP_update_add_toTensor_left","ts":"2026-07-02T14:07:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.Pure.componentMap_apply componentMap prodP_apply_finSumFinEquiv","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_pure","ts":"2026-07-02T14:07:24Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.Pure.prodP_apply_finSumFinEquiv statement component","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:07:39Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor.Pure component definition prodP componentMap","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.componentMap_apply","ts":"2026-07-02T14:07:52Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure.prodP_component","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:08:03Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"TensorSpecies.Tensor.Pure.prodP_component\"","tool":"lean_search","top1":"realLorentzTensor.toComplexPure_component","ts":"2026-07-02T14:08:27Z"}

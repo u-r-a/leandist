@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HasAdjoint 𝕜 f f' inner product definition","tool":"lean_search","top1":"HasAdjoint.adjoint_inner_right","ts":"2026-07-02T12:53:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasAdjoint product fst snd","tool":"lean_search","top1":"Physlib.RatComplexNum.mul_snd","ts":"2026-07-02T12:53:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner product_prod Pair inner fst snd Prod","tool":"lean_search","top1":"Physlib.RatComplexNum.mul_snd","ts":"2026-07-02T12:53:07Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"inner_zero inner 0 simp inner add product inner zero","tool":"lean_search","top1":"Lorentz.contrContrContractField.ge_abs_inner_product","ts":"2026-07-02T12:53:31Z"}

@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"accCubeTriLinSymm VectorLikeEvenPlane basisAsCharges evenFst evenSnd","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis_evenSnd_eq_neg_evenFst","ts":"2026-07-02T13:49:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"accCubeTriLinSymm P! basisAsCharges","tool":"lean_search","top1":"PureU1.accCubeTriLinSymm_toFun_apply_apply","ts":"2026-07-02T13:49:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane.P! evenFst evenSnd","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T13:49:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane.P!_on_evenFst","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.evenShiftZero_eq_evenFst_zero","ts":"2026-07-02T13:49:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"P! basis_accCubeTriLinSymm evenFst evenSnd square","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis_evenSnd_eq_neg_evenFst","ts":"2026-07-02T13:49:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Finset.sum_eq_single","tool":"lean_search","top1":"Space.euclid_gradient_eq_sum","ts":"2026-07-02T13:49:44Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PureU1.VectorLikeEvenPlane basis accCubeTriLinSymm P!","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_P_P!_accCube","ts":"2026-07-02T13:49:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"P g evenFst j ^ 2 - P g evenSnd j ^ 2 basisAsCharges accCubeTriLinSymm","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis_evenSnd_eq_neg_evenFst","ts":"2026-07-02T13:49:52Z"}

@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1.BL.addQuad accCube QuadSolToSol α₁ α₂","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSolToSol.BL_add_α₁_α₂_cube","ts":"2026-07-02T13:06:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"addQuad S a b α₁ = 0 α₂ = 0 accCube = 0","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSolToSol.BL_add_α₁_α₂_cube","ts":"2026-07-02T13:06:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.BL.addQuad definition toLinSols accCube accQuad","tool":"lean_search","top1":"SMRHN.PlusU1.BL.addQuad_zero","ts":"2026-07-02T13:06:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"QuadSolToSol.special accCube addQuad a b","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSolToSol.BL_add_α₁_α₂_cube","ts":"2026-07-02T13:07:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"QuadSolToSol.special val addQuad","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSolToSol.special_on_AF","ts":"2026-07-02T13:07:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Sols accCube val property SMRHN.PlusU1 n Sols","tool":"lean_search","top1":"SMRHN.PlusU1.cubeSol","ts":"2026-07-02T13:07:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"QuadSolToSol.special addQuad BL val equality","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSolToSol.BL_add_α₁_α₂_cube","ts":"2026-07-02T13:07:34Z"}

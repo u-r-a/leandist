@@ -1,0 +1,17 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Fermion.dualLeftLeftUnit leftDualContraction TensorProduct.lid rTensor assoc symm","tool":"lean_search","top1":"Fermion.leftDualContraction_apply_metric","ts":"2026-07-02T13:50:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"dualLeftLeftUnit basis Fermion.LeftHandedWeyl","tool":"lean_search","top1":"Fermion.dualLeftLeftUnit_symm","ts":"2026-07-02T13:50:43Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Fermion.contr_dualLeftLeftUnit","tool":"lean_search","top1":"Fermion.dualLeftLeftUnit_apply_one","ts":"2026-07-02T13:50:45Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"leftDualContraction leftBasis dualLeftBasis","tool":"lean_search","top1":"Fermion.leftDualContraction_basis","ts":"2026-07-02T13:50:51Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Module.Basis ext linear map equals iff basis apply","tool":"lean_search","top1":"EuclideanGroup.ext_iff","ts":"2026-07-02T13:51:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Basis.ext Lean linear map apply basis equal","tool":"lean_search","top1":"EuclideanGroup.ext","ts":"2026-07-02T13:51:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"leftDualContraction leftBasis repr","tool":"lean_search","top1":"Fermion.leftDualContraction_basis","ts":"2026-07-02T13:51:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorProduct.assoc symm tmul apply rTensor","tool":"lean_search","top1":"Lorentz.contr_coContrUnit","ts":"2026-07-02T13:52:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"leftBasis_repr sum coordinates Fermion.LeftHandedWeyl","tool":"lean_search","top1":"Fermion.leftBasis","ts":"2026-07-02T13:52:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorProduct.lid_tmul TensorProduct.assoc_tmul LinearMap.rTensor_tmul","tool":"lean_search","top1":"SUSY.N1.deltaContr₂_metric","ts":"2026-07-02T13:52:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Fermion.leftDualContraction deltaContr dualLeftLeftUnit deltaContr₂_unit","tool":"lean_search","top1":"Fermion.leftDualContraction_tmul_symm","ts":"2026-07-02T13:52:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMap.toSpanSinglet dualLeftBasis leftBasis Fermion.dualLeftLeftUnitVal","tool":"lean_search","top1":"Fermion.dualLeftLeftUnitVal_expand_tmul","ts":"2026-07-02T13:52:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.Basis.sum_repr","tool":"lean_search","top1":"Basis.conj_repr_apply","ts":"2026-07-02T13:53:32Z"}
+{"k":50,"method":"bm25","n_results":20,"query":"toSpanSinglet dualLeftLeftUnit leftDualContraction","tool":"lean_search","top1":"complexLorentzTensor.actionT_dualLeftLeftUnit","ts":"2026-07-02T13:53:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorProduct.assoc_tmul","tool":"lean_search","top1":"SUSY.N1.deltaContr₂_metric","ts":"2026-07-02T13:54:06Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"Fermion.leftDualContraction_apply_metric :","tool":"lean_search","top1":"Fermion.leftDualContraction_tmul_symm","ts":"2026-07-02T13:54:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMap.toSpanSinglet","tool":"lean_search","top1":"LinearMap.apply_A_sharedEigenbasis","ts":"2026-07-02T13:54:55Z"}

@@ -1,0 +1,12 @@
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.Pure.contrP smul","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T14:33:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"contrP_equivariant TensorSpecies.Tensor.Pure","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T14:33:29Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.Pure.contrP_update_smul :","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrP_update_add","ts":"2026-07-02T14:33:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"contrP_update_smul (g • p) = g • contrP_update_smul","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrP_update_smul","ts":"2026-07-02T14:33:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.Pure.contrP = contrPCoeff • dropPair","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:33:44Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.Pure.contrPCoeff_invariant g • p =","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_invariant","ts":"2026-07-02T14:33:53Z"}
+{"k":3,"method":"bm25","n_results":3,"query":"contrPCoeff_mul_dropPair signature Pure.contrP p","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:34:02Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"\"TensorSpecies.Tensor.Pure.contrPCoeff_mul_dropPair\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:34:14Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"contrPCoeff_dropPair\" \"contrP\" \"dropPair\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:34:26Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure.dropPair_equivariant g • p = g • dropPair","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.dropPair_equivariant","ts":"2026-07-02T14:34:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"contrPCoeff_dropPair\" \"=\" \"TensorSpecies.Tensor.Pure.contrP\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:35:02Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"contrPCoeff_mul_dropPair\" \"contrP i j hij p\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrPCoeff_dropPair","ts":"2026-07-02T14:35:25Z"}

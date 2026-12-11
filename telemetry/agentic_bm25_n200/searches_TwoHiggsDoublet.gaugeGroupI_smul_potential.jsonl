@@ -1,0 +1,2 @@
+{"k":20,"method":"bm25","n_results":20,"query":"TwoHiggsDoublet.potential gauge invariant GaugeGroupI potential","tool":"lean_search","top1":"TwoHiggsDoublet.potential_zero","ts":"2026-07-02T13:30:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TwoHiggsDoublet.potential massTerm quarticTerm","tool":"lean_search","top1":"TwoHiggsDoublet.massTerm_zero_of_quarticTerm_zero_stabilityCounterExample","ts":"2026-07-02T13:30:35Z"}

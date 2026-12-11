@@ -1,0 +1,22 @@
+{"k":10,"method":"bm25","n_results":10,"query":"VusAbs S₁₂ C₁₃ CKMMatrixSetoid","tool":"lean_search","top1":"C₁₃_eq_add_sq","ts":"2026-07-02T14:50:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VusAbs equals S₁₂ times C₁₃","tool":"lean_search","top1":"C₁₃_eq_add_sq","ts":"2026-07-02T14:50:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VudAbs VusAbs C₁₂ S₁₂ C₁₃","tool":"lean_search","top1":"VudAbs_eq_C₁₂_mul_C₁₃","ts":"2026-07-02T14:50:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"S₁₂ definition VusAbs sqrt VudAbs VusAbs","tool":"lean_search","top1":"C₁₂_eq_Vud_div_sqrt","ts":"2026-07-02T14:50:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"S₁₂_eq_Vus_div_sqrt","tool":"lean_search","top1":"C₁₂_eq_Vud_div_sqrt","ts":"2026-07-02T14:50:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VusAbs div sqrt VudAbs ^ 2 + VusAbs ^ 2","tool":"lean_search","top1":"C₁₂_eq_Vud_div_sqrt","ts":"2026-07-02T14:50:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"S₁₂ V = VusAbs V /","tool":"lean_search","top1":"S₁₂_nonneg","ts":"2026-07-02T14:50:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"θ₁₂ arcsin S₁₂ VusAbs C₁₃","tool":"lean_search","top1":"S₁₂_eq_sin_θ₁₂","ts":"2026-07-02T14:50:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Real.sin θ₁₂ V VusAbs","tool":"lean_search","top1":"Vs_zero_iff_cos_sin_zero","ts":"2026-07-02T14:50:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"θ₁₂ V = Real.arcsin","tool":"lean_search","top1":"standParam.VusVubVcdSq_eq","ts":"2026-07-02T14:50:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VubAbs = 1 VusAbs = 0","tool":"lean_search","top1":"CKMMatrix.VudAbs_sq_add_VusAbs_sq","ts":"2026-07-02T14:50:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VusAbs_of_Vub_one","tool":"lean_search","top1":"C₂₃_of_Vub_ne_one","ts":"2026-07-02T14:50:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VAbs row entry equals one other zero","tool":"lean_search","top1":"CKMMatrix.VAbs_sum_sq_row_eq_one","ts":"2026-07-02T14:50:38Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VusAbs standParam θ₁₂ θ₁₃","tool":"lean_search","top1":"standParam.cross_product_t","ts":"2026-07-02T14:50:52Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VudAbs VusAbs VubAbs θ₁₂ θ₁₃","tool":"lean_search","top1":"standParam.mulExpδ₁₃_on_param_eq_zero_iff","ts":"2026-07-02T14:50:52Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VusAbs_eq","tool":"lean_search","top1":"C₁₃_eq_add_sq","ts":"2026-07-02T14:50:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"S₁₂ definition ite VubAbs if VubAbs = 1","tool":"lean_search","top1":"S₁₂_of_Vub_one","ts":"2026-07-02T14:51:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"real nonnegative square equal implies equal sq_eq_sq_iff_eq_or_eq_neg","tool":"lean_search","top1":"PureU1.split_equal","ts":"2026-07-02T14:51:50Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sq_eq_sq nonnegative equal real pow 2","tool":"lean_search","top1":"PureU1.split_equal","ts":"2026-07-02T14:52:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VudAbs VusAbs VubAbs VAbs 0 1","tool":"lean_search","top1":"CKMMatrix.Vabs_sq_add_ne_zero","ts":"2026-07-02T14:52:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VubAbs VAbs 0 2","tool":"lean_search","top1":"VAbs'_equiv","ts":"2026-07-02T14:52:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VusAbs VAbs 0 1","tool":"lean_search","top1":"CKMMatrix.Vabs_sq_add_ne_zero","ts":"2026-07-02T14:52:25Z"}

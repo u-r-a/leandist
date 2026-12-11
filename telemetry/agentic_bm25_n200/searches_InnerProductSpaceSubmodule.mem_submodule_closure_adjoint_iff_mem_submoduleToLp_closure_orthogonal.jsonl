@@ -1,0 +1,1 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Submodule adjoint topologicalClosure WithLp.toLp InnerProductSpaceSubmodule.submoduleToLp","tool":"lean_search","top1":"InnerProductSpaceSubmodule.mem_submodule_closure_iff_mem_submoduleToLp_closure","ts":"2026-07-02T14:39:57Z"}

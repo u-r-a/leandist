@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.distGrad Space.distConst = 0","tool":"lean_search","top1":"Space.distCurl_distConst","ts":"2026-07-02T14:45:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.distConst Distribution.const","tool":"lean_search","top1":"Space.distGrad_const","ts":"2026-07-02T14:46:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Distribution ext toFun equality SchwartzMap","tool":"lean_search","top1":"Physlib.Distribution.powOneMul","ts":"2026-07-02T14:46:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Distribution ext theorem E→d equality ext","tool":"lean_search","top1":"RigidBody.parallel_axis_theorem","ts":"2026-07-02T14:46:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.distConst_apply","tool":"lean_search","top1":"Space.distCurl_distConst","ts":"2026-07-02T14:46:46Z"}

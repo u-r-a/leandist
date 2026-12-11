@@ -1,0 +1,11 @@
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.nsmul energy μProd Integrable","tool":"lean_search","top1":"CanonicalEnsemble.meanEnergy_nsmul","ts":"2026-07-02T13:15:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Integrable sum pi measure","tool":"lean_search","top1":"Space.integrable_spherical_of_integrable","ts":"2026-07-02T13:15:06Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble integrable_energy_nsmul","tool":"lean_search","top1":"CanonicalEnsemble.energy_nsmul_apply","ts":"2026-07-02T13:15:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MeasureTheory.Integrable pi coordinate projection finite measure","tool":"lean_search","top1":"Space.integrable_spherical_of_integrable","ts":"2026-07-02T13:15:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"CanonicalEnsemble.nsmul 0 energy integrable zero Fin 0","tool":"lean_search","top1":"CanonicalEnsemble.energy_nsmul_apply","ts":"2026-07-02T13:15:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Integrable.comp measurable coordinate Measure.pi","tool":"lean_search","top1":"RigidBody.coordinate_system","ts":"2026-07-02T13:15:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsFiniteMeasure Measure.pi finite index finite measure","tool":"lean_search","top1":"CanonicalEnsemble.μProd_nsmul","ts":"2026-07-02T13:15:43Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasureTheory.Integrable.finset_sum","tool":"lean_search","top1":"SpaceTime.spaceTime_integrable_iff_space_time_integrable","ts":"2026-07-02T13:15:50Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MeasureTheory.integrable_const signature","tool":"lean_search","top1":"SpaceTime.spaceTime_integrable_iff_space_time_integrable","ts":"2026-07-02T13:16:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"μProd IsProbabilityMeasure CanonicalEnsemble","tool":"lean_search","top1":"CanonicalEnsemble.instIsProbabilityMeasureμProdOfIsFiniteMeasureμBoltOfNeZeroMeasureμ","ts":"2026-07-02T13:16:16Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"integrable_zero : Integrable","tool":"lean_search","top1":"SpaceTime.spaceTime_integrable_iff_space_time_integrable","ts":"2026-07-02T13:17:36Z"}

@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMνACCs.accYY SMRHN.familyUniversal n","tool":"lean_search","top1":"SMRHN.accYY_invariant","ts":"2026-07-02T13:37:21Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"familyUniversal accYY","tool":"lean_search","top1":"SM.accYY_invariant","ts":"2026-07-02T13:37:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνCharges.Q toSpecies","tool":"lean_search","top1":"SMRHN.sum_familyUniversal_three","ts":"2026-07-02T13:37:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνACCs.accYY_decomp proof familyUniversal_accSU2 simp sum_familyUniversal_one","tool":"lean_search","top1":"SMRHN.familyUniversal_accSU2","ts":"2026-07-02T13:37:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνCharges.Q :","tool":"lean_search","top1":"SMνACCs.cubeTriLin_decomp","ts":"2026-07-02T13:38:06Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Fin 1 sum single simp theorem ∑ Fin 1","tool":"lean_search","top1":"Space.euclid_gradient_eq_sum","ts":"2026-07-02T13:38:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνCharges.Q_def U_def D_def L_def E_def N_def","tool":"lean_search","top1":"SMνACCs.cubeTriLin_decomp","ts":"2026-07-02T13:38:39Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sum_one SMνCharges.toSpecies_one familyUniversal_accGrav","tool":"lean_search","top1":"SMRHN.sum_familyUniversal_one","ts":"2026-07-02T13:39:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"SMνCharges.Q SMνCharges.U SMνCharges.toSpecies 0","tool":"lean_search","top1":"SMRHN.sum_familyUniversal_three","ts":"2026-07-02T13:39:24Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SMνCharges.Q_apply toSpeciesEquiv","tool":"lean_search","top1":"SMνACCs.cubeTriLin_toFun_apply_apply","ts":"2026-07-02T13:39:52Z"}

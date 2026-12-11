@@ -1,0 +1,2 @@
+{"k":20,"method":"bm25","n_results":20,"query":"FieldSpecification.WickAlgebra.normalOrder (a * b * c) normalOrder (a * normalOrder b * c)","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_normalOrder","ts":"2026-07-02T14:00:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"normalOrder_normalOrder_mid","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_superCommute_mid_eq_zero","ts":"2026-07-02T14:00:26Z"}

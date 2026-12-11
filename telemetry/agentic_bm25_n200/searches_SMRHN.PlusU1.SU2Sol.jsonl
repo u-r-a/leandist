@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1 LinSols accSU2 val = 0","tool":"lean_search","top1":"SMRHN.PlusU1.Y.on_cubeTriLin_AFL","ts":"2026-07-02T13:40:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"accSU2 LinSols SMRHN.PlusU1","tool":"lean_search","top1":"SMRHN.PlusU1.chargeToLinear","ts":"2026-07-02T13:40:10Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PlusU1 LinSols definition accGrav accSU2 accSU3 accYY","tool":"lean_search","top1":"SMRHN.PlusU1.chargeToLinear","ts":"2026-07-02T13:40:15Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"linearSol linearACCs Submodule LinSols val","tool":"lean_search","top1":"ACCSystemLinear.LinSols.linearSol","ts":"2026-07-02T13:40:20Z"}

@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SpaceTime.distTimeSlice SpaceTime.distDeriv Space.distTimeDeriv SpeedOfLight","tool":"lean_search","top1":"SpaceTime.distTimeSlice_symm_distTimeDeriv_eq","ts":"2026-07-02T12:40:16Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"distTimeSlice_distDeriv_inl","tool":"lean_search","top1":"SpaceTime.distDeriv_inl_distTimeSlice_symm","ts":"2026-07-02T12:40:22Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ContinuousLinearEquiv apply_symm_apply simp smul","tool":"lean_search","top1":"Space.oneEquiv_symm_apply","ts":"2026-07-02T12:40:44Z"}

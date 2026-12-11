@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ClassicalMechanics.WaveEquation planeWave ContDiff","tool":"lean_search","top1":"ClassicalMechanics.planeWave_laplacian","ts":"2026-07-02T14:09:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WaveEquation laplacian time deriv deriv c ^ 2","tool":"lean_search","top1":"Space.laplacian_eq_sum_snd_deriv","ts":"2026-07-02T14:09:38Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"WaveEquation\" \"Time.deriv\" \"Space.laplacian\"","tool":"lean_search","top1":"Space.laplacian_eq_sum_snd_deriv","ts":"2026-07-02T14:09:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"planeWave WaveEquation theorem","tool":"lean_search","top1":"ClassicalMechanics.WaveEquation","ts":"2026-07-02T14:09:46Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ClassicalMechanics.WaveEquation = Time.deriv Time.deriv Space.laplacianVec","tool":"lean_search","top1":"ClassicalMechanics.WaveEquation","ts":"2026-07-02T14:09:50Z"}
+{"k":20,"method":"bm25","n_results":18,"query":"planeWave_waveEquation","tool":"lean_search","top1":"ClassicalMechanics.WaveEquation","ts":"2026-07-02T14:10:03Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.laplacianVec definition WaveEquation c ^ 2 •","tool":"lean_search","top1":"Space.laplacianVec","ts":"2026-07-02T14:10:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"WaveEquation\" \"laplacianVec\" \"deriv\" \"=\"","tool":"lean_search","top1":"ClassicalMechanics.WaveEquation","ts":"2026-07-02T14:10:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"WaveEquation planeWave_laplacian planeWave_time_deriv_time_deriv original name","tool":"lean_search","top1":"ClassicalMechanics.planeWave_time_deriv_time_deriv","ts":"2026-07-02T14:11:23Z"}
+{"k":20,"method":"bm25","n_results":1,"query":"\"WaveEquation\" \"c ^ 2\"","tool":"lean_search","top1":"ClassicalMechanics.WaveEquation","ts":"2026-07-02T14:11:43Z"}

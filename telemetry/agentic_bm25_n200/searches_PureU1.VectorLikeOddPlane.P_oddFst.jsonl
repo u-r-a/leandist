@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeOddPlane.P oddFst","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftZero_eq_oddFst","ts":"2026-07-02T15:11:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeOddPlane.P basisAsCharges","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.basis_oddSnd_eq_minus_oddFst","ts":"2026-07-02T15:12:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeOddPlane.P f oddFst j = f j","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftZero_eq_oddFst","ts":"2026-07-02T15:12:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeOddPlane.P_oddFst","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftZero_eq_oddFst","ts":"2026-07-02T15:12:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeOddPlane.P :","tool":"lean_search","top1":"PureU1.Odd.anomalyFree_param","ts":"2026-07-02T15:12:20Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"P_oddSnd P_oddMid VectorLikeOddPlane","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.sum_odd","ts":"2026-07-02T15:12:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VectorLikeOddPlane P sum basisAsCharges","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.basis_oddSnd_eq_minus_oddFst","ts":"2026-07-02T15:12:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"oddFst eq oddShiftFst","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftFst_castSucc_eq_oddFst_succ","ts":"2026-07-02T15:12:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VectorLikeOddPlane P oddSnd oddFst minus","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.basis_oddSnd_eq_minus_oddFst","ts":"2026-07-02T15:12:47Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Pa oddFst VectorLikeOddPlane","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftZero_eq_oddFst","ts":"2026-07-02T15:12:59Z"}
+{"k":50,"method":"bm25","n_results":10,"query":"P_oddFst","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.oddShiftZero_eq_oddFst","ts":"2026-07-02T15:13:16Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"PureU1.VectorLikeOddPlane.P\" \"def\"","tool":"lean_search","top1":"PureU1.Odd.anomalyFree_param","ts":"2026-07-02T15:13:25Z"}

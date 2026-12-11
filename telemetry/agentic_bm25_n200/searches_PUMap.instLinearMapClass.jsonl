@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PUMap LinearMapClass HermitianMat","tool":"lean_search","top1":"PUMap.instFunLike","ts":"2026-07-02T13:02:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PUMap toPMap linear map class map_add map_smul","tool":"lean_search","top1":"PUMap.injective_toPMap","ts":"2026-07-02T13:02:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMapClass fields map_add map_smul","tool":"lean_search","top1":"BiLinearSymm.mk₂_toFun_apply","ts":"2026-07-02T13:03:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PMap apply HermitianMat toHPMap map_add LinearMapClass","tool":"lean_search","top1":"PMap.apply_hermitianMat_eq","ts":"2026-07-02T13:03:22Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LinearMapClass.map_add","tool":"lean_search","top1":"BiLinearSymm.mk₂_toFun_apply","ts":"2026-07-02T13:03:36Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"LinearMapClass map_smulₛₗ","tool":"lean_search","top1":"HPMap.ofHermitianMat_linearMap","ts":"2026-07-02T13:04:00Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"PUMap.instLinearMapClass","tool":"lean_search","top1":"PUMap.pos_Hermitian","ts":"2026-07-02T13:04:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"OneHomClass PUMap instOneHomClass proof via toPMap","tool":"lean_search","top1":"PUMap.instOneHomClass","ts":"2026-07-02T13:04:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"map_smulₛₗ LinearMapClass.linearMap","tool":"lean_search","top1":"HPMap.ofHermitianMat_linearMap","ts":"2026-07-02T13:05:04Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"PUMap.apply_hermitianMat_eq_toPMap PMap.instLinearMapClass map_add","tool":"lean_search","top1":"PUMap.apply_hermitianMat_eq_toPMap","ts":"2026-07-02T13:05:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMapClass where map_add map_smulₛₗ toFunLike","tool":"lean_search","top1":"BiLinearSymm.mk₂_toFun_apply","ts":"2026-07-02T13:05:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPUMap.apply_hermitianMat_eq_toPMap CPUMap.instLinearMapClass PMap.instLinearMapClass","tool":"lean_search","top1":"CPUMap.apply_hermitianMat_eq_toPMap","ts":"2026-07-02T13:06:10Z"}

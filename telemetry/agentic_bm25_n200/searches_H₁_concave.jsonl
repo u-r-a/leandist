@@ -1,0 +1,30 @@
+{"k":10,"method":"bm25","n_results":10,"query":"p[H₁ x↔H₁ y] ≤ H₁ (p[x↔y]) Prob","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:26:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"H₁ convex Jensen triangle p[x↔y]","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:26:53Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Prob ↔ H₁ notation probability entropy binary","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:26:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"↔ Prob p[x↔y] H₁","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"[x↔y] Prob notation mix","tool":"lean_search","top1":"Prob.mix","ts":"2026-07-02T14:27:05Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"H₁ mix concave entropy Prob.mix","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:11Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"H₁_le H₁ mix Prob entropy inequality","tool":"lean_search","top1":"H₁_le_1","ts":"2026-07-02T14:27:16Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"H₁ definition - p log p","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:19Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"StrictConcave H₁ Prob","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:27Z"}
+{"k":50,"method":"bm25","n_results":8,"query":"H₁ (p[x↔y])","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:33Z"}
+{"k":50,"method":"bm25","n_results":8,"query":"p[H₁ x ↔ H₁ y]","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:27:36Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Mixable.to_U mix to_U p[x↔y] =","tool":"lean_search","top1":"Mixable.mix","ts":"2026-07-02T14:27:44Z"}
+{"k":50,"method":"bm25","n_results":41,"query":"H₁ concave probability binary entropy","tool":"lean_search","top1":"CanonicalEnsemble.entropy_of_fintype","ts":"2026-07-02T14:27:49Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"StrictConcaveOn neg x * log x concave Real.log","tool":"lean_search","top1":"Prob.negLog_eq_ofReal_neg_log","ts":"2026-07-02T14:28:02Z"}
+{"k":50,"method":"bm25","n_results":8,"query":"negMulLog concave","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T14:28:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"∀ (x y p : Prob), p[H₁ x↔H₁ y] ≤ H₁ (p[x↔y])","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:28:16Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ConcaveOn Real.negMulLog","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T14:28:27Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"negMulLog_add_mul_le Real.negMulLog concaveOn","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T14:28:48Z"}
+{"k":50,"method":"bm25","n_results":35,"query":"H₁_concave H1_concave concave_H₁","tool":"lean_search","top1":"H₁_nonneg","ts":"2026-07-02T14:28:55Z"}
+{"k":50,"method":"bm25","n_results":5,"query":"strictConcaveOn_negMulLog","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T14:29:10Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Real.negMulLog_add Real.negMulLog_mul","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T14:29:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"StrictConcaveOn Real.negMulLog Set.Ici 0","tool":"lean_search","top1":"Real.negMulLog_strictAntiOn","ts":"2026-07-02T14:29:43Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ConvexOn fun x => x * Real.log x","tool":"lean_search","top1":"Space.differentiable_log_normPowerSeries","ts":"2026-07-02T14:30:04Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"negMulLog deriv second derivative convex concave Mathlib","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T14:30:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"deriv Real.negMulLog","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T14:30:27Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Sᵥₙ p[ρ↔σ] entropy concave mix","tool":"lean_search","top1":"entropy","ts":"2026-07-02T14:30:36Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"H₁ Hₛ ProbDistribution Bernoulli","tool":"lean_search","top1":"Hₛ_nonneg","ts":"2026-07-02T14:30:42Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Real.binEntropy concave negMulLog","tool":"lean_search","top1":"Real.negMulLog_strictMonoOn","ts":"2026-07-02T14:30:56Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Real.binEntropy","tool":"lean_search","top1":"Hₛ_coin","ts":"2026-07-02T14:31:03Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"H₁ Real.binEntropy","tool":"lean_search","top1":"H₁_le_exp_m1","ts":"2026-07-02T14:31:11Z"}

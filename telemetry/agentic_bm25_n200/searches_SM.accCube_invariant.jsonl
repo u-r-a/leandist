@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMACCs.accCube ((SM.repCharges f) S) = SMACCs.accCube S","tool":"lean_search","top1":"SM.accSU2_invariant","ts":"2026-07-02T12:41:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"accCube repCharges invariant cube permutation sum","tool":"lean_search","top1":"MSSM.accCube_invariant","ts":"2026-07-02T12:41:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMACCs.accCube SM.repCharges","tool":"lean_search","top1":"SM.accSU2_invariant","ts":"2026-07-02T12:41:52Z"}

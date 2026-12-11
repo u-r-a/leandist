@@ -1,0 +1,7 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FieldSpecification.WickAlgebra.superCommute anPart crPart","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:46:08Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"superCommute_anPart_crPart","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:46:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickAlgebra.superCommute definition exchangeSign","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_ofCrAnOp_ofCrAnOp_symm","ts":"2026-07-02T12:46:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"anPart crPart ofCrAnOp fieldOpStatistic crAnStatistics","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:46:38Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"eq_sub_iff_add_eq theorem Lean","tool":"lean_search","top1":"Lean.Name.toGitHubLink","ts":"2026-07-02T12:46:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"eq_sub_iff_add_eq","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.equiv_iff_sub_mem_ideal","ts":"2026-07-02T12:47:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"superCommute map_add anPart crPart linear","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:47:30Z"}

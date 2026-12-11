@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"complexLorentzTensor.rightDualRightUnit ofRat if f 0 = f 1 then 1 else 0","tool":"lean_search","top1":"complexLorentzTensor.coContrUnit_eq_ofRat","ts":"2026-07-02T14:33:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rightDualRightUnit complexLorentzTensor","tool":"lean_search","top1":"complexLorentzTensor.actionT_rightDualRightUnit","ts":"2026-07-02T14:33:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.permT ofRat complexLorentzTensor.ofRat","tool":"lean_search","top1":"complexLorentzTensor.permT_ofRat","ts":"2026-07-02T14:33:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rightDualRightUnit_symm dualRightRightUnit_eq_ofRat permT_ofRat","tool":"lean_search","top1":"complexLorentzTensor.rightDualRightUnit_symm","ts":"2026-07-02T14:34:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ofRat extensionality complexLorentzTensor ext ofRat_basis_repr_apply","tool":"lean_search","top1":"complexLorentzTensor.ofRat_basis_repr_apply","ts":"2026-07-02T14:34:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rw [complexLorentzTensor.permT_ofRat] if f 0 = f 1 then 1 else 0","tool":"lean_search","top1":"complexLorentzTensor.coContrUnit_eq_ofRat","ts":"2026-07-02T14:34:36Z"}

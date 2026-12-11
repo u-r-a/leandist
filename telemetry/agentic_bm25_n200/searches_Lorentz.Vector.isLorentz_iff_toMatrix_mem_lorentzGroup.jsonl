@@ -1,0 +1,11 @@
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.IsLorentz LinearMap.toMatrix basis LorentzGroup","tool":"lean_search","top1":"Lorentz.Vector.rep_toMatrix","ts":"2026-07-02T12:46:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LorentzGroup matrix iff minkowskiMatrix transpose mul","tool":"lean_search","top1":"LorentzGroup.mem_iff_transpose_mul_minkowskiMatrix_mul_self","ts":"2026-07-02T12:46:06Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"minkowskiProduct basis minkowskiMatrix","tool":"lean_search","top1":"LorentzGroup.genBoostAux₂_basis_minkowskiProduct","ts":"2026-07-02T12:46:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMap.toMatrix apply basis repr","tool":"lean_search","top1":"LorentzGroup.genBoostAux₁_toMatrix_apply","ts":"2026-07-02T12:46:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.basis apply coordinate","tool":"lean_search","top1":"Lorentz.Vector.rep_apply_basis","ts":"2026-07-02T12:46:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.transpose_mul_self apply dotProduct","tool":"lean_search","top1":"LorentzGroup.mem_iff_transpose_mul_minkowskiMatrix_mul_self","ts":"2026-07-02T12:46:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"minkowskiMatrix apply if equal diagonal","tool":"lean_search","top1":"minkowskiMatrix.as_diagonal","ts":"2026-07-02T12:46:57Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"LinearMap.toMatrix_apply basis apply","tool":"lean_search","top1":"LorentzGroup.genBoostAux₁_toMatrix_apply","ts":"2026-07-02T12:47:10Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LinearMap.toMatrix_eq toMatrix_apply Module.Basis repr","tool":"lean_search","top1":"LorentzGroup.genBoostAux₁_toMatrix_apply","ts":"2026-07-02T12:47:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.rep IsLorentz","tool":"lean_search","top1":"Lorentz.Vector.isLorentz_iff","ts":"2026-07-02T12:48:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"minkowskiProduct mulVec transpose minkowskiMatrix mulVec","tool":"lean_search","top1":"minkowskiMatrix.eq_transpose","ts":"2026-07-02T12:48:54Z"}

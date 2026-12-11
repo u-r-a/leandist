@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMνACCs.accSU3 SMRHN.PlusU1 LinSols","tool":"lean_search","top1":"SMRHN.PlusU1.chargeToLinear","ts":"2026-07-02T14:25:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1 SU3Sol LinSols accSU3","tool":"lean_search","top1":"SMRHN.SM.SU3Sol","ts":"2026-07-02T14:25:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinSols linearACCs ACCSystem","tool":"lean_search","top1":"ACCSystemGroupAction.linearInvariant","ts":"2026-07-02T14:25:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ACCSystemLinear.LinSols.linearSol examples PlusU1 gravSol proof","tool":"lean_search","top1":"ACCSystemLinear.LinSols.linearSol","ts":"2026-07-02T14:25:41Z"}

@@ -1,0 +1,30 @@
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.contrT smul","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:34:01Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.contrT_congr signature","tool":"lean_search","top1":"TensorSpecies.Tensor.contrT_congr","ts":"2026-07-02T13:34:06Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"contrT group action TensorSpecies.Tensor","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:34:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(TensorSpecies.Tensor.contrT n i j hij) (g • t) = g •","tool":"lean_search","top1":"TensorSpecies.Tensor.contrT_congr","ts":"2026-07-02T13:34:13Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor permT smul g •","tool":"lean_search","top1":"realLorentzTensor.permT_toComplex","ts":"2026-07-02T13:34:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor evalT equivariant","tool":"lean_search","top1":"realLorentzTensor.contrT_eq_sum_evalT","ts":"2026-07-02T13:34:26Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.contrT_equivariant","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:34:33Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor basis repr smul action","tool":"lean_search","top1":"realLorentzTensor.toComplex_repr","ts":"2026-07-02T13:34:44Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.contrT_pure ∀ signature","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:34:51Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"contrT_congr\" \"hij\"","tool":"lean_search","top1":"TensorSpecies.Tensor.contrT_congr","ts":"2026-07-02T13:35:01Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor.smul_eq smul tensor representation","tool":"lean_search","top1":"TensorSpecies.Tensor.eq_smul_toField","ts":"2026-07-02T13:35:10Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.actionT_smul signature g t","tool":"lean_search","top1":"TensorSpecies.Tensor.actionT_smul","ts":"2026-07-02T13:35:16Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"contrT actionT TensorSpecies.Tensor","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:35:31Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.Pure.contrP_update_smul","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrP_update_add","ts":"2026-07-02T13:35:47Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor induction_on Pure pure","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:36:03Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"TensorSpecies.Tensor.Pure.contrP_equivariant\" \"g\" \"p\"","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:36:19Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.induction_on_pure zero add smul pure","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:36:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"contrT_smul","tool":"lean_search","top1":"realLorentzTensor.contrT_toComplex","ts":"2026-07-02T13:36:54Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Pure.contrP_equivariant (g • p) = g •","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrP_equivariant","ts":"2026-07-02T13:37:13Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"TensorSpecies.Tensor.actionT_smul\" \"(g : G)\"","tool":"lean_search","top1":"TensorSpecies.Tensor.actionT_smul","ts":"2026-07-02T13:37:31Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"TensorSpecies.Tensor.actionT contrT equivariant","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:37:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"TensorSpecies.Tensor.Pure.contrP_equivariant\" \"action\"","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:38:17Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"contrT\" \"equivariant\" \"TensorSpecies.Tensor\"","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:38:29Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"contrP_equivariant\" \"contrT_pure\"","tool":"lean_search","top1":"TensorSpecies.Tensor.Pure.contrP_equivariant","ts":"2026-07-02T13:38:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"induction_on_pure\" \"fun\"","tool":"lean_search","top1":"Physlib.polynomial_mem_physHermite_span_induction","ts":"2026-07-02T13:39:57Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"\"TensorSpecies.Tensor.induction_on_pure : ∀\" \"P\" \"zero\"","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:40:42Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"contrT actionT_smul","tool":"lean_search","top1":"realLorentzTensor.contrT_toComplex","ts":"2026-07-02T13:40:50Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"(TensorSpecies.Tensor.contrT\" \"g • t\"","tool":"lean_search","top1":"complexLorentzTensor.antiSymm_contr_symm","ts":"2026-07-02T13:40:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.Pure.actionP","tool":"lean_search","top1":"realLorentzTensor.toComplex_contrP_basisVector","ts":"2026-07-02T13:41:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.actionT_pure Pure.toTensor","tool":"lean_search","top1":"realLorentzTensor.toComplex_pure_basisVector","ts":"2026-07-02T13:41:49Z"}

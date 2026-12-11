@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"LorentzGroup.IsOrthochronous inverse iff","tool":"lean_search","top1":"LorentzGroup.isOrthochronous_mul_iff","ts":"2026-07-02T12:49:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LorentzGroup IsOrthochronous one identity","tool":"lean_search","top1":"LorentzGroup.isOrthochronous_iff_ge_one","ts":"2026-07-02T12:49:24Z"}

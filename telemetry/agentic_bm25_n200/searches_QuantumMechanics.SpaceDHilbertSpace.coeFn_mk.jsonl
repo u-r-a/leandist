@@ -1,0 +1,14 @@
+{"k":10,"method":"bm25","n_results":10,"query":"QuantumMechanics.SpaceDHilbertSpace.mk MemHS ae_eq volume","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.MemHS.ae_eq","ts":"2026-07-02T12:44:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceDHilbertSpace mk coe function ae_eq f","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.PolyBddSchwartzSubmodule.polyBddSchwartzEquiv_coe_ae","ts":"2026-07-02T12:44:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceDHilbertSpace definition Lp MemHS mk quotient","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.mk_add","ts":"2026-07-02T12:44:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mk memHS_coe SpaceDHilbertSpace equals","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.memHS_coe","ts":"2026-07-02T12:44:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lp.mk coeFn ae_eq","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.coe_mk_ae","ts":"2026-07-02T12:45:08Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MeasureTheory Lp coeFn mk ae_eq MemLp","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.mul_gaussian_mem_Lp_two","ts":"2026-07-02T12:45:14Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"AEEqFun mk coe ae_eq","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.coe_mk_ae","ts":"2026-07-02T12:45:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MeasureTheory.AEEqFun.coeFn_mk","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.aeEqFun_mk_mem_iff","ts":"2026-07-02T12:45:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceDHilbertSpace MemHS AEStronglyMeasurable Integrable","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.memHS_iff","ts":"2026-07-02T12:45:37Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEEqFun.coeFn_mk'","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.aeEqFun_mk_mem_iff","ts":"2026-07-02T12:45:45Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEEqFun.coeFn_mk ae_eq","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.aeEqFun_mk_mem_iff","ts":"2026-07-02T12:45:59Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasureTheory.AEEqFun coeFn_mk : ∀ f AEStronglyMeasurable","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.aeEqFun_mk_mem_iff","ts":"2026-07-02T12:46:15Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEEqFun.mk_apply coeFn","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.aeEqFun_mk_mem_iff","ts":"2026-07-02T12:46:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceDHilbertSpace mk memHS_coe ψ = ψ","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.memHS_coe","ts":"2026-07-02T12:46:56Z"}

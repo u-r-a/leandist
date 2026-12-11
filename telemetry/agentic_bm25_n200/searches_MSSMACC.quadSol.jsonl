@@ -1,0 +1,9 @@
+{"k":10,"method":"bm25","n_results":10,"query":"MSSMACCs.accQuad QuadSols val = 0","tool":"lean_search","top1":"MSSMACC.AnomalyFreeQuadMk'","ts":"2026-07-02T14:08:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.QuadSols accQuad subtype","tool":"lean_search","top1":"MSSMACC.AnomalyFreeQuadMk'","ts":"2026-07-02T14:08:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACC.QuadSols definition accGrav accSU2 accQuad","tool":"lean_search","top1":"MSSMACC.AnomalyFreeMk","ts":"2026-07-02T14:08:48Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"∀ (S : MSSMACC.QuadSols) MSSMACCs.accQuad S.val = 0","tool":"lean_search","top1":"MSSMACC.AnomalyFreeQuadMk'","ts":"2026-07-02T14:09:05Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"QuadSols val quadraticACCs ACCSystem","tool":"lean_search","top1":"ACCSystemQuad.QuadSols.quadSol","ts":"2026-07-02T14:09:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACCs.accQuad quadBiLin toHomogeneousQuad","tool":"lean_search","top1":"MSSMACC_quadraticACCs","ts":"2026-07-02T14:09:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACCs.accQuad = MSSMACCs.quadBiLin.toHomogeneousQuad","tool":"lean_search","top1":"MSSMACC_quadraticACCs","ts":"2026-07-02T14:09:27Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"accQuad_apply toHomogeneousQuad","tool":"lean_search","top1":"BiLinearSymm.toHomogeneousQuad_apply","ts":"2026-07-02T14:09:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"numberQuadratic MSSMACC Fin 1","tool":"lean_search","top1":"MSSMACC_numberQuadratic","ts":"2026-07-02T14:10:05Z"}

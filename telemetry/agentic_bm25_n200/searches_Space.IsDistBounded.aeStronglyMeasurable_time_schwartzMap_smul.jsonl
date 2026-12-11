@@ -1,0 +1,14 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.IsDistBounded AEStronglyMeasurable f","tool":"lean_search","top1":"Space.IsDistBounded.aestronglyMeasurable","ts":"2026-07-02T14:47:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SchwartzMap Time Space AEStronglyMeasurable smul f x.2","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T14:47:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"AEStronglyMeasurable.smul","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T14:47:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"AEStronglyMeasurable prod snd volume","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T14:47:55Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"AEStronglyMeasurable comp_measurable MeasurePreserving","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T14:48:03Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"AEStronglyMeasurable.comp_measurable","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T14:48:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"SchwartzMap continuous measurable AEStronglyMeasurable","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T14:48:22Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEStronglyMeasurable fun x => f x.2 volume.prod","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HilbertSpace.gaussian_aestronglyMeasurable","ts":"2026-07-02T14:48:31Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEStronglyMeasurable.smul : AEStronglyMeasurable f μ → AEStronglyMeasurable g μ","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T14:48:41Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MeasurePreserving Prod.snd volume.prod volume","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_symm_measurePreserving","ts":"2026-07-02T14:48:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"AEStronglyMeasurable comp_quasiMeasurePreserving","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T14:49:07Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MeasurePreserving.snd prod","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_symm_measurePreserving","ts":"2026-07-02T14:49:22Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.IsDistBounded Time × Space aeStronglyMeasurable_schwartzMap","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T14:49:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Integrable.aestronglyMeasurable","tool":"lean_search","top1":"QuantumMechanics.SpaceDHilbertSpace.memHS_iff","ts":"2026-07-02T14:49:37Z"}

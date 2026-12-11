@@ -1,0 +1,25 @@
+{
+  "all_unsolved": {
+    "mean_tokens": 297683.18691588787,
+    "median_searches": 12,
+    "n": 107
+  },
+  "chains_with_exact_repeat": 0,
+  "compiler_fail": {
+    "mean_tokens": 257960.79166666666,
+    "median_searches": 11.0,
+    "n": 96
+  },
+  "events_with_multiple_results": 1888,
+  "mean_searches": 9.54,
+  "median_searches": 9.0,
+  "problems": 200,
+  "search_events": 1908,
+  "solved": {
+    "mean_tokens": 67426.83870967742,
+    "median_searches": 5,
+    "n": 93
+  },
+  "target_leaf_probe_count": 93,
+  "target_leaf_probe_rate": 0.465
+}

@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMνACCs.accQuad (a • S.val + b • (SMRHN.PlusU1.Y n).val) = a ^ 2 * SMνACCs.accQuad S.val","tool":"lean_search","top1":"SMRHN.PlusU1.BL.add_AFL_quad","ts":"2026-07-02T13:57:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.Y quadBiLin LinSols","tool":"lean_search","top1":"SMRHN.PlusU1.Y.on_quadBiLin_AFL","ts":"2026-07-02T13:57:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"quadBiLin S.val (SMRHN.PlusU1.Y n).val","tool":"lean_search","top1":"SMRHN.PlusU1.Y.on_quadBiLin_AFL","ts":"2026-07-02T13:57:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.Y QuadSols","tool":"lean_search","top1":"SMRHN.PlusU1.familyUniversalQuad","ts":"2026-07-02T13:57:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMRHN.PlusU1.Y quadSol","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSol.toQuadInv_special","ts":"2026-07-02T13:57:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SMνACCs.quadBiLin symmetric","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_quadBiLin","ts":"2026-07-02T13:57:21Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1.Y :","tool":"lean_search","top1":"SMRHN.PlusU1.quadSolToSolInv_special","ts":"2026-07-02T13:57:47Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1.Y n Sols val","tool":"lean_search","top1":"SMRHN.PlusU1.familyUniversalAF","ts":"2026-07-02T13:57:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"accQuad add smul quadBiLin","tool":"lean_search","top1":"SMRHN.PlusU1.QuadSol.add_AFL_quad","ts":"2026-07-02T13:57:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"BiLinearSymm swap apply symmetric","tool":"lean_search","top1":"BiLinearSymm.swap","ts":"2026-07-02T13:58:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"toQuadSols val Sols QuadSols","tool":"lean_search","top1":"ACCSystem.Sols.mk","ts":"2026-07-02T13:58:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ACCSystem.Sols.val toQuadSols.val rfl","tool":"lean_search","top1":"ACCSystem.Sols.mk","ts":"2026-07-02T13:58:35Z"}

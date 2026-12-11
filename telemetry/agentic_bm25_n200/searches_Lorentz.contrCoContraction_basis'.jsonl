@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.contrCoContraction complexContrBasis complexCoBasis tensor if i = j","tool":"lean_search","top1":"complexLorentzTensor.coContrUnit_eq_complexCoBasis_complexContrBasis","ts":"2026-07-02T13:13:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.contrCoContraction_basis","tool":"lean_search","top1":"Lorentz.contrCoContraction_basis","ts":"2026-07-02T13:13:28Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"theorem probe Lorentz complexContrBasis complexCoBasis contrCoContraction Sum Fin 1 Fin 3","tool":"lean_search","top1":"Lorentz.contrCoUnitVal_expand_tmul","ts":"2026-07-02T13:13:49Z"}

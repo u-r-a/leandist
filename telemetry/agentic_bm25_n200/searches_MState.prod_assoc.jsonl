@@ -1,0 +1,16 @@
+{"k":20,"method":"bm25","n_results":20,"query":"MState tensor relabel prodAssoc","tool":"lean_search","top1":"MState.relabel_refl","ts":"2026-07-02T13:21:45Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MState kron assoc tensor product associativity ⊗ᴹ","tool":"lean_search","top1":"MState.assoc'_assoc","ts":"2026-07-02T13:21:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ρ ⊗ᴹ (σ ⊗ᴹ τ) = (ρ ⊗ᴹ σ ⊗ᴹ τ).relabel","tool":"lean_search","top1":"MState.relabel_relabel","ts":"2026-07-02T13:21:54Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MState assoc kron MState.kron","tool":"lean_search","top1":"MState.assoc'_assoc","ts":"2026-07-02T13:21:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState.assoc relabel Equiv.prodAssoc","tool":"lean_search","top1":"MState.relabel_refl","ts":"2026-07-02T13:22:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState.ext m equality","tool":"lean_search","top1":"MState.ext","ts":"2026-07-02T13:22:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"kron_m MState.m tensor product matrix kron","tool":"lean_search","top1":"Qubit.X_controllize_X","ts":"2026-07-02T13:22:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MState.kron :","tool":"lean_search","top1":"Qubit.X_controllize_X","ts":"2026-07-02T13:22:23Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MState tensor product assoc relabel original theorem ρ σ τ","tool":"lean_search","top1":"MState.relabel_refl","ts":"2026-07-02T13:22:31Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"MState.assoc_m assoc m submatrix prodAssoc","tool":"lean_search","top1":"MatrixMap.submatrix_comp","ts":"2026-07-02T13:22:46Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Matrix kroneckerMap assoc prodAssoc submatrix","tool":"lean_search","top1":"Matrix.submatrix_eq_mul_mul","ts":"2026-07-02T13:23:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState.kron_assoc","tool":"lean_search","top1":"MState.assoc'_assoc","ts":"2026-07-02T13:23:30Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"⊗ᴹ MState definition m kroneckerMap","tool":"lean_search","top1":"Matrix.kroneckerMap_conjTranspose","ts":"2026-07-02T13:24:05Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.kroneckerMap apply simp","tool":"lean_search","top1":"Matrix.kroneckerMap_conjTranspose","ts":"2026-07-02T13:24:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.kronecker trace mstate tensor MState instance notation ⊗ᴹ","tool":"lean_search","top1":"HermitianMat.trace_kronecker","ts":"2026-07-02T13:24:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat kronecker assoc prodAssoc","tool":"lean_search","top1":"HermitianMat.kronecker_add","ts":"2026-07-02T13:25:04Z"}

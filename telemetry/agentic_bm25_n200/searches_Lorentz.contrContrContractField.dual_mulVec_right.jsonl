@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.contrContrContractField ContrMod.mulVec minkowskiMatrix.dual","tool":"lean_search","top1":"Lorentz.contrContrContractField.dual_mulVec_left","ts":"2026-07-02T14:17:29Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"contrContrContractField symmetry tmul","tool":"lean_search","top1":"Lorentz.contrContrContractField.action_tmul","ts":"2026-07-02T14:17:38Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.contrContrContractField.dual_mulVec_right","tool":"lean_search","top1":"Lorentz.contrContrContractField.dual_mulVec_left","ts":"2026-07-02T14:17:53Z"}

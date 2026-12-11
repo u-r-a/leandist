@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat cfc ker le ker nonnegative f i = 0 i = 0","tool":"lean_search","top1":"HermitianMat.ker_le_ker_cfc","ts":"2026-07-02T13:47:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"0 ≤ A spectrum HermitianMat nonnegative subset Set.Ici","tool":"lean_search","top1":"HermitianMat.posSemidef_iff_spectrum_Ici","ts":"2026-07-02T13:47:41Z"}

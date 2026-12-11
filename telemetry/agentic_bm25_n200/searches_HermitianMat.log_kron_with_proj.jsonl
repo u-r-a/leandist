@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat kronecker log supportProj log kronecker supportProj","tool":"lean_search","top1":"HermitianMat.log_kron_diagonal_with_proj","ts":"2026-07-02T14:13:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat log_eq diagonal unitary eigenspectrum supportProj","tool":"lean_search","top1":"HermitianMat.log_kron_diagonal_with_proj","ts":"2026-07-02T14:13:45Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat kronecker conj unitary diagonal eigenvectorUnitary","tool":"lean_search","top1":"HermitianMat.eq_conj_diagonal","ts":"2026-07-02T14:13:50Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat supportProj conj unitary","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T14:14:00Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"(A.kronecker B).log = A.log.kronecker B.supportProj + A.supportProj.kronecker B.log","tool":"lean_search","top1":"HermitianMat.log_kron_diagonal_with_proj","ts":"2026-07-02T14:14:06Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Matrix.kroneckerMap unitaryGroup kronecker unitary","tool":"lean_search","top1":"Matrix.traceNorm_unitary_conj","ts":"2026-07-02T14:14:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat eigenvectorUnitary eigenvalues","tool":"lean_search","top1":"HermitianMat.inner_eq_doubly_stochastic_sum","ts":"2026-07-02T14:14:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat conj injective unitary ext","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T14:15:01Z"}
+{"k":50,"method":"bm25","n_results":3,"query":"eigenvectorUnitary","tool":"lean_search","top1":"HermitianMat.inner_eq_doubly_stochastic_sum","ts":"2026-07-02T14:15:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat conj add smul zero","tool":"lean_search","top1":"HermitianMat.conj_lt_add_conj_le","ts":"2026-07-02T14:15:27Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.conj_add","tool":"lean_search","top1":"HermitianMat.conj_lt_add_conj_le","ts":"2026-07-02T14:15:47Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.IsHermitian.eigenvectorUnitary","tool":"lean_search","top1":"Matrix.IsHermitian.smul_real","ts":"2026-07-02T14:16:34Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HermitianMat cfc kronecker","tool":"lean_search","top1":"HermitianMat.kronecker_add","ts":"2026-07-02T14:16:54Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Matrix.kron_unitary RCLike Matrix.unitaryGroup kroneckerMap","tool":"lean_search","top1":"Qubit.X_controllize_X","ts":"2026-07-02T14:17:16Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.unitaryGroup mem iff conjTranspose mul one RCLike","tool":"lean_search","top1":"Matrix.mem_unitaryGroup_iff_isometry","ts":"2026-07-02T14:19:42Z"}

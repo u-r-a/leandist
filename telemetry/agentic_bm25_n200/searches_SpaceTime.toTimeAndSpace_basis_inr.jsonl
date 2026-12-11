@@ -1,0 +1,15 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SpaceTime.toTimeAndSpace Lorentz.Vector.basis Sum.inr Space.basis","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_basis_inl'","ts":"2026-07-02T13:52:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.toTimeAndSpace basis_inr","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_symm_apply_inr","ts":"2026-07-02T13:52:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SpaceTime.time Lorentz.Vector.basis Sum.inr","tool":"lean_search","top1":"SpaceTime.timeSpaceBasis_apply_inr","ts":"2026-07-02T13:52:56Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"SpaceTime.space Lorentz.Vector.basis Sum.inr Space.basis","tool":"lean_search","top1":"SpaceTime.timeSpaceBasis_apply_inr","ts":"2026-07-02T13:52:56Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.basis EuclideanSpace.basisFun","tool":"lean_search","top1":"Electromagnetism.DistElectromagneticPotential.magneticFieldMatrix_eq_vectorPotential","ts":"2026-07-02T13:52:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.toTimeAndSpace_apply_eq time space","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_symm_apply_time_space","ts":"2026-07-02T13:53:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.time Lorentz.Vector.temporalCLM","tool":"lean_search","top1":"Lorentz.Vector.temporalCLM_apply_eq_timeComponent","ts":"2026-07-02T13:53:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.space Lorentz.Vector.spatialCLM","tool":"lean_search","top1":"Lorentz.Vector.spatialCLM_basis_sum_inl","ts":"2026-07-02T13:53:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.toTimeAndSpace_apply","tool":"lean_search","top1":"SpaceTime.toTimeAndSpace_symm_apply_time_space","ts":"2026-07-02T13:53:14Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"SpaceTime.space Lorentz.Vector.basis Sum.inr equals Space.basis","tool":"lean_search","top1":"SpaceTime.timeSpaceBasis_apply_inr","ts":"2026-07-02T13:53:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.time basis sum_inr SpaceTime.space basis sum_inr","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.fieldStrengthMatrix_inr_inr_eq_magneticFieldMatrix","ts":"2026-07-02T13:53:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.basis val apply basis i j","tool":"lean_search","top1":"Space.basis_apply","ts":"2026-07-02T13:53:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SpaceTime.time apply Lorentz.Vector.temporalCLM SpeedOfLight","tool":"lean_search","top1":"Lorentz.Vector.temporalCLM_apply_eq_timeComponent","ts":"2026-07-02T13:54:02Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"timeSpaceBasis toTimeAndSpace basis repr inr","tool":"lean_search","top1":"SpaceTime.timeSpaceBasis_apply_inr","ts":"2026-07-02T13:54:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"toTimeAndSpace timeSpaceBasis Equiv inr Space.basis","tool":"lean_search","top1":"SpaceTime.timeSpaceBasis_apply_inr","ts":"2026-07-02T13:54:17Z"}

@@ -1,0 +1,14 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PauliMatrix.pauliCo complexLorentzTensor.ofRat pauliCo_eq_ofRat","tool":"lean_search","top1":"PauliMatrix.smul_pauliCo","ts":"2026-07-02T14:02:29Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"pauliCo_eq_ofRat","tool":"lean_search","top1":"PauliMatrix.smul_pauliCo","ts":"2026-07-02T14:02:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"complexLorentzTensor.ofRat extensionality Tensor ext","tool":"lean_search","top1":"complexLorentzTensor.prodT_ofRat_ofRat","ts":"2026-07-02T14:02:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PauliMatrix.pauliContrDown_ofRat PauliMatrix.pauliCo relation","tool":"lean_search","top1":"PauliMatrix.pauliContrDown_ofRat","ts":"2026-07-02T14:02:47Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor basis repr extensionality ext repr injective","tool":"lean_search","top1":"realLorentzTensor.toComplex_repr","ts":"2026-07-02T14:02:58Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PauliMatrix.pauliCoDown PauliMatrix.pauliCo definition contrCoUnit dual metrics","tool":"lean_search","top1":"PauliMatrix.pauliCoDown_trace_pauliCo","ts":"2026-07-02T14:03:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PauliMatrix.pauliCo = TensorSpecies.Tensor.permT complexLorentzTensor.leftMetric rightMetric","tool":"lean_search","top1":"PauliMatrix.pauliCo_contr_pauliContr","ts":"2026-07-02T14:03:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PauliMatrix.pauliCo basis_repr_apply","tool":"lean_search","top1":"PauliMatrix.smul_pauliCo","ts":"2026-07-02T14:03:50Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"PauliMatrix.pauliCoDown_eq_ofRat proof simp_rw basis repr fin_cases","tool":"lean_search","top1":"PauliMatrix.pauliCoDown_eq_ofRat","ts":"2026-07-02T14:04:12Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PauliMatrix.pauliCoDown definition pauliCoDown pauliCo contrCoUnit","tool":"lean_search","top1":"PauliMatrix.pauliCoDown_trace_pauliCo","ts":"2026-07-02T14:04:27Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"pauliCo_eq_ofRat._proof_1","tool":"lean_search","top1":"PauliMatrix.pauliCoDown_eq_ofRat","ts":"2026-07-02T14:04:48Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"if b 0 = Fin.cast PauliMatrix.pauliCo_eq_ofRat._proof_1 0 ∧ b 1 = b 2","tool":"lean_search","top1":"PauliMatrix.toTensor_eq_ofRat","ts":"2026-07-02T14:05:06Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"complexLorentzTensor Tensor ext theorem equality basis repr ext","tool":"lean_search","top1":"complexLorentzTensor.ofRat_basis_repr_apply","ts":"2026-07-02T14:05:27Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"complexLorentzTensor.coBispinorUp ofRat","tool":"lean_search","top1":"complexLorentzTensor.coContrUnit_eq_ofRat","ts":"2026-07-02T14:05:55Z"}

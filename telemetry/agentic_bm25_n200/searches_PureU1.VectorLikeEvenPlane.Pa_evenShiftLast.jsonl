@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.VectorLikeEvenPlane.Pa evenShiftLast -f Fin.last","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.evenShiftLast_eq_evenSnd_last","ts":"2026-07-02T12:53:35Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"VectorLikeEvenPlane.Pa evenShiftLast Fin.last","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.evenShiftLast_eq_evenSnd_last","ts":"2026-07-02T12:53:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.Pa evenSnd","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T12:53:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane Pa P P!","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T12:54:00Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"PureU1.VectorLikeEvenPlane.Pa definition P f + P! g","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T12:54:06Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P evenShiftLast","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_evenShiftLast","ts":"2026-07-02T12:54:22Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PureU1.VectorLikeEvenPlane.P evenFst evenSnd P! evenShiftLast Pa","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T12:54:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.Pa P_plus_P! Pa_val","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T12:54:49Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"def PureU1.VectorLikeEvenPlane.Pa equals P plus P!","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.Pa'_elim_eq_iff","ts":"2026-07-02T12:55:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Pa_evenShiftLast","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_evenShiftLast","ts":"2026-07-02T12:55:28Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PureU1.VectorLikeEvenPlane.Pa_evenShiftLast = -","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_evenShiftLast","ts":"2026-07-02T12:55:50Z"}

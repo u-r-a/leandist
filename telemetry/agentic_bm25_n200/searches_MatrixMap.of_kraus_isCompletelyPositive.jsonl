@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"MatrixMap.of_kraus IsCompletelyPositive","tool":"lean_search","top1":"MatrixMap.IsCompletelyPositive.exists_kraus","ts":"2026-07-02T13:49:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsCompletelyPositive definition MatrixMap","tool":"lean_search","top1":"MatrixMap.IsCompletelyPositive.smul","ts":"2026-07-02T13:49:32Z"}

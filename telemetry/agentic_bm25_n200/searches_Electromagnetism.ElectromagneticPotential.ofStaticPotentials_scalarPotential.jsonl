@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Electromagnetism.ElectromagneticPotential.scalarPotential ofStaticPotentials","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.ofStaticPotentials_vectorPotential","ts":"2026-07-02T12:53:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ofStaticPotentials_scalarPotential","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.ofStaticPotentials_vectorPotential","ts":"2026-07-02T12:53:11Z"}

@@ -1,0 +1,14 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HasAdjFDerivAt composition fun x => f (g x) g' f'","tool":"lean_search","top1":"HasAdjFDerivAt.inner","ts":"2026-07-02T12:55:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasAdjFDerivAt definition HasFDerivAt adjoint","tool":"lean_search","top1":"HasFDerivAt.inner'","ts":"2026-07-02T12:55:50Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HasAdjFDerivAt HasFDerivAt ContinuousLinearMap.adjoint","tool":"lean_search","top1":"ContinuousLinearMap.adjoint.isBoundedBilinearMap_real","ts":"2026-07-02T12:55:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasAdjoint comp composition","tool":"lean_search","top1":"HasAdjoint.comp","ts":"2026-07-02T12:56:01Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"DifferentiableAt comp fderiv composition HasFDerivAt.comp","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:56:06Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"HasAdjoint.comp : HasAdjoint 𝕜 f f' → HasAdjoint 𝕜 g g' → HasAdjoint 𝕜 (fun x => f (g x))","tool":"lean_search","top1":"HasAdjoint.comp","ts":"2026-07-02T12:56:12Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv 𝕜 (fun y => f (g y)) x = (fderiv 𝕜 f (g x)).comp","tool":"lean_search","top1":"fderiv_uncurry_comp_fst","ts":"2026-07-02T12:56:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"DifferentiableAt.comp","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerAntiCoord_comp_holomorphic_apply","ts":"2026-07-02T12:56:29Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HasFDerivAt.comp fderiv","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:56:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasFDerivAt.unique fderiv","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:56:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasFDerivAt.fderiv =","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:57:11Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasFDerivAt.fderiv HasStrictFDerivAt.fderiv","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:58:01Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"DifferentiableAt.hasFDerivAt fderiv","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T12:58:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv_comp DifferentiableAt fderiv composition","tool":"lean_search","top1":"fderiv_curry_differentiableAt_snd_comp_fst","ts":"2026-07-02T12:58:23Z"}

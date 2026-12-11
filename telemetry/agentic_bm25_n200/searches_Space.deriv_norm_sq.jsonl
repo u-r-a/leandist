@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.deriv norm squared 2 * x.val","tool":"lean_search","top1":"Space.norm_eq","ts":"2026-07-02T13:21:18Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"deriv sum Space.deriv_finset_sum","tool":"lean_search","top1":"Space.laplacian_eq_sum_snd_deriv","ts":"2026-07-02T13:21:22Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.deriv (fun x => ‖x‖ ^ 2)","tool":"lean_search","top1":"Space.deriv_coord_2nd_add","ts":"2026-07-02T13:21:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner self norm square real inner_eq_norm_sq","tool":"lean_search","top1":"LinearPMap.inner_norm_sq_eq_re_sq_add_commutator_half_sq","ts":"2026-07-02T13:21:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space inner_eq sum val squared inner ℝ Space","tool":"lean_search","top1":"Space.inner_eq_sum","ts":"2026-07-02T13:21:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.deriv_congr function equality derivative","tool":"lean_search","top1":"Space.deriv_coord_2nd_add","ts":"2026-07-02T13:21:57Z"}

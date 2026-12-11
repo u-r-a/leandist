@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"SMRHN.PlusU1 LinSols quadBiLin BL val","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_cubeTriLin_AFL","ts":"2026-07-02T14:05:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinSols accYY accSU2 accSU3 SMRHN.PlusU1","tool":"lean_search","top1":"SMRHN.PlusU1.chargeToLinear","ts":"2026-07-02T14:05:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"quadBiLin equals accYY accSU2 accSU3 BL.on_quadBiLin","tool":"lean_search","top1":"SMRHN.PlusU1.BL.on_quadBiLin","ts":"2026-07-02T14:05:46Z"}

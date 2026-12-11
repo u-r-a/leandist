@@ -1,0 +1,11 @@
+{"k":10,"method":"bm25","n_results":10,"query":"CPTPMap.piProd composition","tool":"lean_search","top1":"CPTPMap.piProd_id","ts":"2026-07-02T15:04:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPTPMap.piProd_comp","tool":"lean_search","top1":"CPTPMap.piProd_id","ts":"2026-07-02T15:04:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(CPTPMap.piProd fun i => Λ₂ i∘ₘΛ₁ i) = CPTPMap.piProd Λ₂∘ₘCPTPMap.piProd Λ₁","tool":"lean_search","top1":"CPTPMap.compose_eq","ts":"2026-07-02T15:05:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPTPMap.piProd map MatrixMap.piProd","tool":"lean_search","top1":"CPTPMap.piProd_id","ts":"2026-07-02T15:05:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPTPMap compose map equals MatrixMap comp","tool":"lean_search","top1":"CPTPMap.id_compose","ts":"2026-07-02T15:05:27Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"MatrixMap.piProd_comp Λ₁ Λ₂ = MatrixMap.piProd Λ₂ ∘ₗ MatrixMap.piProd Λ₁","tool":"lean_search","top1":"MatrixMap.piProd_comp","ts":"2026-07-02T15:05:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPTPMap.piProd_id proof MatrixMap.piProd_id CPTPMap.ext","tool":"lean_search","top1":"CPTPMap.piProd_id","ts":"2026-07-02T15:05:53Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"CPTPMap map field toPTPMap toPMap toHPMap map","tool":"lean_search","top1":"CPTPMap.id_map","ts":"2026-07-02T15:06:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CPTPMap.compose definition map = Λ₂.map ∘ₗ Λ₁.map","tool":"lean_search","top1":"CPTPMap.ext","ts":"2026-07-02T15:06:21Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"CPTPMap.piProd_comp original theorem name CPTPMap","tool":"lean_search","top1":"CPTPMap.piProd_id","ts":"2026-07-02T15:06:43Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MatrixMap.piProd_comp (Λ₁ : (i : ι) → MatrixMap (d₁ i) (d₂ i) R) (Λ₂ : (i : ι) → MatrixMap (d₂ i) (d₃ i) R)","tool":"lean_search","top1":"MatrixMap.piProd_comp","ts":"2026-07-02T15:06:58Z"}

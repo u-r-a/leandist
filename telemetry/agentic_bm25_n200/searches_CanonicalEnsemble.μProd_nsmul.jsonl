@@ -1,0 +1,21 @@
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.nsmul μProd Measure.pi","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:53:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble μProd μBolt partitionFunction definition","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_pos","ts":"2026-07-02T12:54:03Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"μProd_nsmul","tool":"lean_search","top1":"CanonicalEnsemble.integrable_energy_nsmul","ts":"2026-07-02T12:54:06Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.μProd_def","tool":"lean_search","top1":"CanonicalEnsemble.thermodynamicEntropy_def","ts":"2026-07-02T12:54:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"CanonicalEnsemble probability μBolt partitionFunction smul","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_pos","ts":"2026-07-02T12:54:22Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"μProd equals μBolt partitionFunction","tool":"lean_search","top1":"CanonicalEnsemble.μProd_add","ts":"2026-07-02T12:54:27Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Measure.pi smul finite product scalar measure","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:54:37Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.pi Fin succ prod MeasurableEquiv.piFinSuccAbove map","tool":"lean_search","top1":"CanonicalEnsemble.nsmul_succ","ts":"2026-07-02T12:54:49Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Measure.pi_smul","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:54:56Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"probability_def mathematicalPartitionFunction μBolt","tool":"lean_search","top1":"CanonicalEnsemble.log_probability","ts":"2026-07-02T12:55:04Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Measure.piFinSuccAbove Measure.pi prod map piFinSuccAbove","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:55:20Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"(CanonicalEnsemble.nsmul n 𝓒).μProd T = MeasureTheory.Measure.pi","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:55:27Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"CanonicalEnsemble μProd withDensity probability","tool":"lean_search","top1":"CanonicalEnsemble.μProd_of_fintype","ts":"2026-07-02T12:55:39Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.pi Fin zero unique measure pi empty","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul_zero_eq","ts":"2026-07-02T12:55:45Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.pi_prod piFinSuccAbove","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:56:03Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.pi_congr Measure.pi_eq","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul_zero_eq","ts":"2026-07-02T12:56:13Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"map piFinSuccAbove Measure.prod Measure.pi","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:56:38Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"piFinSuccAbove Measure.map prod piFinSuccAbove","tool":"lean_search","top1":"FieldStatistic.ofList_eq_prod","ts":"2026-07-02T12:57:03Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"piFinSuccAbove measure preserving product measure pi","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:57:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.pi_piFinSuccAbove","tool":"lean_search","top1":"CanonicalEnsemble.μ_nsmul","ts":"2026-07-02T12:57:46Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Measure.map piFinSuccAbove symm prod pi","tool":"lean_search","top1":"MSSMCharges.toSpecies_symm_apply","ts":"2026-07-02T12:57:57Z"}

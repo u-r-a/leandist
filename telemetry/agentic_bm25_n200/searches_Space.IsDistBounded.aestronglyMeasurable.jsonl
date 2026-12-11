@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.IsDistBounded AEStronglyMeasurable","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:47:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsDistBounded f MeasureTheory.AEStronglyMeasurable (fun x => f x)","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:47:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"def Space.IsDistBounded","tool":"lean_search","top1":"Space.IsDistBounded.norm_mul_isDistBounded","ts":"2026-07-02T14:47:37Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Space.IsDistBounded.aeStronglyMeasurable","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:47:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsDistBounded iff AEStronglyMeasurable Integrable","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:47:49Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Space.IsDistBounded MeasureTheory.Integrable norm f definition exists r","tool":"lean_search","top1":"Space.IsDistBounded.integrable_space_mul","ts":"2026-07-02T14:47:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsDistBounded measurable projection","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T14:48:06Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.IsDistBounded : Prop AEStronglyMeasurable","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:48:13Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"∀ {F : Type} [NormedAddCommGroup F] {d : ℕ} {f : Space d → F}, Space.IsDistBounded f → MeasureTheory.AEStronglyMeasurable f MeasureTheory.volume","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_inv_pow","ts":"2026-07-02T14:48:20Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Space.IsDistBounded.1","tool":"lean_search","top1":"Space.IsDistBounded.norm_mul_isDistBounded","ts":"2026-07-02T14:48:28Z"}

@@ -1,0 +1,8 @@
+{"k":20,"method":"bm25","n_results":20,"query":"UnitChoices dimScale inverse Dimension","tool":"lean_search","top1":"UnitChoices.dimScale_self","ts":"2026-07-02T14:43:55Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"eq_inv_of_mul_eq_one_right","tool":"lean_search","top1":"HermitianMat.sqrt_inv_mul_self_mul_sqrt_inv_eq_one","ts":"2026-07-02T14:44:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mul_eq_one inverse eq_inv","tool":"lean_search","top1":"HermitianMat.sqrt_inv_mul_self_mul_sqrt_inv_eq_one","ts":"2026-07-02T14:44:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inv_eq_of_mul_eq_one","tool":"lean_search","top1":"HermitianMat.sqrt_inv_mul_self_mul_sqrt_inv_eq_one","ts":"2026-07-02T14:44:07Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"eq_inv_of_mul_eq_one_right :","tool":"lean_search","top1":"HermitianMat.sqrt_inv_mul_self_mul_sqrt_inv_eq_one","ts":"2026-07-02T14:44:31Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"eq_inv_iff_mul_eq_one","tool":"lean_search","top1":"FieldStatistic.mul_eq_one_iff","ts":"2026-07-02T14:44:42Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"inv_eq_iff_mul_eq_one","tool":"lean_search","top1":"FieldStatistic.mul_eq_one_iff","ts":"2026-07-02T14:44:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"mul_inv_cancel","tool":"lean_search","top1":"LorentzGroup.subtype_inv_mul","ts":"2026-07-02T14:44:42Z"}

@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"𝐃(UnitalPretheory.statePow ρ n‖UnitalPretheory.statePow σ n) = ↑n * 𝐃(ρ‖σ)","tool":"lean_search","top1":"UnitalPretheory.statePow_mul","ts":"2026-07-02T14:11:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"statePow relative entropy n * 𝐃","tool":"lean_search","top1":"entropy","ts":"2026-07-02T14:11:13Z"}
+{"k":20,"method":"bm25","n_results":0,"query":"𝐃(ρ‖σ) D̃_1","tool":"lean_search","top1":null,"ts":"2026-07-02T14:11:18Z"}
+{"k":20,"method":"bm25","n_results":19,"query":"relative entropy sandwiched alpha 1","tool":"lean_search","top1":"entropy","ts":"2026-07-02T14:11:20Z"}
+{"k":20,"method":"bm25","n_results":0,"query":"D̃_1(ρ‖σ) = 𝐃(ρ‖σ)","tool":"lean_search","top1":null,"ts":"2026-07-02T14:11:26Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sandwichedRelRentropy alpha one relative entropy","tool":"lean_search","top1":"entropy","ts":"2026-07-02T14:11:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RelEntropy MState notation 𝐃 definition","tool":"lean_search","top1":"LorentzGroup.lorentzGroup_notation","ts":"2026-07-02T14:11:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"RelativeEntropy : MState ENNReal","tool":"lean_search","top1":"mixed_convex_roof_ENNReal","ts":"2026-07-02T14:11:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qRelativeEnt statePow","tool":"lean_search","top1":"UnitalPretheory.statePow_mul","ts":"2026-07-02T14:11:40Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"qRelativeEnt additive tensor product","tool":"lean_search","top1":"qRelativeEnt_additive","ts":"2026-07-02T14:11:50Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"qRelativeEnt self 𝐃(ρ‖ρ) = 0","tool":"lean_search","top1":"qRelativeEnt","ts":"2026-07-02T14:11:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qRelativeEnt prodRelabel","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_assoc","ts":"2026-07-02T14:12:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qRelativeEnt_of_unique Unique 𝐃","tool":"lean_search","top1":"qRelEntropy_of_unique","ts":"2026-07-02T14:12:11Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"UnitalPretheory qRelativeEnt_statePow","tool":"lean_search","top1":"UnitalPretheory.statePow_mul","ts":"2026-07-02T14:12:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState relabel equivalence notation ≍ qRelativeEnt","tool":"lean_search","top1":"qRelativeEnt_relabel","ts":"2026-07-02T14:12:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"SandwichedRelRentropy qRelativeEnt 1","tool":"lean_search","top1":"sandwichedRelRentropy_self","ts":"2026-07-02T14:12:53Z"}

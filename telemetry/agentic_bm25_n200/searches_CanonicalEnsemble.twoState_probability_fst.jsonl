@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"CanonicalEnsemble.twoState probability tanh","tool":"lean_search","top1":"CanonicalEnsemble.twoState_probability_snd","ts":"2026-07-02T14:07:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"twoState_probability_fst CanonicalEnsemble","tool":"lean_search","top1":"CanonicalEnsemble.twoState_probability_snd","ts":"2026-07-02T14:07:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"CanonicalEnsemble.probability definition μBolt partitionFunction","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_pos","ts":"2026-07-02T14:07:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"twoState mathematicalPartitionFunction exp E₀ E₁","tool":"lean_search","top1":"CanonicalEnsemble.twoState_partitionFunction_apply","ts":"2026-07-02T14:07:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"probability of_fintype exp partitionFunction CanonicalEnsemble probability = Real.exp","tool":"lean_search","top1":"CanonicalEnsemble.partitionFunction_of_fintype","ts":"2026-07-02T14:07:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"sum probability finite CanonicalEnsemble ∑ i probability = 1","tool":"lean_search","top1":"CanonicalEnsemble.probability_nonneg_finite","ts":"2026-07-02T14:07:45Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Fin.sum_univ_two ∑ Fin 2","tool":"lean_search","top1":"Lorentz.complexCoBasisFin4_apply_two","ts":"2026-07-02T14:07:55Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Fin 2 forall i i=0 or i=1 fin_cases","tool":"lean_search","top1":"TwoHiggsDoublet.potentialIsStable_iff_exists_forall_forall_reduced","ts":"2026-07-02T14:07:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Real.tanh neg tanh_add exp cosh sinh one_add_tanh","tool":"lean_search","top1":"Real.negMulLog_le_rexp_neg_one","ts":"2026-07-02T14:08:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"sum_fin_two Fintype.sum_fin_two","tool":"lean_search","top1":"Physlib.Fin.involutionNoFixed_card_mul_two","ts":"2026-07-02T14:08:35Z"}

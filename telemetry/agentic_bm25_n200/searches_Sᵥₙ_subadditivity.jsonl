@@ -1,0 +1,29 @@
+{"k":20,"method":"bm25","n_results":20,"query":"MState traceRight traceLeft Sᵥₙ ≤ +","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:37:33Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"von Neumann entropy subadditivity MState product traceLeft traceRight","tool":"lean_search","top1":"MState.traceLeft_right_assoc","ts":"2026-07-02T14:37:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"qMutualInfo nonnegative entropy traceRight traceLeft Sᵥₙ rho","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:37:42Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Sᵥₙ_subadditivity","tool":"lean_search","top1":"Sᵥₙ_strong_subadditivity","ts":"2026-07-02T14:37:51Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"purify traceRight traceLeft entropy MState.purify_spec Sᵥₙ","tool":"lean_search","top1":"MState.purify_spec","ts":"2026-07-02T14:37:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"qMutualInfo Sᵥₙ traceRight traceLeft Sᵥₙ ρ","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:38:16Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MState relabel traceLeft traceRight Equiv prodUnit Unit","tool":"lean_search","top1":"Matrix.traceRight_eq_traceLeft_reindex","ts":"2026-07-02T14:38:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qMutualInfo equals Sᵥₙ traceRight traceLeft minus Sᵥₙ","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:39:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState uniform PUnit Unit unique state","tool":"lean_search","top1":"Sᵥₙ_unit_zero","ts":"2026-07-02T14:39:55Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"qMutualInfo nonneg qRelativeEnt_nonneg","tool":"lean_search","top1":"qMutualInfo_as_qRelativeEnt","ts":"2026-07-02T14:40:04Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"qConditionalEnt definition Sᵥₙ ρ Sᵥₙ traceRight","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:40:45Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"traceRight relabel prodUnit MState traceLeft unit","tool":"lean_search","top1":"MState.traceLeft_right_assoc","ts":"2026-07-02T14:41:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Equiv prodPUnit punit prod PUnit","tool":"lean_search","top1":"ResourcePretheory.prodRelabel_relabel_cast_prod","ts":"2026-07-02T14:41:53Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Equiv PUnit prod unique right identity","tool":"lean_search","top1":"LorentzGroup.restricted_eq_identity_component_of_isConnected","ts":"2026-07-02T14:42:26Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Ket relabel Equiv pure relabel assoc SWAP","tool":"lean_search","top1":"MState.relabel_pure_exists","ts":"2026-07-02T14:43:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qMutualInfo_def Sᵥₙ","tool":"lean_search","top1":"qMutualInfo_symm","ts":"2026-07-02T14:44:31Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"traceRight Unit MState PUnit traceLeft unique entropy unit","tool":"lean_search","top1":"Sᵥₙ_unit_zero","ts":"2026-07-02T14:45:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"MState traceRight relabel traceLeft relabel theorem","tool":"lean_search","top1":"MState.traceLeft_right_assoc","ts":"2026-07-02T14:48:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"subadditivity entropy von Neumann theorem Sᵥₙ ρ ≤ Sᵥₙ ρ.traceRight + Sᵥₙ ρ.traceLeft","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:49:08Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"traceLeft_relabel traceRight_relabel MState","tool":"lean_search","top1":"MState.traceLeft_right_assoc","ts":"2026-07-02T14:51:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Sᵥₙ product tensor MState entropy add Sᵥₙ_prod","tool":"lean_search","top1":"qRelativeEnt_eq_neg_Sᵥₙ_add","ts":"2026-07-02T14:52:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"qMutualInfo_nonneg","tool":"lean_search","top1":"qMutualInfo_symm","ts":"2026-07-02T14:53:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"EReal coe ENNReal nonneg 0 ≤ (↑x : EReal)","tool":"lean_search","top1":"ENNReal.tendsto_sub_const_nhds_zero_iff","ts":"2026-07-02T14:54:52Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"qConditionalEnt qMutualInfo Sᵥₙ definition qConditionalEnt","tool":"lean_search","top1":"qMutualInfo_symm","ts":"2026-07-02T14:56:36Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"EReal.coe_nonneg ℝ 0 ≤ (x : EReal) iff 0 ≤ x","tool":"lean_search","top1":"HermitianMat.nonneg_iff_inner_nonneg","ts":"2026-07-02T14:57:40Z"}
+{"k":50,"method":"bm25","n_results":26,"query":"Sᵥₙ_subadditivity Sᵥₙ_subadditivty Sᵥₙ_subadditive","tool":"lean_search","top1":"UnitalFreeStateTheory.RelativeEntResource.Subadditive","ts":"2026-07-02T14:58:18Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ENNReal.coe_nonneg EReal","tool":"lean_search","top1":"ENNReal.tendsto_sub_const_nhds_zero_iff","ts":"2026-07-02T14:59:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"EReal ENNReal coe le coe zero nonneg","tool":"lean_search","top1":"Prob.zero_le_coe","ts":"2026-07-02T14:59:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"EReal.coe_ennreal_nonneg","tool":"lean_search","top1":"ENNReal.tendsto_sub_const_nhds_zero_iff","ts":"2026-07-02T15:00:25Z"}

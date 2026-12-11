@@ -1,0 +1,4 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.deriv inner x x2 = x2.val i","tool":"lean_search","top1":"Space.deriv_inner_right","ts":"2026-07-02T12:38:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.deriv add mul component Fin derivative val","tool":"lean_search","top1":"Space.deriv_component","ts":"2026-07-02T12:38:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Space.deriv_inner_right inner ℝ x1 x proof related deriv_const","tool":"lean_search","top1":"Space.deriv_inner_right","ts":"2026-07-02T12:38:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner_comm Inner.inner EuclideanSpace real","tool":"lean_search","top1":"real_inner_comm'","ts":"2026-07-02T12:38:35Z"}

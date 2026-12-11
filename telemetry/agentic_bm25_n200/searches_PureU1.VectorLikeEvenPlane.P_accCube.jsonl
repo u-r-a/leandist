@@ -1,0 +1,8 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.accCube VectorLikeEvenPlane.P","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_accCube","ts":"2026-07-02T12:37:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane.P_accCube","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P!_accCube","ts":"2026-07-02T12:37:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.accCube sum cube definition","tool":"lean_search","top1":"PureU1.Odd.parameterizationCharge_cube","ts":"2026-07-02T12:37:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P evenFst evenSnd","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_evenSnd_evenFst","ts":"2026-07-02T12:37:51Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"VectorLikeEvenPlane sum_even","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.sum_even","ts":"2026-07-02T12:37:51Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Function.comp_def","tool":"lean_search","top1":"ProbDistribution.constant_def'","ts":"2026-07-02T12:38:12Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"comp_apply function composition simp theorem","tool":"lean_search","top1":"RigidBody.parallel_axis_theorem","ts":"2026-07-02T12:38:33Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"sum_congr rfl ring_nf finset sum zero","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T12:38:55Z"}

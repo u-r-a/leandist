@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.Vector minkowskiProductMap scalar multiplication","tool":"lean_search","top1":"Lorentz.Vector.minkowskiProductMap_symm","ts":"2026-07-02T13:45:19Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"minkowskiProductMap_smul_snd","tool":"lean_search","top1":"Lorentz.Vector.minkowskiProductMap_add_snd","ts":"2026-07-02T13:45:23Z"}

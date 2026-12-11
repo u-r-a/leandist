@@ -1,0 +1,30 @@
+{"k":20,"method":"bm25","n_results":20,"query":"Wirtinger dWirtingerDir dWirtingerAntiDir ContDiffAt 2 commute","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:28:47Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"dWirtingerDir dWirtingerAntiDir fderiv second derivative ContDiffAt","tool":"lean_search","top1":"Physlib.Wirtinger.differentiableAt_dWirtingerAntiDir","ts":"2026-07-02T13:28:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv dWirtingerAntiDir ContDiffAt Wirtinger","tool":"lean_search","top1":"Physlib.Wirtinger.differentiableAt_dWirtingerAntiDir","ts":"2026-07-02T13:28:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt 2 fderiv fderiv commute","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:29:01Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"fderiv_swap ContDiff 2 uncurry fderiv fderiv statement","tool":"lean_search","top1":"fderiv_uncurry_differentiable_fst","ts":"2026-07-02T13:29:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"dWirtingerDir_dWirtingerAntiDir_comm","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:29:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt fderiv fderiv symmetric second derivative","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:29:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt second derivative symmetric fderiv fderivAt","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:29:34Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt fderiv fderiv symmetric bilinear second order derivative theorem name","tool":"lean_search","top1":"Physlib.MultiIndex.order_add","ts":"2026-07-02T13:29:52Z"}
+{"k":50,"method":"bm25","n_results":0,"query":"IsSymmSndFDerivAt","tool":"lean_search","top1":null,"ts":"2026-07-02T13:30:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"second fderiv comm ContDiffAt","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:30:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"dWirtingerDir (fun p => Physlib.Wirtinger.dWirtingerAntiDir f w p)","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:30:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"HasFDerivAt fderiv fderiv symmetric ContDiffAt 2","tool":"lean_search","top1":"Space.time_integral_hasFDerivAt","ts":"2026-07-02T13:30:42Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt second derivative symmetric fderivWithin fderiv","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:30:56Z"}
+{"k":50,"method":"bm25","n_results":31,"query":"iteratedFDeriv ContDiffAt 2 symmetric","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:31:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt fderiv_comm","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:31:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Wirtinger Dir Anti comm ContDiffAt V → ℂ","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerCoord_dWirtingerAntiCoord_comm","ts":"2026-07-02T13:31:33Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"second derivative symmetric HasStrictFDerivAt fderiv","tool":"lean_search","top1":"Physlib.derivative_physHermite","ts":"2026-07-02T13:31:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(fderiv ℝ (fun p => (fderiv ℝ f p) v) u) w = (fderiv ℝ (fun p => (fderiv ℝ f p) w) u) v","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T13:32:12Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"dWirtingerDir_comp_linear","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:32:28Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Physlib.Wirtinger ContDiffAt 2 ∀ (v w : V) dWirtingerDir","tool":"lean_search","top1":"Physlib.Wirtinger.differentiableAt_dWirtingerDir","ts":"2026-07-02T13:32:41Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv_fderiv","tool":"lean_search","top1":"Space.fderiv_time_commute_fderiv_space","ts":"2026-07-02T13:32:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt fderiv differentiableAt fderiv ContinuousLinearMap apply","tool":"lean_search","top1":"fderiv_inner_apply'","ts":"2026-07-02T13:33:08Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContDiffAt.fderiv","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:33:33Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"fderiv symmetric ContDiffAt 2 fderiv fderiv","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:34:35Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"dWirtingerAntiDir (fun p => Physlib.Wirtinger.dWirtingerDir","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:35:25Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : NormedSpace ℝ V] [inst_2 : NormedSpace ℂ V] {f : V → ℂ} {u : V}, ContDiffAt ℝ 2 f u → ∀ (v w : V), Physlib.Wirtinger.dWirtingerDir (fun p => Physlib.Wirtinger.dWirtingerAntiDir f w p) v u = Physlib.Wirtinger.dWirtingerAntiDir (fun p => Physlib.Wirtinger.dWirtingerDir f v p) w u","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:35:55Z"}
+{"k":50,"method":"bm25","n_results":4,"query":"iteratedFDerivWithin symmetric ContinuousMultilinearMap permute","tool":"lean_search","top1":"RigidBody.inertiaTensor_symmetric","ts":"2026-07-02T13:36:15Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"weightedDirDeriv ContDiffAt 2 comm","tool":"lean_search","top1":"ContDiffAt.inner'","ts":"2026-07-02T13:36:50Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"dWirtingerDir_comp_linear Physlib.Wirtinger L (Complex.I • x) = Complex.I","tool":"lean_search","top1":"Physlib.Wirtinger.dWirtingerDir_comp","ts":"2026-07-02T13:37:12Z"}

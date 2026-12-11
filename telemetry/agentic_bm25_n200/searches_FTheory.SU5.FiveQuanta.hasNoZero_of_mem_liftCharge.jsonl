@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FiveQuanta liftCharge toFluxesFive HasNoZero","tool":"lean_search","top1":"FTheory.SU5.FiveQuanta.mem_liftCharge_of_mem_noExotics_hasNoZero","ts":"2026-07-02T15:03:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FluxesFive elemsNoExotics HasNoZero","tool":"lean_search","top1":"FTheory.SU5.FluxesFive.hasNoZero_of_mem_elemsNoExotics","ts":"2026-07-02T15:03:56Z"}

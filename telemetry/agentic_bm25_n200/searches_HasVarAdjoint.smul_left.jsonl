@@ -1,0 +1,19 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint fun φ x => ψ x • F φ x F' fun x' => ψ x' • φ x'","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T14:03:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint.smul_left signature","tool":"lean_search","top1":"HasVarAdjoint.mul_left","ts":"2026-07-02T14:03:23Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"HasVarAdjoint.smul_right HasVarAdjoint (fun φ x => F φ x","tool":"lean_search","top1":"HasVarAdjoint.smul_right","ts":"2026-07-02T14:03:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"ψ x • F φ x\" \"HasVarAdjoint\"","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T14:03:43Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"HasVarAdjoint.smul_right ψ x F' (fun x => φ x","tool":"lean_search","top1":"HasVarAdjoint.smul_right","ts":"2026-07-02T14:03:52Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"HasVarAdjoint.smul_right\" \"φ x => F'\"","tool":"lean_search","top1":"HasVarAdjoint.smul_right","ts":"2026-07-02T14:04:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint definition forall IsTestFunction integral inner","tool":"lean_search","top1":"HasVarAdjoint.mk","ts":"2026-07-02T14:04:09Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HasVarAdjoint : Prop test_fun_preserving adjoint","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T14:04:24Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"\"HasVarAdjoint.mk\" \"IsLocalizedFunctionTransform\"","tool":"lean_search","top1":"IsLocalizedFunctionTransform.prod","ts":"2026-07-02T14:04:38Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"structure HasVarAdjoint\"","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T14:04:53Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"HasVarAdjoint.adjoint integral inner signature","tool":"lean_search","top1":"HasVarAdjoint.adjoint","ts":"2026-07-02T14:05:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint test_fun_preserving adjoint IsLocalizedFunctionTransform fields","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T14:05:19Z"}
+{"k":3,"method":"bm25","n_results":3,"query":"\"HasVarAdjoint.smul_right :\" \"ψ x • φ x\"","tool":"lean_search","top1":"HasVarAdjoint.smul_right","ts":"2026-07-02T14:05:26Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"test_fun_preserving\" \"adjoint\" \"HasVarAdjoint.mk\" \"∀ φ\"","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T14:05:43Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"HasVarAdjoint.ext'\" signature","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T14:06:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"inner_smul_left'\" \"integral_congr\" \"HasVarAdjoint.smul_right\"","tool":"lean_search","top1":"inner_smul_right'","ts":"2026-07-02T14:06:28Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HasVarAdjoint.isLocalized HasVarAdjoint.is_localized HasVarAdjoint.localized","tool":"lean_search","top1":"HasVarAdjoint.grad","ts":"2026-07-02T14:06:54Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"\"HasVarAdjoint.test_fun_preserving' :\" \"IsTestFunction\" \"F φ\"","tool":"lean_search","top1":"HasVarAdjoint.test_fun_preserving'","ts":"2026-07-02T14:07:26Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"HasVarAdjoint.mk\" \"IsLocalizedFunctionTransform F\" \"HasAdjoint\"","tool":"lean_search","top1":"IsLocalizedFunctionTransform.prod","ts":"2026-07-02T14:07:50Z"}

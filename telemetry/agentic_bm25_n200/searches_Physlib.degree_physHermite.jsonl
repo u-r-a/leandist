@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Physlib.physHermite degree","tool":"lean_search","top1":"Physlib.physHermite_succ'","ts":"2026-07-02T14:31:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Polynomial degree natDegree leadingCoeff ne_zero","tool":"lean_search","top1":"Physlib.polynomial_mem_physHermite_span_induction","ts":"2026-07-02T14:31:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Polynomial degree eq natDegree of leadingCoeff","tool":"lean_search","top1":"Physlib.polynomial_mem_physHermite_span_induction","ts":"2026-07-02T14:31:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Polynomial.degree_eq_natDegree nonzero","tool":"lean_search","top1":"Physlib.polynomial_mem_physHermite_span_induction","ts":"2026-07-02T14:31:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"degree = natDegree polynomial ne_zero","tool":"lean_search","top1":"Physlib.polynomial_mem_physHermite_span_induction","ts":"2026-07-02T14:31:33Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"degree_eq_natDegree","tool":"lean_search","top1":"Physlib.natDegree_physHermite","ts":"2026-07-02T14:31:39Z"}

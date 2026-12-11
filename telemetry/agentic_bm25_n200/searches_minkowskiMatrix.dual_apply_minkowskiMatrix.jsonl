@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"minkowskiMatrix.dual Λ μ ν * minkowskiMatrix ν ν = minkowskiMatrix μ μ * Λ ν μ","tool":"lean_search","top1":"minkowskiMatrix.dual_eta","ts":"2026-07-02T14:12:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"minkowskiMatrix μ μ * minkowskiMatrix μ μ = 1","tool":"lean_search","top1":"minkowskiMatrix.dual_eta","ts":"2026-07-02T14:12:48Z"}

@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HPMap hermDual hermDual","tool":"lean_search","top1":"HPMap.hermDual","ts":"2026-07-02T13:48:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HPMap ext equality linear map","tool":"lean_search","top1":"HPMap.ext","ts":"2026-07-02T13:48:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner ext forall inner x z = inner y z","tool":"lean_search","top1":"ext_inner_left'","ts":"2026-07-02T13:48:31Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"hermDual_hermDual","tool":"lean_search","top1":"PTPMap.hermDual.PTP_POVM","ts":"2026-07-02T13:48:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"LinearMap adjoint adjoint =","tool":"lean_search","top1":"Lorentz.Vector.isLorentz_iff_comp_adjoint_eq_id","ts":"2026-07-02T13:48:46Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"inner_comm' real inner ℝ x y = inner ℝ y x","tool":"lean_search","top1":"real_inner_comm'","ts":"2026-07-02T13:49:08Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat ext val equality","tool":"lean_search","top1":"Time.ext","ts":"2026-07-02T13:49:25Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"MatrixMap ext MatrixMap.ext","tool":"lean_search","top1":"MatrixMap.submatrix_comp","ts":"2026-07-02T13:50:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.val coercion ext HermitianMat.ext","tool":"lean_search","top1":"Time.ext","ts":"2026-07-02T13:51:00Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HPMap equality forall M CΛ₁ M = CΛ₂ M","tool":"lean_search","top1":"HPMap.funext_hermitian","ts":"2026-07-02T13:51:27Z"}

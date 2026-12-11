@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.symmMul zero","tool":"lean_search","top1":"HermitianMat.symmMul_zero","ts":"2026-07-02T13:00:31Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat 0 symmMul A = 0","tool":"lean_search","top1":"HermitianMat.symmMul_comm","ts":"2026-07-02T13:00:37Z"}

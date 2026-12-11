@@ -1,0 +1,2 @@
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrder ofFieldOpList anPart exchangeSign","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_ofFieldOpList_anPart_swap","ts":"2026-07-02T13:16:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"normalOrder (ofFieldOpList φs) * anPart φ = exchangeSign normalOrder (anPart φ * ofFieldOpList φs)","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.anPart_mul_normalOrder_ofFieldOpList_eq_superCommute","ts":"2026-07-02T13:16:59Z"}

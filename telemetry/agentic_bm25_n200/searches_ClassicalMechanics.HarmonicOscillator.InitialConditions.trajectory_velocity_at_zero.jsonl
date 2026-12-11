@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HarmonicOscillator InitialConditions trajectory Time.deriv 0 v₀","tool":"lean_search","top1":"ClassicalMechanics.HarmonicOscillator.return_time","ts":"2026-07-02T14:16:29Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Time zero val 0 Time.val","tool":"lean_search","top1":"Time.zero_val","ts":"2026-07-02T14:16:40Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Real.sin_zero Real.cos_zero smul zero add","tool":"lean_search","top1":"Vs_zero_iff_cos_sin_zero","ts":"2026-07-02T14:16:40Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HarmonicOscillator ω nonzero positive","tool":"lean_search","top1":"HermitianMat.support_eq_sup_eigenspace_nonzero","ts":"2026-07-02T14:16:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time.deriv trajectory S IC 0 = IC.v₀","tool":"lean_search","top1":"ClassicalMechanics.HarmonicOscillator.return_time","ts":"2026-07-02T14:16:47Z"}

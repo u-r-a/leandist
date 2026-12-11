@@ -1,0 +1,13 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ElectromagneticPotential.IsPlaneWave magneticFunction Differentiable ContDiff","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.IsPlaneWave.electricFunction_differentiable","ts":"2026-07-02T13:40:52Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsPlaneWave magneticFunction_differentiable","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFunction_eq_magneticFieldMatrix","ts":"2026-07-02T13:40:57Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential magneticFieldMatrix differentiable ContDiff","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.magneticFieldMatrix_differentiable","ts":"2026-07-02T13:41:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time.mk_differentiable Differentiable fun u => { val := u } Time","tool":"lean_search","top1":"Space.mk_differentiable","ts":"2026-07-02T13:41:10Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Time.mk Time.val SpeedOfLight val differentiable","tool":"lean_search","top1":"SpeedOfLight.mk","ts":"2026-07-02T13:41:20Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Differentiable ℝ fun u => Time.mk u","tool":"lean_search","top1":"Space.mk_differentiable","ts":"2026-07-02T13:41:39Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time ext val simp Time.mk val","tool":"lean_search","top1":"Time.ext","ts":"2026-07-02T13:41:57Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Differentiable.comp signature","tool":"lean_search","top1":"fderiv_uncurry_differentiable_fst_comp_snd","ts":"2026-07-02T13:42:19Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"magneticFunction_eq_magneticFieldMatrix differentiable comp Time.mk","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.IsPlaneWave.magneticFieldMatrix_eq_magneticFunction","ts":"2026-07-02T13:42:40Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Time.normed Space Time instNormedSpace Differentiable Time.mk continuousLinearMap","tool":"lean_search","top1":"Space.time_integral_iteratedFDeriv_norm_le","ts":"2026-07-02T13:42:53Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Time equivPi equivReal Time LinearEquiv","tool":"lean_search","top1":"Lorentz.Vector.equivPi_apply","ts":"2026-07-02T13:43:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ContinuousLinearEquiv differentiable","tool":"lean_search","top1":"Space.inner_apply_differentiable","ts":"2026-07-02T13:43:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Time.toRealCLE symm mk val","tool":"lean_search","top1":"Time.toRealCLE","ts":"2026-07-02T13:44:08Z"}

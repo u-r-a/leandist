@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FTheory.SU5.TenQuanta.liftCharge toFluxesTen NoExotics","tool":"lean_search","top1":"FTheory.SU5.TenQuanta.mem_liftCharge_of_mem_noExotics_hasNoZero","ts":"2026-07-02T13:51:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FluxesTen NoExotics elemsNoExotics","tool":"lean_search","top1":"FTheory.SU5.FluxesTen.noExotics_of_mem_elemsNoExotics","ts":"2026-07-02T13:51:56Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TenQuanta NoExotics mem_liftCharge","tool":"lean_search","top1":"FTheory.SU5.TenQuanta.mem_liftCharge_of_mem_noExotics_hasNoZero","ts":"2026-07-02T13:52:01Z"}

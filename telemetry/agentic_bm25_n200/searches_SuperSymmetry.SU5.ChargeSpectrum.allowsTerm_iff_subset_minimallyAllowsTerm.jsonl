@@ -1,0 +1,1 @@
+{"k":10,"method":"bm25","n_results":10,"query":"AllowsTerm powerset MinimallyAllowsTerm iff exists","tool":"lean_search","top1":"SuperSymmetry.SU5.ChargeSpectrum.minimallyAllowsTerm_iff_powerset_filter_eq","ts":"2026-07-02T14:48:41Z"}

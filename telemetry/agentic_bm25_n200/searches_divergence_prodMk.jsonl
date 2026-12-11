@@ -1,0 +1,26 @@
+{"k":10,"method":"bm25","n_results":10,"query":"divergence product differentiable f g E × F divergence fun xy => (f xy, g xy)","tool":"lean_search","top1":"fderiv_uncurry_clm_comp","ts":"2026-07-02T14:29:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence fderiv trace definition divergence 𝕜 f x =","tool":"lean_search","top1":"divergence_eq_sum_fderiv","ts":"2026-07-02T14:29:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"trace fderiv product fst snd ContinuousLinearMap.prod divergence","tool":"lean_search","top1":"fderiv_wrt_prod","ts":"2026-07-02T14:29:14Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"divergence fun xy => (f xy, g xy) xy.1 xy.2","tool":"lean_search","top1":"fderiv_uncurry","ts":"2026-07-02T14:29:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.Basis prod Finset basis product NormedSpace divergence_eq_sum_fderiv","tool":"lean_search","top1":"divergence_eq_sum_fderiv","ts":"2026-07-02T14:29:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence_prod","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:29:28Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"divergence ContinuousLinearMap.inl inr fst snd zero product","tool":"lean_search","top1":"Physlib.RatComplexNum.mul_snd","ts":"2026-07-02T14:29:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"DifferentiableAt fun x => (f x, g x) Prod differentiableAt.prod","tool":"lean_search","top1":"Space.inner_differentiableAt","ts":"2026-07-02T14:29:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence fun xy => (f xy, 0) divergence fun x' => f (x', xy.2)","tool":"lean_search","top1":"fderiv_uncurry","ts":"2026-07-02T14:29:50Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContinuousLinearMap.trace prod map fst snd inl inr","tool":"lean_search","top1":"PauliMatrix.selfAdjoint_ext_complex","ts":"2026-07-02T14:30:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Module.Basis.prod E F Sum basis product","tool":"lean_search","top1":"Lorentz.Vector.timelike_neg_time_component_product","ts":"2026-07-02T14:30:11Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"ContinuousLinearMap.trace_eq_sum_basis trace ContinuousLinearMap Module.End","tool":"lean_search","top1":"ContinuousLinearMap.support_eq_sup_eigenspace_nonzero","ts":"2026-07-02T14:30:21Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"divergence f 0 prod fst divergence","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:30:27Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Module.Basis prod : Module.Basis (ι ⊕ κ) R (M × N)","tool":"lean_search","top1":"TensorSpecies.Tensor.basis_prod_eq","ts":"2026-07-02T14:30:47Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"divergence LinearMap.trace fderiv","tool":"lean_search","top1":"divergence_eq_sum_fderiv","ts":"2026-07-02T14:30:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence inl fst wrt prod","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:31:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence inr snd wrt prod","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:31:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"divergence pair first component zero","tool":"lean_search","top1":"divergence_zero","ts":"2026-07-02T14:31:11Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"FiniteDimensional.finBasis Module.Basis","tool":"lean_search","top1":"Basis.conj","ts":"2026-07-02T14:31:35Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"DifferentiableAt 𝕜 f xy → DifferentiableAt 𝕜 g xy → divergence 𝕜 (fun xy => (f xy, g xy))","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:31:42Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"\"divergence\" \"prod\" \"wrt\"","tool":"lean_search","top1":"divergence_add","ts":"2026-07-02T14:32:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"LinearMap.trace prod LinearMap.fst LinearMap.snd","tool":"lean_search","top1":"Physlib.RatComplexNum.mul_snd","ts":"2026-07-02T14:32:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"fderiv_prod DifferentiableAt prod fderiv (fun x => (f x, g x))","tool":"lean_search","top1":"fderiv_inner_apply'","ts":"2026-07-02T14:32:52Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"fderiv_curry_snd","tool":"lean_search","top1":"fderiv_curry_snd","ts":"2026-07-02T14:33:02Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"divergence fun xy => (f xy, 0) = divergence fun x => f","tool":"lean_search","top1":"fderiv_uncurry","ts":"2026-07-02T14:33:19Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Fintype.sum_sum_type ∑ Sum.inl Sum.inr","tool":"lean_search","top1":"TwoHiggsDoublet.PotentialParameters.stabilityCounterExample_η","ts":"2026-07-02T14:34:14Z"}

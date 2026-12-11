@@ -1,0 +1,12 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Space.IsDistBounded AEStronglyMeasurable (fun x => ‖((1 + ‖x‖) ^ r)⁻¹‖ • f x)","tool":"lean_search","top1":"Space.IsDistBounded.aestronglyMeasurable","ts":"2026-07-02T15:06:24Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable smul continuous measurable","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T15:06:32Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable.smul","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T15:06:32Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"StronglyMeasurable.aestronglyMeasurable smul","tool":"lean_search","top1":"QuantumMechanics.radiusPowLM_apply_stronglyMeasurable","ts":"2026-07-02T15:06:32Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"AEStronglyMeasurable.smul : AEStronglyMeasurable f μ → AEStronglyMeasurable g μ","tool":"lean_search","top1":"Space.IsDistBounded.aeStronglyMeasurable_schwartzMap_smul","ts":"2026-07-02T15:06:40Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Continuous.aestronglyMeasurable","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T15:06:40Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Measurable.aestronglyMeasurable","tool":"lean_search","top1":"measurable_complexLaplaceIntegrand","ts":"2026-07-02T15:06:40Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"((1 + ‖x‖) ^ r)⁻¹ IsDistBounded","tool":"lean_search","top1":"Space.IsDistBounded.norm_mul_isDistBounded","ts":"2026-07-02T15:06:46Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEStronglyMeasurable.mul AEStronglyMeasurable.smul MeasureTheory","tool":"lean_search","top1":"Space.IsDistBounded.isDistBounded_mul_inner_of_smul_norm","ts":"2026-07-02T15:07:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"AEStronglyMeasurable norm pow inv continuous norm","tool":"lean_search","top1":"Space.IsDistBounded.inv_pow_smul_self","ts":"2026-07-02T15:07:29Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"AEStronglyMeasurable continuous_norm Continuous.comp_aestronglyMeasurable","tool":"lean_search","top1":"Space.normPowerSeries_aestronglyMeasurable","ts":"2026-07-02T15:07:41Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Measurable.pow Measurable.inv Measurable.norm","tool":"lean_search","top1":"Space.IsDistBounded.inv_pow_smul_self","ts":"2026-07-02T15:08:03Z"}

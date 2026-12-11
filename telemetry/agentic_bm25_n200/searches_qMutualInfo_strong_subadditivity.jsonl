@@ -1,0 +1,9 @@
+{"k":10,"method":"bm25","n_results":10,"query":"qMutualInfo traceRight assoc' strong subadditivity MState","tool":"lean_search","top1":"qConditionalEnt_strong_subadditivity","ts":"2026-07-02T14:36:12Z"}
+{"k":20,"method":"bm25","n_results":15,"query":"qMutualInfo qConditionalEnt entropy definition","tool":"lean_search","top1":"entropy","ts":"2026-07-02T14:36:15Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"qMutualInfo qConditionalEnt = S traceRight","tool":"lean_search","top1":"qMutualInfo_as_qRelativeEnt","ts":"2026-07-02T14:36:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qMutualInfo ≥ qMutualInfo traceRight","tool":"lean_search","top1":"qMutualInfo_as_qRelativeEnt","ts":"2026-07-02T14:36:24Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"qMutualInfo qConditionalEnt Sᵥₙ traceLeft definition theorem","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:36:36Z"}
+{"k":20,"method":"bm25","n_results":5,"query":"data processing qMutualInfo","tool":"lean_search","top1":"FluidDynamics.navierStokes_iff_convectiveNavierStokes","ts":"2026-07-02T14:36:41Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"qMutualInfo qConditionalEnt theorem qMutualInfo_eq","tool":"lean_search","top1":"qMutualInfo_symm","ts":"2026-07-02T14:36:55Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"qConditionalEnt = Sᵥₙ - Sᵥₙ traceLeft","tool":"lean_search","top1":"Sᵥₙ_wm","ts":"2026-07-02T14:37:19Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"qConditionalEnt strong subadditivity proof qMutualInfo","tool":"lean_search","top1":"qConditionalEnt_strong_subadditivity","ts":"2026-07-02T14:37:41Z"}

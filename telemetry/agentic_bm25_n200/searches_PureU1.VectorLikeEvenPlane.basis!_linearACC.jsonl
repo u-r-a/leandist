@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"PureU1.accGrav VectorLikeEvenPlane basis!AsCharges","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T13:56:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane basis! accGrav","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis_linearACC","ts":"2026-07-02T13:56:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.accGrav definition sum charges","tool":"lean_search","top1":"PureU1.accGrav_invariant","ts":"2026-07-02T13:56:40Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"accGrav apply sum Fin PureU1 Charges","tool":"lean_search","top1":"PureU1.ConstAbsSorted.boundary_accGrav'","ts":"2026-07-02T13:56:45Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.VectorLikeEvenPlane.P! linearACC","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.P_linearACC","ts":"2026-07-02T13:56:51Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"basis!AsCharges P! single Pi.single VectorLikeEvenPlane","tool":"lean_search","top1":"PureU1.VectorLikeEvenPlane.basis!_evenShftSnd_eq_neg_evenShiftFst","ts":"2026-07-02T13:56:57Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"PureU1_accGrav_apply accGrav_apply sum i S i","tool":"lean_search","top1":"PureU1.accGrav_invariant","ts":"2026-07-02T13:57:09Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"VectorLikeEvenPlane sum_evenShift basis!AsCharges accGrav linearACC proof","tool":"lean_search","top1":"PureU1.VectorLikeOddPlane.basis!_linearACC","ts":"2026-07-02T13:57:21Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"def accGrav\" PureU1","tool":"lean_search","top1":"PureU1.accGrav_invariant","ts":"2026-07-02T13:57:41Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"LinSols accGrav val linearACCs PureU1","tool":"lean_search","top1":"PureU1_linearACCs","ts":"2026-07-02T13:57:51Z"}

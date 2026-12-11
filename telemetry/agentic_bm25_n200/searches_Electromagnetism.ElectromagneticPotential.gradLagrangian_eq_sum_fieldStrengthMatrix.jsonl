@@ -1,0 +1,8 @@
+{"k":20,"method":"bm25","n_results":20,"query":"Electromagnetism.ElectromagneticPotential.gradLagrangian","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.isExtrema_iff_gradLagrangian","ts":"2026-07-02T14:15:24Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"gradLagrangian = fun x => ∑ ν, minkowskiMatrix ν ν • (1 / μ₀","tool":"lean_search","top1":"Electromagnetism.DistElectromagneticPotential.gradLagrangian_eq_tensor","ts":"2026-07-02T14:15:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ElectromagneticPotential gradFreeCurrentPotential J = fun x sum ν J x ν basis","tool":"lean_search","top1":"Electromagnetism.ElectromagneticPotential.gradFreeCurrentPotential_eq_sum_basis","ts":"2026-07-02T14:15:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.basis sum basis ext","tool":"lean_search","top1":"Lorentz.Vector.spatialCLM_basis_sum_inl","ts":"2026-07-02T14:15:49Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Finset.sum_sub_distrib smul_sub","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T14:16:11Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"sum smul basis sub combine Lorentz.Vector.basis","tool":"lean_search","top1":"Lorentz.Vector.smul_sub","ts":"2026-07-02T14:16:33Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.basis apply Pi.single basis coord","tool":"lean_search","top1":"Lorentz.Vector.rep_apply_basis","ts":"2026-07-02T14:16:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Basis.sum_repr basis_apply Finset.sum_ite_eq","tool":"lean_search","top1":"Space.apply_eq_basis_repr_apply","ts":"2026-07-02T14:17:12Z"}

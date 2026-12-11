@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Lorentz.Vector.minkowskiProduct basis minkowskiMatrix","tool":"lean_search","top1":"LorentzGroup.genBoostAux₂_basis_minkowskiProduct","ts":"2026-07-02T14:45:21Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Lorentz.Vector.minkowskiProduct comm symmetric","tool":"lean_search","top1":"Lorentz.Vector.minkowskiProduct_symm","ts":"2026-07-02T14:45:31Z"}

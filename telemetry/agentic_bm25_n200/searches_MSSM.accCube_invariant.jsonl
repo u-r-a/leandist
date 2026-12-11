@@ -1,0 +1,2 @@
+{"k":10,"method":"bm25","n_results":10,"query":"MSSMACCs.accCube MSSM.repCharges PermGroup","tool":"lean_search","top1":"MSSM.accSU2_invariant","ts":"2026-07-02T12:43:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MSSMACCs.accCube definition cube MSSMCharges","tool":"lean_search","top1":"MSSMACCs.accCube_ext","ts":"2026-07-02T12:43:56Z"}

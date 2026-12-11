@@ -1,0 +1,2 @@
+{"k":20,"method":"bm25","n_results":20,"query":"PureU1.Even.LineInCubicPerm PureU1.VectorLikeEven","tool":"lean_search","top1":"PureU1.Even.lineInCubicPerm_self","ts":"2026-07-02T13:58:36Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"lineInCubicPerm vectorLikeEven constAbs boundary_value_even theorem probe","tool":"lean_search","top1":"PureU1.ConstAbs.boundary_value_even","ts":"2026-07-02T13:58:49Z"}

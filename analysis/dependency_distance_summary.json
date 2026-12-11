@@ -1,0 +1,139 @@
+{
+  "conditions": {
+    "agentic_main": {
+      "ancestor_uses_by_distance": {
+        "1": 890,
+        "2": 31,
+        "3": 5,
+        "4": 3,
+        "5": 2
+      },
+      "descendant_free_proofs": 69,
+      "descendant_uses_by_distance": {
+        "1": 20,
+        "2": 1
+      },
+      "descendant_uses_by_kind": {
+        "def": 1,
+        "thm": 20
+      },
+      "farthest_descendant_distance_by_proof": {
+        "1": 20,
+        "2": 1
+      },
+      "nearest_descendant_distance_by_proof": {
+        "1": 20,
+        "2": 1
+      },
+      "proofs_using_descendant": 21,
+      "unrelated_uses": 89,
+      "verified_proofs": 90
+    },
+    "agentic_second_scaffold": {
+      "ancestor_uses_by_distance": {
+        "1": 1008,
+        "2": 21,
+        "3": 6,
+        "4": 3,
+        "5": 1,
+        "7": 1,
+        "8": 1
+      },
+      "descendant_free_proofs": 69,
+      "descendant_uses_by_distance": {
+        "1": 23,
+        "2": 2,
+        "3": 1
+      },
+      "descendant_uses_by_kind": {
+        "def": 2,
+        "thm": 24
+      },
+      "farthest_descendant_distance_by_proof": {
+        "1": 21,
+        "2": 2,
+        "3": 1
+      },
+      "nearest_descendant_distance_by_proof": {
+        "1": 23,
+        "2": 1
+      },
+      "proofs_using_descendant": 24,
+      "unrelated_uses": 64,
+      "verified_proofs": 93
+    },
+    "none": {
+      "ancestor_uses_by_distance": {
+        "1": 98,
+        "2": 5,
+        "3": 2
+      },
+      "descendant_free_proofs": 7,
+      "descendant_uses_by_distance": {},
+      "descendant_uses_by_kind": {},
+      "farthest_descendant_distance_by_proof": {},
+      "nearest_descendant_distance_by_proof": {},
+      "proofs_using_descendant": 0,
+      "unrelated_uses": 2,
+      "verified_proofs": 7
+    },
+    "passive_bm25": {
+      "ancestor_uses_by_distance": {
+        "1": 304,
+        "2": 4,
+        "4": 2
+      },
+      "descendant_free_proofs": 26,
+      "descendant_uses_by_distance": {
+        "1": 10
+      },
+      "descendant_uses_by_kind": {
+        "thm": 10
+      },
+      "farthest_descendant_distance_by_proof": {
+        "1": 10
+      },
+      "nearest_descendant_distance_by_proof": {
+        "1": 10
+      },
+      "proofs_using_descendant": 10,
+      "unrelated_uses": 17,
+      "verified_proofs": 36
+    },
+    "static_reference": {
+      "ancestor_uses_by_distance": {
+        "1": 501,
+        "2": 18
+      },
+      "descendant_free_proofs": 44,
+      "descendant_uses_by_distance": {},
+      "descendant_uses_by_kind": {},
+      "farthest_descendant_distance_by_proof": {},
+      "nearest_descendant_distance_by_proof": {},
+      "proofs_using_descendant": 0,
+      "unrelated_uses": 4,
+      "verified_proofs": 44
+    }
+  },
+  "graph": {
+    "edges": 169688,
+    "internal_nodes": 13502,
+    "nodes": 27164,
+    "nodes_by_kind": {
+      "def": 6078,
+      "other": 519,
+      "thm": 20567
+    },
+    "rows_with_structural_only_edges": 153,
+    "selected_targets_in_cycles": [],
+    "structural_only_edges": 191,
+    "type_edges": 102031,
+    "type_value_sensitivity": {
+      "grades_checked": 307,
+      "grades_with_changed_distances_or_verdict": 0
+    },
+    "type_value_union_edges": 169497,
+    "value_edges": 156042,
+    "visible_nodes": 13662
+  }
+}

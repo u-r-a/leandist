@@ -1,0 +1,9 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FieldSpecification.WickAlgebra.superCommute crPart crPart = 0","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:50:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldSpecification.WickAlgebra.superCommute definition a b = a * b - exchangeSign","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_ofCrAnOp_ofCrAnOp_symm","ts":"2026-07-02T12:50:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"crPart ofCrAnOp FieldOp create CrAnFieldOp","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.crPart_position","ts":"2026-07-02T12:50:34Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"superCommute_crPart_crPart","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.superCommute_crPart_anPart","ts":"2026-07-02T12:50:38Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldSpecification.FieldOp constructors position inAsymp outAsymp","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.timeContract_outAsymp_outAsymp","ts":"2026-07-02T12:50:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"superCommute_zero zero WickAlgebra","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_superCommute_eq_zero","ts":"2026-07-02T12:50:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"WickAlgebra.superCommute_apply","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.normalOrder_superCommute_eq_zero","ts":"2026-07-02T12:51:06Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"crAnFieldOpToCreateAnnihilate inAsymp outAsymp position create annihilate","tool":"lean_search","top1":"CreateAnnihilate.eq_create_or_annihilate","ts":"2026-07-02T12:51:14Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"@[simp] crPart_outAsymp superCommute_create_create crPart_inAsymp","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.crPart_outAsymp","ts":"2026-07-02T12:51:36Z"}

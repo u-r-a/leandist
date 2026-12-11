@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"FieldStatistic multiplication one iff equal","tool":"lean_search","top1":"FieldStatistic.one_eq_mul_iff","ts":"2026-07-02T13:45:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic mul definitions bosonic fermionic","tool":"lean_search","top1":"FieldStatistic.fermionic_mul_bosonic","ts":"2026-07-02T13:45:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic cases induction bosonic fermionic","tool":"lean_search","top1":"FieldStatistic.fermionic_mul_bosonic","ts":"2026-07-02T13:45:55Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"FieldStatistic one bosonic 1 = bosonic","tool":"lean_search","top1":"FieldStatistic.bosonic_mul_bosonic","ts":"2026-07-02T13:46:16Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"FieldStatistic a * b = 1 ↔ a = b","tool":"lean_search","top1":"FieldStatistic.exchangeSign_cocycle","ts":"2026-07-02T13:46:20Z"}

@@ -1,0 +1,10 @@
+{"k":10,"method":"bm25","n_results":10,"query":"Inner.inner R A (B + C) = Inner.inner R A B + Inner.inner R A C HermitianMat","tool":"lean_search","top1":"HermitianMat.inner_mono","ts":"2026-07-02T13:14:03Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Inner.inner add right","tool":"lean_search","top1":"inner_add_right'","ts":"2026-07-02T13:14:07Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat.inner_eq trace mul definition inner","tool":"lean_search","top1":"HermitianMat.inner_le_trace_rpow_mul","ts":"2026-07-02T13:14:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.inner_add_right CommSemiring Ring IsMaximalSelfAdjoint","tool":"lean_search","top1":"HermitianMat.inner_zero_right","ts":"2026-07-02T13:14:19Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"IsMaximalSelfAdjoint.selfadjMap add map_add","tool":"lean_search","top1":"IsMaximalSelfAdjoint.RCLike_selfadjMap","ts":"2026-07-02T13:14:27Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Matrix.trace mul_add add_mul trace_add","tool":"lean_search","top1":"Matrix.PosSemidef.trace_mul_nonneg","ts":"2026-07-02T13:14:32Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Matrix.trace_add :","tool":"lean_search","top1":"HermitianMat.trace_rpow_add_le","ts":"2026-07-02T13:14:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat coe add matrix","tool":"lean_search","top1":"HermitianMat.instCoeMatrix","ts":"2026-07-02T13:15:11Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"Matrix.trace map_add trace_add_distrib theorem name","tool":"lean_search","top1":"HermitianMat.trace_rpow_add_le","ts":"2026-07-02T13:15:23Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.inner_def simp inner add proof selfadjMap trace","tool":"lean_search","top1":"HermitianMat.inner_def","ts":"2026-07-02T13:15:46Z"}

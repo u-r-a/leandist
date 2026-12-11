@@ -1,0 +1,3 @@
+{"k":10,"method":"bm25","n_results":10,"query":"timeOrder a * superCommute ofCrAnOp crAnTimeOrderRel","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.timeOrder_superCommute_ne_time","ts":"2026-07-02T12:56:42Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"timeOrder (a * superCommute ofCrAnOp ofCrAnOp * b)","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.timeOrder_superCommute_eq_time_left","ts":"2026-07-02T12:56:46Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"timeOrder_superCommute_eq_time_left signature","tool":"lean_search","top1":"FieldSpecification.WickAlgebra.timeOrder_superCommute_eq_time_left","ts":"2026-07-02T12:56:50Z"}

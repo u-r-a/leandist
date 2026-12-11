@@ -1,0 +1,16 @@
+{"k":10,"method":"bm25","n_results":10,"query":"ConjTensorSpecies conjT smul star","tool":"lean_search","top1":"ConjTensorSpecies.conjT_conjT","ts":"2026-07-02T14:26:30Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"S.conjT (r • t) = Star.star r • S.conjT t","tool":"lean_search","top1":"ConjTensorSpecies.conjT_conjT","ts":"2026-07-02T14:26:34Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ConjTensorSpecies.conjT definition componentMap_conjT Tensor","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:26:40Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"componentMap_conjT star componentMap","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:26:43Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.componentMap_smul","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_pure","ts":"2026-07-02T14:26:47Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"\"componentMap_conjT\" \"componentReindex\"","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:26:52Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"componentMap smul TensorSpecies Tensor","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_pure","ts":"2026-07-02T14:26:59Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"basis repr smul Module.Basis repr_smul","tool":"lean_search","top1":"Space.IsDistBounded.zpow_smul_repr_self","ts":"2026-07-02T14:27:06Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"ConjTensorSpecies.conjT_smul","tool":"lean_search","top1":"ConjTensorSpecies.conjT_conjT","ts":"2026-07-02T14:27:12Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"Tensor.componentMap_ext equality componentMap","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_ext","ts":"2026-07-02T14:27:19Z"}
+{"k":1,"method":"bm25","n_results":1,"query":"\"componentMap_conjT\" \"star\" \"S.conjT\"","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:27:25Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"TensorSpecies.Tensor.componentMap_ext theorem statement ext iff componentMap","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_ext","ts":"2026-07-02T14:27:32Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ConjTensorSpecies.conjT_add proof componentMap_ext simp componentMap_conjT","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:27:49Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"\"conjT\" \"smul\" \"star r\" \"componentMap_conjT\"","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:28:04Z"}
+{"k":5,"method":"bm25","n_results":5,"query":"TensorSpecies.Tensor.componentMap_eq_repr smul basis repr","tool":"lean_search","top1":"TensorSpecies.Tensor.componentMap_eq_repr","ts":"2026-07-02T14:28:36Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"ConjTensorSpecies.conjT ofComponents star componentReindex","tool":"lean_search","top1":"ConjTensorSpecies.componentMap_conjT","ts":"2026-07-02T14:29:02Z"}

@@ -1,0 +1,6 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat pow one A ^ 1 = A","tool":"lean_search","top1":"HermitianMat.one_pow","ts":"2026-07-02T14:00:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Pow.pow one equals self ^ 1 monoid pow_one","tool":"lean_search","top1":"SM.SMNoGrav.One.linearParametersQENeqZero.hvw","ts":"2026-07-02T14:00:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat monoid mul one pow_succ pow_zero","tool":"lean_search","top1":"HermitianMat.pow_half_mul","ts":"2026-07-02T14:00:18Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.pow_one","tool":"lean_search","top1":"HermitianMat.one_pow","ts":"2026-07-02T14:00:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat ext extensionality matrix coercion equal","tool":"lean_search","top1":"PureU1.split_equal","ts":"2026-07-02T14:00:29Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Matrix pow_one theorem x ^ 1 = x","tool":"lean_search","top1":"minkowskiMatrix.det_eq_neg_one_pow_d","ts":"2026-07-02T14:00:50Z"}

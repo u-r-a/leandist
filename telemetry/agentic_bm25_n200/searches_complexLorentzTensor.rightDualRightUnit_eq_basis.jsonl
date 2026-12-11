@@ -1,0 +1,5 @@
+{"k":20,"method":"bm25","n_results":20,"query":"complexLorentzTensor.rightDualRightUnit","tool":"lean_search","top1":"complexLorentzTensor.actionT_rightDualRightUnit","ts":"2026-07-02T13:28:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"TensorSpecies.Tensor.basis fromPairT Fermion.rightBasis dualRightBasis","tool":"lean_search","top1":"complexLorentzTensor.rightDualRightUnit_eq_rightBasis_dualRightBasis","ts":"2026-07-02T13:28:12Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor.fromPairT basis","tool":"lean_search","top1":"complexLorentzTensor.contrMetric_eq_complexContrBasisFin4","ts":"2026-07-02T13:28:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"rightDualRightUnit = ∑ i, TensorSpecies.Tensor.basis ![complexLorentzTensor.Color.upR, complexLorentzTensor.Color.downR]","tool":"lean_search","top1":"complexLorentzTensor.rightDualRightUnit","ts":"2026-07-02T13:28:21Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"TensorSpecies.Tensor.permT basis","tool":"lean_search","top1":"realLorentzTensor.permT_basis_real","ts":"2026-07-02T13:28:32Z"}

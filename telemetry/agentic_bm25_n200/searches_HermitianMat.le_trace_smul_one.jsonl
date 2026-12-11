@@ -1,0 +1,25 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat trace smul one positive semidefinite le trace","tool":"lean_search","top1":"HermitianMat.trace_rpow_le_trace_of_le_one","ts":"2026-07-02T14:18:44Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat eigenvalues nonnegative trace sum positive","tool":"lean_search","top1":"HermitianMat.sum_eigenvalues_eq_trace","ts":"2026-07-02T14:18:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat trace eigenvalues sum","tool":"lean_search","top1":"HermitianMat.sum_eigenvalues_eq_trace","ts":"2026-07-02T14:18:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat 0 ≤ A eigenvalues 0 ≤","tool":"lean_search","top1":"HermitianMat.compoundHermitian_eigenvalues","ts":"2026-07-02T14:18:54Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat eigenvalues_le_imp_le_smul_one RCLike","tool":"lean_search","top1":"HermitianMat.le_smul_one_imp_eigenvalues_le","ts":"2026-07-02T14:18:58Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"0 ≤ A → A ≤ A.trace • 1 HermitianMat","tool":"lean_search","top1":"HermitianMat.trace_eq_trace_trivial","ts":"2026-07-02T14:19:03Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat coe smul one order le Matrix","tool":"lean_search","top1":"Prob.coe_le_one","ts":"2026-07-02T14:19:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat le iff matrix le coe","tool":"lean_search","top1":"HermitianMat.instCoeMatrix","ts":"2026-07-02T14:19:11Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat IsHermitian coe","tool":"lean_search","top1":"HermitianMat.eq_IsHermitian","ts":"2026-07-02T14:19:11Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Finset.single_le_sum ∀ b ∈ s 0 ≤ f b","tool":"lean_search","top1":"PauliMatrix.ofCliffordAlgebra_ι_single","ts":"2026-07-02T14:19:33Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.eigenvalues definition IsHermitian eigenvalues H","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eigenvalues","ts":"2026-07-02T14:19:53Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix PosSemidef eigenvalues nonnegative iff IsHermitian","tool":"lean_search","top1":"Matrix.IsHermitian.iInf_eigenvalues_le_of_posSemidef","ts":"2026-07-02T14:20:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.PosSemidef iff eigenvalues nonneg","tool":"lean_search","top1":"Matrix.PosSemidef.nonneg_iff_eigenvalue_nonneg","ts":"2026-07-02T14:20:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix.IsHermitian eigenvalues_nonneg PosSemidef","tool":"lean_search","top1":"Matrix.IsHermitian.iInf_eigenvalues_le_of_posSemidef","ts":"2026-07-02T14:20:17Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix le_iff PosSemidef sub","tool":"lean_search","top1":"Matrix.PosSemidef.zero_posSemidef_neg_posSemidef_iff","ts":"2026-07-02T14:21:17Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat coe sub","tool":"lean_search","top1":"Prob.coe_sub","ts":"2026-07-02T14:22:04Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat coe smul","tool":"lean_search","top1":"HermitianMat.val_eq_coe","ts":"2026-07-02T14:22:04Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat mat_sub coe","tool":"lean_search","top1":"HermitianMat.mat_sub","ts":"2026-07-02T14:22:04Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Finset le_sum_of_nonneg","tool":"lean_search","top1":"KroneckerDelta.finset_sum_sum_smul_eq_zero","ts":"2026-07-02T14:22:26Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat Matrix order coe le mat_nonneg","tool":"lean_search","top1":"HermitianMat.mat_nonneg","ts":"2026-07-02T14:22:48Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix RCLike LE inst order PosSemidef sub","tool":"lean_search","top1":"Matrix.PosSemidef.le_of_nonneg_imp","ts":"2026-07-02T14:23:10Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"Matrix nonneg posSemidef 0 ≤ A -> A.PosSemidef RCLike","tool":"lean_search","top1":"HermitianMat.posSemidef_to_nonneg","ts":"2026-07-02T14:23:37Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"single_le_sum","tool":"lean_search","top1":"PauliMatrix.ofCliffordAlgebra_ι_single","ts":"2026-07-02T14:25:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat eigenvalues_eq Matrix.IsHermitian eigenvalues H","tool":"lean_search","top1":"Matrix.IsHermitian.cfc_eigenvalues","ts":"2026-07-02T14:25:37Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"Matrix 0 ≤ A PosSemidef iff","tool":"lean_search","top1":"Matrix.PosSemidef.zero_posSemidef_neg_posSemidef_iff","ts":"2026-07-02T14:28:50Z"}

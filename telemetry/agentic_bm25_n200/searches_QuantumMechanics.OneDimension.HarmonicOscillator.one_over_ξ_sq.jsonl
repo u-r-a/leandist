@@ -1,0 +1,5 @@
+{"k":10,"method":"bm25","n_results":10,"query":"QuantumMechanics.OneDimension.HarmonicOscillator ξ theorem (1 / Q.ξ) ^ 2 = Q.m * Q.ω / Constants.ℏ","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HarmonicOscillator.ξ_inverse","ts":"2026-07-02T13:32:20Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Real.sq_sqrt 0 ≤","tool":"lean_search","top1":"HermitianMat.sqrt_sq","ts":"2026-07-02T13:32:25Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"sqrt squared equals","tool":"lean_search","top1":"MState.fidelity_eq_traceNorm_sqrt_mul_sqrt","ts":"2026-07-02T13:32:25Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"Real.sq_sqrt : 0 ≤ x → Real.sqrt x ^ 2 = x","tool":"lean_search","top1":"HermitianMat.sqrt_sq","ts":"2026-07-02T13:32:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"(1 / Q.ξ) ^ 2 = Q.m * Q.ω / ↑Constants.ℏ HarmonicOscillator","tool":"lean_search","top1":"QuantumMechanics.OneDimension.HarmonicOscillator.ξ_inverse","ts":"2026-07-02T13:32:41Z"}

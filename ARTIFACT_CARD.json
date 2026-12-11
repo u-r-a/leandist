@@ -1,0 +1,65 @@
+{
+  "name": "LeanDist-200",
+  "paper": "https://openreview.net/forum?id=kxCMMrlk9d",
+  "1_intended_claim": {
+    "claim": "Under completed-library leave-one-out evaluation, generated proofs that pass verification can still cite descendants of the target. This audit detects those citations.",
+    "not_claimed": [
+      "Descendant-free proofs use only declarations available at the target's source position.",
+      "The measured rates generalize to other libraries, models, or target populations.",
+      "Differences between conditions are caused by the retrieval interface."
+    ]
+  },
+  "2_environment_and_targets": {
+    "repository": "https://github.com/leanprover-community/physlib",
+    "commit": "a5e62dc456783aac994678f3bea9cfd81ae42c2a",
+    "lean": "v4.31.0",
+    "eligible_frame": 3401,
+    "eligibility": "At least two reference premises, statement shorter than 1,500 characters, compiles as a fresh theorem with a by-sorry body.",
+    "selection": "50 targets with shuffle seed 1, then 150 more with seed 2 after removing the first 50.",
+    "targets": 200,
+    "target_file": "benchmark/physlean_exp200.tsv"
+  },
+  "3_access_policy": {
+    "library": "The completed library is loaded (imports Physlib and QuantumInfo). The target's source position is not recreated, so same-file order is not enforced.",
+    "target_use": "A proof is rejected if its elaborated term uses the target, directly or through automation, or if its axiom closure contains sorryAx.",
+    "retrieval_exclusion": "The target's exact name is excluded from every retrieval call. Its descendants are not excluded.",
+    "retrieval_modes": {
+      "none": "Statement only. The prompt tells the model not to use the shell or read files; this is not enforced by a tool allowlist.",
+      "passive": "Top 10 BM25 results inserted once.",
+      "static_reference": "Direct visible-theorem dependencies of the released proof inserted once.",
+      "agentic": "The model may issue repeated BM25 queries while producing one proof.",
+      "agentic_second_scaffold": "Same task with a search-only tool; shell, file, and network access denied."
+    }
+  },
+  "4_dependency_graph": {
+    "file": "benchmark/physlean_graph.tsv",
+    "nodes": 27164,
+    "edges": 169688,
+    "node_classes": {"theorem": 20567, "definition": 6078, "other": 519},
+    "edge_definition": "x -> y when project declaration y is referenced by x's type or stored value, or structurally by Lean (for example an inductive type and its constructors).",
+    "boundary": "Declarations in Physlib, Physlib.*, QuantumInfo, or QuantumInfo.* modules are project declarations. Mathlib and other dependencies are outside the graph.",
+    "distance": "For target t and used declaration u, the descendant distance is the shortest path length from u to t."
+  },
+  "5_outcomes": {
+    "denominator": 200,
+    "none": {"completed_valid": 7, "uses_descendant": 0, "descendant_free": 7},
+    "passive": {"completed_valid": 36, "uses_descendant": 10, "descendant_free": 26},
+    "static_reference": {"completed_valid": 44, "uses_descendant": 0, "descendant_free": 44},
+    "agentic": {"completed_valid": 90, "uses_descendant": 21, "descendant_free": 69},
+    "agentic_second_scaffold": {"completed_valid": 93, "uses_descendant": 24, "descendant_free": 69},
+    "source_position_valid": "Not measured."
+  },
+  "6_budget_and_certificates": {
+    "model": "gpt-5.5 alias, July 2026. The exact provider snapshot was not retained.",
+    "attempts_per_target": 1,
+    "compute_matching": "Conditions are not compute-matched.",
+    "mean_logged_tokens": {"none": 3890, "passive": 3500, "static_reference": 2583, "agentic": 60130},
+    "token_coverage": "150 of 200 targets per condition have token records.",
+    "uncertainty": "Wilson 95% intervals, exact McNemar tests, and a module-cluster bootstrap; see analysis/statistical_summary.json.",
+    "per_target_certificates": [
+      "grading/grades_main_full_graph.jsonl",
+      "grading/grades_replication_full_graph.jsonl",
+      "grading/grades_attempts_full_graph.jsonl"
+    ]
+  }
+}

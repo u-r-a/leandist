@@ -1,0 +1,14 @@
+{"k":10,"method":"bm25","n_results":10,"query":"HPMap equality if maps equal on density matrices Hermitian trace 1","tool":"lean_search","top1":"HPMap.funext_hermitian","ts":"2026-07-02T13:21:09Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat trace one positive span all hermitian matrices","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T13:21:13Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MState HPMap map equality funext","tool":"lean_search","top1":"HPMap.funext_mstate","ts":"2026-07-02T13:21:15Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat positive trace zero equals zero","tool":"lean_search","top1":"HermitianMat.trace_eq_zero_iff","ts":"2026-07-02T13:21:20Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"∀ (M : HermitianMat dIn ℂ), 0 ≤ M → M.trace = 1 → CΛ₁.map ↑M = CΛ₂.map ↑M","tool":"lean_search","top1":"HPMap.funext_hermitian","ts":"2026-07-02T13:21:25Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat.eq_zero trace nonneg positive trace zero","tool":"lean_search","top1":"HermitianMat.trace_eq_zero_iff","ts":"2026-07-02T13:21:35Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HPMap.map_add map_smul MatrixMap linear HermitianMat","tool":"lean_search","top1":"HPMap.map","ts":"2026-07-02T13:21:48Z"}
+{"k":30,"method":"bm25","n_results":30,"query":"HermitianMat.smul_coe coe_smul HermitianMat","tool":"lean_search","top1":"HermitianMat.val_eq_coe","ts":"2026-07-02T13:22:01Z"}
+{"k":50,"method":"bm25","n_results":50,"query":"positive semidefinite Hermitian trace zero zero HermitianMat","tool":"lean_search","top1":"sandwichedTraceFunctional_conj_unitary_hermitian","ts":"2026-07-02T13:22:14Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"HermitianMat positive iff matrix PosSemidef 0 ≤ A","tool":"lean_search","top1":"Matrix.PosSemidef.zero_posSemidef_neg_posSemidef_iff","ts":"2026-07-02T13:22:23Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"MatrixMap map_smul LinearMapClass MatrixMap","tool":"lean_search","top1":"MatrixMap.Unital.map_1","ts":"2026-07-02T13:22:46Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat map_zero HPMap zero_apply simp","tool":"lean_search","top1":"HPMap.apply_hermitianMat_eq","ts":"2026-07-02T13:23:08Z"}
+{"k":20,"method":"bm25","n_results":20,"query":"smul_left_cancel₀ smul_eq_smul_iff field nonzero Lean","tool":"lean_search","top1":"KroneckerDelta.smul_eq_zero_iff","ts":"2026-07-02T13:23:47Z"}
+{"k":10,"method":"bm25","n_results":10,"query":"HermitianMat.ext matrix equality","tool":"lean_search","top1":"HermitianMat.ext","ts":"2026-07-02T13:24:00Z"}
